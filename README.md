@@ -1,0 +1,26 @@
+# Gedisi · Take 3
+
+*Gedisi* means language. *Lir* means sea. Both stay.
+
+We want to use Gedisi with friends at Renaissance faires and around a campfire. Sailing shapes its imagery and gives us a third setting for practice. A beginner should be able to buy lunch long before they learn why a ship has ancestors.
+
+## Start here
+
+1. Try [the two-person field card](learning/field-card.md) aloud. Swap roles and change the order.
+2. Read [the sound and grammar decisions](design.md) and [the choir](culture/choir.md).
+3. Run the number converter with Python 3.10+ and no dependencies.
+
+```sh
+python gedisi.py 47
+python gedisi.py 'mir dor gam'
+python gedisi.py 3B --base12
+python -m unittest -v
+```
+
+All three inputs denote the same quantity. The converter covers whole numbers from zero through 20,735 decimal. The Python phrase builder accepts a small meaning record. It does not translate arbitrary English.
+
+## How we grow
+
+Start with a scene, write down the meanings that must stay distinct, then try the lines on a friend. Keep a record of mishearings, requests for clarification and newly improvised sentences. Count a successful exchange when the listener picks the right item and quantity without seeing the script.
+
+The [earlier project](https://github.com/resinten/sairlish) supplies candidate vocabulary. The separate atlas prototype uses association 0.60 as a starting weight. A shared metaphor suggests kinship between words. Merging their meanings needs a separate decision. Keep historical reconstructions provisional until the modern words work aloud.
