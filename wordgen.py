@@ -13,6 +13,7 @@ ACCEPTED = (
     "Beran Moran Kiran Malen Chalir Tavan Kaman Basan Xavan Canach Davach "
     "Merel Oelor Beleren"
 ).split()
+ACCEPTED += "Teumel Veuver Serach Veren Vilavel Melen".split()
 LESS_LIKED += ["Daran", "Daron", "Silin"]
 PENDING = "Koron Barach Malach Saravel Calaven Taran Valan".split()
 RESERVED = ["Leu", "Leuven"]

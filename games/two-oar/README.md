@@ -1,0 +1,42 @@
+# Two Oar Thief · working title
+
+A Gedisi table game after [The Third Oar](../../learning/third-oar.md). The two taps are the rowers. The missing stroke belongs to whoever reaches. Play at a small table where everyone can reach the farthest row. Run `python games/two-oar/print_kit.py` with ReportLab installed to create the two-page US Letter kit in the current directory.
+
+## Teach it in two cycles
+
+Spread six tiles of each of four suits in the middle, face up. Four to six players start empty. Keep your hand face up in a row within everyone's reach. You can collect any mix. Four of one suit wins.
+
+1. Left tap. Right tap. Silent beat. Practice twice, then keep going. Let the table set the pace.
+2. On the silent beat touch one tile with your left fingertip or pass. Pick from anywhere, including your own row. No changing targets. Touch together before sliding.
+3. A lone finger slides the tile home. Two or more leave it in place. A late reach misses. If unclear, the tile stays. Resolve every target from where it started.
+4. Check all rows together on the next left tap. Call *Mila!* with four of a suit. Share a simultaneous win. Keep drumming otherwise. If hands tangle, stop, leave unresolved tiles in place, and use two empty cycles to find the pulse again.
+
+## Partners
+
+Four or six players, partners opposite. Both must make four on the same reach. Six per suit forces partners to choose different suits. If only one finishes, return just the newly acquired fourth to the middle before the next reach. Multiple winning pairs share the win. Try a silent round.
+
+## Rulings to try
+
+- You protect a sea tile while two thieves touch it. Three fingers. It stays.
+- You take a fourth fire and someone takes your first. You still have three.
+- You and a neighbor each take the other's tile uncontested. Exchange them even if both were chasing four.
+- Touch your partner's third matching tile while they build their hand. If nobody attacks, you steal it yourself. This risk is intentional.
+
+## Speak at the table
+
+| Cue | Meaning |
+|---|---|
+| Aen, kir, mir, mila | One through four |
+| Kir dor | Two dozen, the full set |
+| Lir / mali | Sea / fire |
+| Ven / tel | Wind / earth, trial forms from Take 2 |
+| Ha belach? | Does the rhythm feel right? |
+| Belach. / Ke belach. | It does. / Something feels off. |
+
+Ask for the suit names while setting out the tiles. Let the third beat stay silent.
+
+## First three games
+
+Start solo. Have a spectator count how often a slide overruns the beat. If it happens often, test a longer third beat. Try partners next and tally how many early fourths get returned before a paired win. If the group stalls, trial a one-cycle grace period. Finally switch seats and note whether the closest tiles dominate.
+
+With personal sets, begin with four players bringing one of each suit plus two communal sets of four. For five, add one communal set. For six, everyone brings four. Keep the total at six of each suit and agree on size. Adding two more sets allows partners to finish in the same suit, which changes the game.

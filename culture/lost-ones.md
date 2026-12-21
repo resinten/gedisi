@@ -4,7 +4,7 @@ A person can be born a great distance from the people holding them.
 
 In the spirit world, the voices of a child's own household may reach them as faintly as a crew singing on the far side of the bay. Every voice remains distinct. Sometimes the child can hear another tribe, hundreds of miles inland, as clearly as someone speaking beside their bed.
 
-## Two trial words
+## Two accepted words
 
 **leu** /lɔɪ/ · one syllable, rhymes with boy. A Lost One, someone born spiritually distant. This says nothing about their ability to love the people who raised them. Save a different word for someone who has lost the trail.
 

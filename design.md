@@ -38,7 +38,9 @@ Charen and Charan differ by one vowel. Try Cheven / Chevan and Daren / Daran to 
 
 Daran was the only rejection in round three. In round four, B and C led, with Daron the exception. Silin was uncomfortable and Koron uncertain. Group A remains unscored. Record comfort in speech separately from aesthetic appeal. Try three repetitions in a sentence, including the transition from the preceding word. A stumble on one speaker’s first attempt is weak evidence.
 
-Try the new diphthong in *Leu* (one beat), *Leuven* (two) and *Meurel* (two). Compare *Oeven* and *Euven* aloud. Keep these vowel pairs intact when dividing syllables. The first two trial names appear in [the Lost Ones](culture/lost-ones.md).
+Try the new diphthong in *Leu* (one beat), *Leuven* (two) and *Meurel* (two). Compare *Oeven* and *Euven* aloud. Keep these vowel pairs intact when dividing syllables. The first two forms are accepted and appear in [the Lost Ones](culture/lost-ones.md).
+
+Teumel, Veuver, Serach, Veren, Vilavel and Melen passed the sound audition. Veuver felt good after silent articulation despite an uncertain first impression. All six await meanings.
 
 Run [wordgen.py](wordgen.py) with an optional integer seed. Each round has two controlled pairs and eight new sound trials, including two eu forms. The generator treats oe and ae alike when checking against earlier auditions and the current round. Check the full lexicon before adopting a form.
 
