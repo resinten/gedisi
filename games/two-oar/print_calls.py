@@ -16,12 +16,12 @@ for i in range(6):
     c.setStrokeColor(HexColor("#A2B1B1"))
     c.rect(0,0,270,240)
     text(12,216,"Kir Peyam Xepala",16,True)
-    text(12,201,"TWO OAR THIEF    /    GEDISI    /    TRIAL 02",8,True,"#146C64")
+    text(12,201,"TWO OAR THIEF    /    GEDISI    /    TRIAL 03",8,True,"#146C64")
     for j,(name,sound,gloss) in enumerate([
         ("Ha velen?", "hah VEH-len", "Ready?"),
         ("Ia. / Ke.", "EYE-uh / keh", "Yes. / No."),
         ("Kajir!", "KAH-jeer", "Faster!"),
-        ("Kajiren!", "KAH-jee-ren", "Slower!"),
+        ("Luma!", "LOO-mah", "Slower!"),
         ("Mila!", "MEE-lah", "Four!"),
         ("Xepala!", "SHEH-pah-lah", "Thief!"),
         ("Revel?", "REH-vel", "Again?"),

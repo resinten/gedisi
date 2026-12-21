@@ -22,7 +22,7 @@ def line(y):
 
 
 def header(n):
-    label(36,751,"G E D I S I    /    F I E L D   G A M E S                                    PLAYTEST   02     /     "+n,10,"Helvetica-Bold",teal)
+    label(36,751,"G E D I S I    /    F I E L D   G A M E S                                    PLAYTEST   03     /     "+n,10,"Helvetica-Bold",teal)
     line(738)
 
 

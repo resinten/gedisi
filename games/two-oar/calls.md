@@ -28,7 +28,7 @@ Try the rest between rounds or while demonstrating the rules. Leave the reach si
 | Rehearse the pulse | Tibi. Rekam. | Left. Right. Then stay silent for one beat. |
 | Mark an example | Pekon kora. | Touch a tile. |
 | Pick up the pace | Kajir! | Faster! |
-| Warn about rushing | Kajiren! | Slower! |
+| Warn about rushing | Luma! | Slower! |
 | Regroup | Kulor. Ha belach? | Stop. Does this feel right? |
 | Reply | Ia. / Ke belach. | Yes. / Feels off. |
 | Teach a guard | Pesor mali! | Guard the fire! |
@@ -44,7 +44,7 @@ Try the rest between rounds or while demonstrating the rules. Leave the reach si
 | Finish together | Vilavel! | Shared win! |
 | Ask for another | Ha mobel ti? | Will you play? |
 
-These are trial lines. Commands omit the listener. Suit names can stand for tiles. Short calls such as *Revel?* use rising intonation. Full yes/no questions take *ha*. Time comes from context here. Pronounce *ia* EYE-uh. Try *velen* (VEH-len) for ready alongside *vel* (start). The tempo calls use fast and slow as instructions. Listen through the final syllable before changing tempo.
+These are trial lines. Commands omit the listener. Suit names can stand for tiles. Short calls such as *Revel?* use rising intonation. Full yes/no questions take *ha*. Time comes from context here. Pronounce *ia* EYE-uh. Try *velen* (VEH-len) for ready alongside *vel* (start). The tempo calls use fast and slow as instructions. Call *Kajir!* (KAH-jeer) or *Luma!* (LOO-mah) over the taps. Their first syllables distinguish the directions. Keep the reach silent.
 
 **Kora do Kir Peyam** means “tiles for Two Oar” in the proposed intended-use construction. The full set label is *Kora do Kir Peyam Xepala*.
 
@@ -94,7 +94,7 @@ The last column identifies a [Take 2 root or derived English entry](https://gith
 | Rhythm | rufa | together | TOGETHER |
 | Rhythm | velen | ready | trial |
 | Rhythm | kajir | fast | FAST |
-| Rhythm | kajiren | slow | slow |
+| Rhythm | luma | slow | trial |
 | Rhythm | kenonen | late | late |
 | Rhythm | belach | in tune | field |
 | Action | mobel | play | PLAY |

@@ -2,7 +2,13 @@
 
 A Gedisi table game after [The Third Oar](../../learning/third-oar.md). The two taps are the rowers. The missing stroke belongs to whoever reaches. Play at a small table where everyone can reach the farthest row. Run `python games/two-oar/print_kit.py` with ReportLab installed to create the two-page US Letter kit in the current directory.
 
-The second print trial uses 24 squares of 2½ inches, twelve per sheet. Print at 100% on US Letter. Try a compact 6 × 4 layout (15 × 10 inches) before making room for hands. The pale grain and corner carvings suggest a traditional wooden set. Stone could carry the same incised signs.
+The third print trial uses 24 squares of 2½ inches, twelve per sheet. Print at 100% on US Letter. Try a compact 6 × 4 layout (15 × 10 inches) before making room for hands. The pale grain and corner carvings suggest a traditional wooden set. Stone could carry the same incised signs.
+
+## The fourth tile
+
+A first set comes with three finished tiles and one blank. The recipient completes the missing suit by hand. A parent might steady the wood or show how to mark the stone. The last stroke belongs to the new player.
+
+One family custom to try is signing the back of each tile. Years later you can turn the set over and see who made the first three and how small your own handwriting was.
 
 ## Teach it in two cycles
 
