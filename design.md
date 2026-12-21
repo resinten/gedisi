@@ -25,9 +25,15 @@ Lir (sea), mir (three) and kir (two) rhyme with English leer, meer and keer. Tes
 
 ## Sound audition 01
 
-Brian selected Aelir, Charen, Miravel, Oeren and especially Belach, which sounded magical. Keep all five unassigned. The spelling Oeren is a favorite even while its vowel remains provisional.
+Brian selected Aelir, Charen, Miravel, Oeren and especially Belach, which sounded magical. The first assignment is [belach](lexicon/belach.md). The spelling Oeren is a favorite even while its vowel remains provisional.
 
-Run [wordgen.py](wordgen.py) with an optional integer seed. The short list samples hand-written syllable patterns with twice as many slots for Belach, including a softer ending for comparison. These are stylistic probes. They are not derived words or established ancestors. The generator folds oe into ae when screening duplicates within a round and against the anchors. Check the full lexicon before adopting any form.
+## Sound audition 02
+
+Favorites were Kelach, Meren, Vilaven, Oeven, Derach and Milavel. Charan and Chalan had less appeal. Aemir, Delen, Aelin and Oerel received no rating.
+
+Charen and Charan differ by one vowel. Try Cheven / Chevan and Daren / Daran to see whether the preference extends beyond that one pair. Keep initial ch available. The ending of belach carries no assigned grammatical or spiritual meaning on its own.
+
+Run [wordgen.py](wordgen.py) with an optional integer seed. Each round has two controlled pairs and eight new sound trials. The generator treats oe and ae alike when checking against earlier auditions and the current round. Check the full lexicon before adopting a form.
 
 Take 2 used sh in shal. Write xal for six to retain the sound. Try dech for ten with the new loch sound. Compare dec aloud before freezing it. Avoid blindly respelling old x words.
 
