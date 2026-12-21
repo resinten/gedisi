@@ -1,4 +1,4 @@
-# Two Oar Thief · working title
+# Two Oar Thief · Kir Peyam Xepala
 
 A Gedisi table game after [The Third Oar](../../learning/third-oar.md). The two taps are the rowers. The missing stroke belongs to whoever reaches. Play at a small table where everyone can reach the farthest row. Run `python games/two-oar/print_kit.py` with ReportLab installed to create the two-page US Letter kit in the current directory.
 
@@ -23,6 +23,8 @@ Four or six players, partners opposite. Both must make four on the same reach. S
 - Touch your partner's third matching tile while they build their hand. If nobody attacks, you steal it yourself. This risk is intentional.
 
 ## Speak at the table
+
+[Open the calls and full vocabulary](calls.md). Run `python games/two-oar/print_calls.py` with ReportLab for six pocket cards on one sheet.
 
 | Cue | Meaning |
 |---|---|

@@ -6,7 +6,7 @@ We want to use Gedisi with friends at Renaissance faires and around a campfire. 
 
 ## Play around a table
 
-[Two Oar Thief](games/two-oar/) is a working title for a rhythm game for four to six. Print the tiles or bring your own.
+[Two Oar Thief](games/two-oar/) is a rhythm game for four to six. Print the tiles or bring your own.
 
 ## Play in your browser
 
