@@ -14,13 +14,13 @@ Celtic and Gaelic sounds lead. A secondary Arabic and Hebrew influence, especial
 | oe | /eɪ/ like ae | trial merger, reserve for historical spellings and names |
 | eu | /ɔɪ/ as in boy, one syllable | requested for trial |
 | ie | /ɪə/ as in near without r | still open |
-| ia | /aɪ.ə/ in Brian (BRY-uhn) | name reading, test productive use separately |
+| ia | /aɪ.ə/ in Brian (BRY-uhn) | also Ia (yes), EYE-uh |
 | a, e, o, u | /a ɛ o u/ | trial values |
 | g, r | hard g and a light tap, English r welcome | trial values |
 
 The three anchor readings are aen (AYN), lir (LEER) and Gedisi (GEH-dee-see). Try first-syllable stress for ordinary roots. Give names their speakers’ pronunciation. Brian keeps its initial br and two syllables.
 
-Before extending ia to everyday words, try Ia (yes) aloud as EYE-uh, ee-ah and yah. The field card spelling stays unchanged. For new roots prefer ae over oe and never rely on that spelling distinction to tell two meanings apart.
+Read Ia (yes) as EYE-uh. For new roots prefer ae over oe and never rely on that spelling distinction to tell two meanings apart.
 
 Lir (sea), mir (three) and kir (two) rhyme with English leer, meer and keer. Test the counting pair aloud against background noise at a faire.
 
@@ -59,3 +59,7 @@ Use light agglutination. For the first lessons allow at most one productive affi
 Preserve quantities as integers between parsing and speech. Decimal 12, dozenal 10 and dor all map to the same value. Never infer the base of an unmarked input from its digits. The CLI defaults to decimal for digit strings. A future English parser must distinguish one order for three loaves from three orders for one loaf.
 
 Retain the Take 2 order aen, kir, mir, mila and the place words dor, sul, bel. Fractions, ordinals, larger values and currency subdivisions are future work. Test roles, polarity and amounts independently of spelling.
+
+## Intended use · trial
+
+Use **do** (doh) between an item and its intended activity. *Kora do Kir Peyam* means tiles for Two Oar. This extends the earlier directional and purpose marker to nouns. Leave beneficiaries, duration and price open. The game label uses the bare noun generically.

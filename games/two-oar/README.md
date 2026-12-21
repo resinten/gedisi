@@ -2,6 +2,8 @@
 
 A Gedisi table game after [The Third Oar](../../learning/third-oar.md). The two taps are the rowers. The missing stroke belongs to whoever reaches. Play at a small table where everyone can reach the farthest row. Run `python games/two-oar/print_kit.py` with ReportLab installed to create the two-page US Letter kit in the current directory.
 
+The second print trial uses 24 squares of 2½ inches, twelve per sheet. Print at 100% on US Letter. Try a compact 6 × 4 layout (15 × 10 inches) before making room for hands. The pale grain and corner carvings suggest a traditional wooden set. Stone could carry the same incised signs.
+
 ## Teach it in two cycles
 
 Spread six tiles of each of four suits in the middle, face up. Four to six players start empty. Keep your hand face up in a row within everyone's reach. You can collect any mix. Four of one suit wins.

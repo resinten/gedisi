@@ -12,7 +12,7 @@ Play one game in your usual language. Put out the cards for the second. Teach on
 
 | When | Say | Meaning |
 |---|---|---|
-| Before the taps | Ha muwon? | Ready? |
+| Before the taps | Ha velen? | Ready? |
 | After all tiles move, on the next left tap | Mila! | Four! |
 | After the game | Revel? | Again? |
 
@@ -27,6 +27,7 @@ Try the rest between rounds or while demonstrating the rules. Leave the reach si
 | Seat partners | Redil, veren! | Partner, across from me! |
 | Rehearse the pulse | Tibi. Rekam. | Left. Right. Then stay silent for one beat. |
 | Mark an example | Pekon kora. | Touch a tile. |
+| Pick up the pace | Kajir! | Faster! |
 | Warn about rushing | Kajiren! | Slower! |
 | Regroup | Kulor. Ha belach? | Stop. Does this feel right? |
 | Reply | Ia. / Ke belach. | Yes. / Feels off. |
@@ -43,7 +44,9 @@ Try the rest between rounds or while demonstrating the rules. Leave the reach si
 | Finish together | Vilavel! | Shared win! |
 | Ask for another | Ha mobel ti? | Will you play? |
 
-These are trial lines. Commands omit the listener. Suit names can stand for tiles. Short calls such as *Revel?* use rising intonation. Full yes/no questions take *ha*. Time comes from context here. The pocket card tries *ia* as EE-ah for this session only.
+These are trial lines. Commands omit the listener. Suit names can stand for tiles. Short calls such as *Revel?* use rising intonation. Full yes/no questions take *ha*. Time comes from context here. Pronounce *ia* EYE-uh. Try *velen* (VEH-len) for ready alongside *vel* (start). The tempo calls use fast and slow as instructions. Listen through the final syllable before changing tempo.
+
+**Kora do Kir Peyam** means “tiles for Two Oar” in the proposed intended-use construction. The full set label is *Kora do Kir Peyam Xepala*.
 
 ## Counting rack
 
@@ -89,7 +92,7 @@ The last column identifies a [Take 2 root or derived English entry](https://gith
 | Rhythm | meren | the silent beat | trial |
 | Rhythm | poris | one cycle in play | TIME |
 | Rhythm | rufa | together | TOGETHER |
-| Rhythm | muwon | ready | READY |
+| Rhythm | velen | ready | trial |
 | Rhythm | kajir | fast | FAST |
 | Rhythm | kajiren | slow | slow |
 | Rhythm | kenonen | late | late |
@@ -121,6 +124,7 @@ The last column identifies a [Take 2 root or derived English entry](https://gith
 | Banter | miva | mine | trial |
 | Banter | tiva | yours | trial |
 | Banter | kul | good | GOOD |
+| Speech | do | for an intended use | trial |
 | Speech | ha | question marker | field |
 | Speech | ia | yes | field |
 | Speech | ke | no or negate | field |

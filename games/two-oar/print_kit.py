@@ -22,7 +22,7 @@ def line(y):
 
 
 def header(n):
-    label(36,751,"G E D I S I    /    F I E L D   G A M E S                                    PLAYTEST   01     /     "+n,10,"Helvetica-Bold",teal)
+    label(36,751,"G E D I S I    /    F I E L D   G A M E S                                    PLAYTEST   02     /     "+n,10,"Helvetica-Bold",teal)
     line(738)
 
 
@@ -31,7 +31,7 @@ label(36,692,"Two Oar Thief",41,"Times-Bold")
 label(36,666,"4-6 players   /   24 tiles   /   No caller, no fixed tempo",13,"Helvetica-Bold",teal)
 sections = [
 ("Set the table",[
-"Cut page two along the grid. Scatter all 24 tiles face up within reach. Start with empty",
+"Cut pages 2 and 3 on the grid. Scatter all 24 tiles face up within reach. Start with empty",
 "hands. Your hand is a face-up row on the table in front of you. Keep every tile reachable.",
 "Win with four of one suit. Other tiles in your row are fine. Practice two empty cycles first."]),
 ("Left. Right. Reach.",[
@@ -65,15 +65,35 @@ label(36,y-15,"Ha belach?    Does it feel right?                  Belach.    It 
 label(36,y-37,"Aen  /  one       Kir  /  two       Mir  /  three       Mila  /  four       Kir dor  /  two dozen",11)
 assert y>70
 c.showPage()
-header("2")
-label(36,703,"Two Oar Thief",26,"Times-Bold")
-label(36,680,"Print single-sided on card stock. Cut 24 squares. Each column is one suit.",11)
 suits=[("LIR","SEA","#135687"),("MALI","FIRE","#B33321"),("VEN","WIND","#006951"),("TEL","EARTH","#805109")]
-for i,(name,meaning,color) in enumerate(suits):
-    for j in range(6):
+for page in range(2):
+    label(306,764,"KORA DO KIR PEYAM    /    2.5 INCH TILES    /    SHEET %d OF 2" % (page+1),8,"Helvetica-Bold",ink,True)
+    for index in range(12):
+        i = index // 3
+        name,meaning,color = suits[i]
         c.saveState()
-        c.translate(156+100*i,610-100*j)
+        c.translate(126+180*(index%3),666-180*i)
+        c.scale(1.8,1.8)
+        c.setFillColor(HexColor("#F6EAD4"))
+        c.roundRect(-47,-47,94,94,9,stroke=0,fill=1)
+        c.setStrokeColor(HexColor("#EAD8B9"))
+        c.setLineWidth(.32)
+        for n in range(-40,41,3):
+            a=3*sin(index+page*12+n)
+            c.bezier(-42,n,-15,n+a,20,n-a,42,n)
+        c.setStrokeColor(HexColor("#FFFFFF"))
+        c.setLineWidth(1)
+        c.roundRect(-44,-46,90,90,8,stroke=1,fill=0)
         c.setStrokeColor(HexColor(color))
+        for angle in range(4):
+            c.rotate(90)
+            path=c.beginPath()
+            path.moveTo(28,34)
+            for point in [(34,29),(39,34),(34,39)]:
+                path.lineTo(*point)
+            path.close()
+            c.setLineWidth(.85)
+            c.drawPath(path,stroke=1,fill=0)
         c.setFillColor(HexColor(color))
         c.setLineWidth(1.4)
         c.roundRect(-45,-45,90,90,8,stroke=1,fill=0)
@@ -100,8 +120,9 @@ for i,(name,meaning,color) in enumerate(suits):
             for x in [-14,14]:
                 c.rect(x-10,-10,20,20,stroke=0,fill=1)
         c.restoreState()
-c.setStrokeColor(HexColor("#9BA8AA"))
-c.setLineWidth(.45)
-c.grid([106+100*i for i in range(5)],[60+100*i for i in range(7)])
-label(306,36,"Lir and mali are field words. Ven and tel are trial carryovers from Take 2.",9,"Helvetica",ink,True)
+    c.setStrokeColor(HexColor("#87918F"))
+    c.setLineWidth(.45)
+    c.grid([36+180*i for i in range(4)],[36+180*i for i in range(5)])
+    label(306,23,"Print at actual size on US Letter. Cut on the gray lines.",8,"Helvetica",ink,True)
+    c.showPage()
 c.save()
