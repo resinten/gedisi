@@ -1,0 +1,32 @@
+import unittest
+from gedisi import LIMIT, Request, dozenal, parse, spell
+
+
+class FieldTest(unittest.TestCase):
+    def test_all_numbers(self):
+        for n in range(LIMIT):
+            self.assertEqual(parse(spell(n)), n)
+            self.assertEqual(int(dozenal(n), 12), n)
+
+    def test_examples(self):
+        for n, text in [(0, "pakum"), (1, "aen"), (2, "kir"), (3, "mir"),
+                        (4, "mila"), (12, "dor"), (13, "dor aen"),
+                        (47, "mir dor gam"), (144, "sul"), (1728, "bel"),
+                        (2026, "bel kir sul dech")]:
+            self.assertEqual(spell(n), text)
+
+    def test_invalid(self):
+        for s in ["", "aen dor", "mir kir", "dor sul", "dor dor", "pakum kir"]:
+            with self.assertRaises(ValueError):
+                parse(s)
+        for n in [-1, LIMIT, True, 1.2]:
+            with self.assertRaises(ValueError):
+                spell(n)
+
+    def test_exchange(self):
+        self.assertEqual(Request("loaf", 3, "you", True).render(), "Ha var ti mir puror?")
+        self.assertEqual(Request("loaf", 2).render(), "Var mi kir puror.")
+        self.assertEqual(Request("water", negative=True).render(), "Ke var mi mer.")
+        self.assertEqual(Request("tent", 13, "you", True, True).render(), "Ha ke var ti dor aen ro?")
+        with self.assertRaises(ValueError):
+            Request("water", 2).render()
