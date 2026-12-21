@@ -1,0 +1,88 @@
+"""First Gedisi field grammar and dozenal number adapter."""
+import argparse
+from dataclasses import dataclass
+
+DIGITS = "pakum aen kir mir mila fen xal tem mos bas dech gam".split()
+PLACES = [(1728, "bel"), (144, "sul"), (12, "dor")]
+LIMIT = 12**4
+SYMBOLS = "0123456789AB"
+
+
+def spell(n: int) -> str:
+    if type(n) is not int or not 0 <= n < LIMIT:
+        raise ValueError("Use a whole number from 0 to 20735.")
+    words = []
+    for value, name in PLACES:
+        count, n = divmod(n, value)
+        if count > 1:
+            words.append(DIGITS[count])
+        if count:
+            words.append(name)
+    if n or not words:
+        words.append(DIGITS[n])
+    return " ".join(words)
+
+
+def parse(text: str) -> int:
+    words = text.lower().split()
+    total = 0
+    factor = None
+    places = {name: value for value, name in PLACES}
+    for word in words:
+        if word in DIGITS:
+            factor = DIGITS.index(word)
+        elif word in places:
+            total += (1 if factor is None else factor) * places[word]
+            factor = None
+        else:
+            raise ValueError(f"Unknown numeral {word!r}")
+    total += factor or 0
+    # Require canonical spelling to reject doubled digits and misplaced powers.
+    if spell(total).split() != words:
+        raise ValueError("Unexpected numeral order or redundant digit.")
+    return total
+
+
+def dozenal(n: int) -> str:
+    spell(n)
+    result = ""
+    while n:
+        n, digit = divmod(n, 12)
+        result = SYMBOLS[digit] + result
+    return result or "0"
+
+
+@dataclass(frozen=True)
+class Request:
+    item: str
+    count: int | None = None
+    speaker: str = "I"
+    question: bool = False
+    negative: bool = False
+
+    def render(self) -> str:
+        noun = {"loaf": "puror", "tent": "ro", "coin": "kavas", "water": "mer"}[self.item]
+        if self.item == "water" and self.count is not None:
+            raise ValueError("Water needs a unit.")
+        subject = {"I": "mi", "you": "ti"}[self.speaker]
+        words = ["ha" if self.question else "", "ke" if self.negative else "",
+                 "var", subject, spell(self.count) if self.count is not None else "", noun]
+        return " ".join(filter(None, words)).capitalize() + ("?" if self.question else ".")
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("value", help="decimal digits or a quoted Gedisi numeral")
+    cli.add_argument("--base12", action="store_true", help="interpret digits using 0–9 A B")
+    args = cli.parse_args()
+    try:
+        value = args.value.strip()
+        if args.base12:
+            if not value or any(c not in SYMBOLS for c in value.upper()):
+                raise ValueError("Expected dozenal digits 0–9 A B.")
+            n = int(value, 12)
+        else:
+            n = int(value) if value.isdecimal() else parse(value)
+        print(f"{n} decimal = {dozenal(n)} dozenal = {spell(n)}")
+    except ValueError as exc:
+        cli.error(str(exc))
