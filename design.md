@@ -9,7 +9,7 @@ Celtic and Gaelic sounds lead. A secondary Arabic and Hebrew influence, especial
 | x | /ʃ/ as in ship | requested |
 | c | /tʃ/ as in church | requested |
 | ch | /x/ as in loch | requested |
-| i | /i/ as in see | proposed default based on lir and Gedisi, replacing the earlier sit trial |
+| i | /i/ as in see | confirmed in lir, mir, kir and Gedisi |
 | ae | /eɪ/ as in lane | aen rhymes with lane |
 | oe | /eɪ/ like ae | trial merger, reserve for historical spellings and names |
 | ie | /ɪə/ as in near without r | still open |
@@ -21,7 +21,13 @@ The three anchor readings are aen (AYN), lir (LEER) and Gedisi (GEH-dee-see). Tr
 
 Before extending ia to everyday words, try Ia (yes) aloud as EYE-uh, ee-ah and yah. The field card spelling stays unchanged. For new roots prefer ae over oe and never rely on that spelling distinction to tell two meanings apart.
 
-Try lir, mir, kir, mer in random order without showing the listener the words. Test whether mir and kir should rhyme with lir before finalizing the general i rule.
+Lir (sea), mir (three) and kir (two) rhyme with English leer, meer and keer. Test the counting pair aloud against background noise at a faire.
+
+## Sound audition 01
+
+Brian selected Aelir, Charen, Miravel, Oeren and especially Belach, which sounded magical. Keep all five unassigned. The spelling Oeren is a favorite even while its vowel remains provisional.
+
+Run [wordgen.py](wordgen.py) with an optional integer seed. The short list samples hand-written syllable patterns with twice as many slots for Belach, including a softer ending for comparison. These are stylistic probes. They are not derived words or established ancestors. The generator folds oe into ae when screening duplicates within a round and against the anchors. Check the full lexicon before adopting any form.
 
 Take 2 used sh in shal. Write xal for six to retain the sound. Try dech for ten with the new loch sound. Compare dec aloud before freezing it. Avoid blindly respelling old x words.
 
