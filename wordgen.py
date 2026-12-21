@@ -3,15 +3,18 @@ import random
 import sys
 from itertools import product
 
-# Each tuple is a sequence of syllables. Two slots let us audition
-# Belach-like forms against a change of ending in the same round.
+# Keep all rated and unrated forms out of future rounds.
+FAVORITES = "Aelir Charen Miravel Oeren Belach Kelach Meren Vilaven Oeven Derach Milavel".split()
+LESS_LIKED = ["Charan", "Chalan"]
+UNRATED = ["Aemir", "Delen", "Aelin", "Oerel"]
+
+# Hand-tuned from round two. Test the final vowel in matched pairs
+# without inferring that initial ch is generally disfavored.
 PATTERNS = {
-    "Belach": [("be de me ve ke", "lach rach nach"),
-               ("be de me ve ke", "lan lar len ren")],
-    "Charen": [("cha che cho", "ren ran lan vel")],
-    "Miravel": [("mi li ki vi", "ra la", "vel ven mel")],
-    "Aelir": [("ae", "lir mir vin ril lin")],
-    "Oeren": [("oe", "ren rel lan ven")],
+    "Belach": [("be de me ve ke se", "lach rach")],
+    "Meren": [("me ve ke se te", "ren len")],
+    "Vilaven": [("mi li ki vi", "ra la", "vel ven")],
+    "Oeven": [("oe ae", "len mel sel ver del")],
 }
 
 
@@ -21,7 +24,14 @@ def sound_key(word):
 
 def audition(seed=3):
     rng = random.Random(seed)
-    used = {sound_key(w) for w in PATTERNS}
+    used = {sound_key(w) for w in FAVORITES + LESS_LIKED + UNRATED}
+    for onset in rng.sample(["cha", "che", "cho", "ma", "da", "va"], 2):
+        consonant = rng.choice("rlv" if onset != "cha" else "vm")
+        for vowel in "ea":
+            end = consonant + vowel + "n"
+            word = onset + end
+            used.add(sound_key(word))
+            yield "contrast", word.capitalize(), onset + "-" + end
     for _ in range(2):
         for anchor, patterns in PATTERNS.items():
             for pattern in patterns:
