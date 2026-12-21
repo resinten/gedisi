@@ -8,13 +8,23 @@ FAVORITES = "Aelir Charen Miravel Oeren Belach Kelach Meren Vilaven Oeven Derach
 LESS_LIKED = ["Charan", "Chalan"]
 UNRATED = ["Aemir", "Delen", "Aelin", "Oerel"]
 
+ACCEPTED = (
+    "Cheven Chevan Daren Melach Seren Liraven Aelen Berach Teren Kiravel Oemel "
+    "Beran Moran Kiran Malen Chalir Tavan Kaman Basan Xavan Canach Davach "
+    "Merel Oelor Beleren"
+).split()
+LESS_LIKED += ["Daran", "Daron", "Silin"]
+PENDING = "Koron Barach Malach Saravel Calaven Taran Valan".split()
+RESERVED = ["Leu", "Leuven"]
+REVIEWED = FAVORITES + LESS_LIKED + UNRATED + ACCEPTED + PENDING + RESERVED
+
 # Hand-tuned from round two. Test the final vowel in matched pairs
 # without inferring that initial ch is generally disfavored.
 PATTERNS = {
     "Belach": [("be de me ve ke se", "lach rach")],
     "Meren": [("me ve ke se te", "ren len")],
     "Vilaven": [("mi li ki vi", "ra la", "vel ven")],
-    "Oeven": [("oe ae", "len mel sel ver del")],
+    "eu": [("eu meu seu teu veu", "len mel sel ver del")],
 }
 
 
@@ -24,14 +34,16 @@ def sound_key(word):
 
 def audition(seed=3):
     rng = random.Random(seed)
-    used = {sound_key(w) for w in FAVORITES + LESS_LIKED + UNRATED}
-    for onset in rng.sample(["cha", "che", "cho", "ma", "da", "va"], 2):
-        consonant = rng.choice("rlv" if onset != "cha" else "vm")
-        for vowel in "ea":
-            end = consonant + vowel + "n"
-            word = onset + end
-            used.add(sound_key(word))
-            yield "contrast", word.capitalize(), onset + "-" + end
+    used = {sound_key(w) for w in REVIEWED}
+    pairs = []
+    for onset, consonant in product(["cha", "che", "cho", "ma", "da", "va"], "rlvm"):
+        pair = [(onset, consonant + v + "n") for v in "ea"]
+        if all(sound_key(a + b) not in used for a, b in pair):
+            pairs.append(pair)
+    for pair in rng.sample(pairs, 2):
+        for a, b in pair:
+            used.add(sound_key(a + b))
+            yield "contrast", (a + b).capitalize(), a + "-" + b
     for _ in range(2):
         for anchor, patterns in PATTERNS.items():
             for pattern in patterns:

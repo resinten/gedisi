@@ -1,0 +1,21 @@
+# The Lost Ones
+
+A person can be born a great distance from the people holding them.
+
+In the spirit world, the voices of a child's own household may reach them as faintly as a crew singing on the far side of the bay. Every voice remains distinct. Sometimes the child can hear another tribe, hundreds of miles inland, as clearly as someone speaking beside their bed.
+
+## Two trial words
+
+**leu** /lɔɪ/ · one syllable, rhymes with boy. A Lost One, someone born spiritually distant. This says nothing about their ability to love the people who raised them. Save a different word for someone who has lost the trail.
+
+**Leuven** /ˈlɔɪ.vɛn/ · LOY-ven. A reclusive order of wandering monastics devoted to finding the Lost Ones and bringing them to the tribes they believe the travelers belong with. In this draft the name belongs to the order as a whole. Leave the history of the ending open.
+
+## The listening journey
+
+A proposed custom for the order. At the end of each visit the monks ask to learn one piece of music that nobody thought worth teaching them. A rowing count. The tune for getting a reluctant goat across a plank. The little falling third a parent uses to call a child in from the rain.
+
+At the next settlement they sing these scraps for anyone who wishes to listen. Sometimes a listener supplies a missing line. Then the long work of tracing a voice begins.
+
+Whether the monks have found the right tribe remains a matter of judgment. One can hear a voice very clearly and still misunderstand what it asks.
+
+[Play The Third Oar](../learning/third-oar.md)

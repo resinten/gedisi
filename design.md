@@ -12,6 +12,7 @@ Celtic and Gaelic sounds lead. A secondary Arabic and Hebrew influence, especial
 | i | /i/ as in see | confirmed in lir, mir, kir and Gedisi |
 | ae | /eɪ/ as in lane | aen rhymes with lane |
 | oe | /eɪ/ like ae | trial merger, reserve for historical spellings and names |
+| eu | /ɔɪ/ as in boy, one syllable | requested for trial |
 | ie | /ɪə/ as in near without r | still open |
 | ia | /aɪ.ə/ in Brian (BRY-uhn) | name reading, test productive use separately |
 | a, e, o, u | /a ɛ o u/ | trial values |
@@ -33,7 +34,13 @@ Favorites were Kelach, Meren, Vilaven, Oeven, Derach and Milavel. Charan and Cha
 
 Charen and Charan differ by one vowel. Try Cheven / Chevan and Daren / Daran to see whether the preference extends beyond that one pair. Keep initial ch available. The ending of belach carries no assigned grammatical or spiritual meaning on its own.
 
-Run [wordgen.py](wordgen.py) with an optional integer seed. Each round has two controlled pairs and eight new sound trials. The generator treats oe and ae alike when checking against earlier auditions and the current round. Check the full lexicon before adopting a form.
+## Sound auditions 03 and 04
+
+Daran was the only rejection in round three. In round four, B and C led, with Daron the exception. Silin was uncomfortable and Koron uncertain. Group A remains unscored. Record comfort in speech separately from aesthetic appeal. Try three repetitions in a sentence, including the transition from the preceding word. A stumble on one speaker’s first attempt is weak evidence.
+
+Try the new diphthong in *Leu* (one beat), *Leuven* (two) and *Meurel* (two). Compare *Oeven* and *Euven* aloud. Keep these vowel pairs intact when dividing syllables. The first two trial names appear in [the Lost Ones](culture/lost-ones.md).
+
+Run [wordgen.py](wordgen.py) with an optional integer seed. Each round has two controlled pairs and eight new sound trials, including two eu forms. The generator treats oe and ae alike when checking against earlier auditions and the current round. Check the full lexicon before adopting a form.
 
 Take 2 used sh in shal. Write xal for six to retain the sound. Try dech for ten with the new loch sound. Compare dec aloud before freezing it. Avoid blindly respelling old x words.
 

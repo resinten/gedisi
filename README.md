@@ -4,6 +4,10 @@
 
 We want to use Gedisi with friends at Renaissance faires and around a campfire. Sailing shapes its imagery and gives us a third setting for practice. A beginner should be able to buy lunch long before they learn why a ship has ancestors.
 
+## Play in your browser
+
+[The Third Oar](learning/third-oar.md) is a short branching story for one reader or two friends. Follow the links to choose your replies. No installation needed. Read [the Lost Ones](culture/lost-ones.md) afterward.
+
 ## Start here
 
 1. Try [the two-person field card](learning/field-card.md) aloud. Swap roles and change the order.
