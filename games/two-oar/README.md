@@ -1,8 +1,8 @@
 # Two Oar Thief · Kir Peyam Xepala
 
-A Gedisi table game after [The Third Oar](../../learning/third-oar.md). The two taps are the rowers. The missing stroke belongs to whoever reaches. Play at a small table where everyone can reach the farthest row. Run `python games/two-oar/print_kit.py` with ReportLab installed to create the two-page US Letter kit in the current directory.
+A Gedisi table game after [The Third Oar](../../learning/third-oar.md). The two taps are the rowers. The missing stroke belongs to whoever reaches. Play at a small table where everyone can reach the farthest row. Run `python games/two-oar/print_kit.py` with ReportLab installed to create the three-page US Letter kit in the current directory.
 
-The third print trial uses 24 squares of 2½ inches, twelve per sheet. Print at 100% on US Letter. Try a compact 6 × 4 layout (15 × 10 inches) before making room for hands. The pale grain and corner carvings suggest a traditional wooden set. Stone could carry the same incised signs.
+The fourth print trial uses 24 squares of 2½ inches, twelve per sheet. Print at 100% on US Letter. Try a compact 6 × 4 layout (15 × 10 inches) before making room for hands. The pale grain and corner carvings suggest a traditional wooden set. Stone could carry the same incised signs.
 
 ## The fourth tile
 
@@ -14,14 +14,18 @@ One family custom to try is signing the back of each tile. Years later you can t
 
 Spread six tiles of each of four suits in the middle, face up. Four to six players start empty. Keep your hand face up in a row within everyone's reach. You can collect any mix. Four of one suit wins.
 
-1. Left tap. Right tap. Silent beat. Practice twice, then keep going. Let the table set the pace.
-2. On the silent beat touch one tile with your left fingertip or pass. Pick from anywhere, including your own row. No changing targets. Touch together before sliding.
-3. A lone finger slides the tile home. Two or more leave it in place. A late reach misses. If unclear, the tile stays. Resolve every target from where it started.
-4. Check all rows together on the next left tap. Call *Mila!* with four of a suit. Share a simultaneous win. Keep drumming otherwise. If hands tangle, stop, leave unresolved tiles in place, and use two empty cycles to find the pulse again.
+Practice two empty cycles. Let everyone set the tempo together.
+
+1. **Tibi.** Tap left.
+2. **Rekam.** Tap right.
+3. **Touch.** Land one left fingertip on any tile and hold it still. Guard your own tile the same way. Keep your hand back to pass. Claims lock now. Late fingers miss.
+4. **Pull.** A sole claimant pulls the tile home. Your own tile stays put. If two or more touched on three, everyone releases and the tile stays. Lifting last gives no advantage. Leave unclear claims in place.
+
+Check all rows together on the next left tap. Call *Mila!* with four of a suit. Share a simultaneous win. Keep drumming otherwise. If hands tangle, stop, leave unresolved tiles in place, and use two empty cycles to find the pulse again.
 
 ## Partners
 
-Four or six players, partners opposite. Both must make four on the same reach. Six per suit forces partners to choose different suits. If only one finishes, return just the newly acquired fourth to the middle before the next reach. Multiple winning pairs share the win. Try a silent round.
+Four or six players, partners opposite. Both must make four on the same pull. Six per suit forces partners to choose different suits. If only one finishes, return just the newly acquired fourth to the middle before the next reach. Multiple winning pairs share the win. Try a silent round.
 
 ## Rulings to try
 
@@ -43,10 +47,10 @@ Four or six players, partners opposite. Both must make four on the same reach. S
 | Ha belach? | Does the rhythm feel right? |
 | Belach. / Ke belach. | It does. / Something feels off. |
 
-Ask for the suit names while setting out the tiles. Let the third beat stay silent.
+Ask for the suit names while setting out the tiles. Leave the third and fourth beats silent.
 
 ## First three games
 
-Start solo. Have a spectator count how often a slide overruns the beat. If it happens often, test a longer third beat. Try partners next and tally how many early fourths get returned before a paired win. If the group stalls, trial a one-cycle grace period. Finally switch seats and note whether the closest tiles dominate.
+Start with individual wins. Count early pulls and missed left taps separately. If the next tap is hard to make, slow the whole pulse. Compare with the earlier combined touch and pull at the same tap tempo. Try partners next and tally how many early fourths get returned before a paired win. If the group stalls, trial a one-cycle grace period. Finally switch seats and note whether the closest tiles dominate.
 
 With personal sets, begin with four players bringing one of each suit plus two communal sets of four. For five, add one communal set. For six, everyone brings four. Keep the total at six of each suit and agree on size. Adding two more sets allows partners to finish in the same suit, which changes the game.

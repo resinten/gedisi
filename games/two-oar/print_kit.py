@@ -22,7 +22,7 @@ def line(y):
 
 
 def header(n):
-    label(36,751,"G E D I S I    /    F I E L D   G A M E S                                    PLAYTEST   03     /     "+n,10,"Helvetica-Bold",teal)
+    label(36,751,"G E D I S I    /    F I E L D   G A M E S                                    PLAYTEST   04     /     "+n,10,"Helvetica-Bold",teal)
     line(738)
 
 
@@ -34,15 +34,15 @@ sections = [
 "Cut pages 2 and 3 on the grid. Scatter all 24 tiles face up within reach. Start with empty",
 "hands. Your hand is a face-up row on the table in front of you. Keep every tile reachable.",
 "Win with four of one suit. Other tiles in your row are fine. Practice two empty cycles first."]),
-("Left. Right. Reach.",[
-"Tap left, tap right, then leave a silent beat. On that beat everyone touches one tile with",
-"a left fingertip. A tile in the middle, a rival's row or your own row is fair game. You can pass.",
-"Commit together. No switching. Touch first and slide only after you see the other fingers."]),
-("One finger moves it. Two or more leave it.",[
-"Alone on a tile? Slide it into your row. Alone on your own tile? It stays. A contested tile",
-"stays exactly where it was, even with three hands on it. That is how you guard a tile.",
-"Slide on the quiet beat and lift for the next tap. Slow together if needed. A late reach",
-"misses. If a claim is unclear, leave that tile in place. Keep the pulse going."]),
+("1   Left      2   Right      3   Touch      4   Pull",[
+"Tap left, then right. On three, touch one tile with a left fingertip and hold until four.",
+"Choose the middle, a rival's row or your own row. To pass, keep your hand back.",
+"Everyone commits on three. No switching, late claims or early pulls."]),
+("On four, pull only if you were alone",[
+"One finger on three? Pull the tile into your row on four. Your own tile stays put.",
+"Two or more fingers? Everyone lets go on four. The tile stays even if you lift last.",
+"Guard by touching your own tile. Leave unclear claims in place. Keep the last two",
+"beats free of drumming. The table can slow down together to finish the pull."]),
 ("Count after all moves",[
 "Check the whole table as the next left tap lands. Gaining a fourth while losing one of",
 "that suit leaves three. All who finish together share the win. Call Mila! and stop.",

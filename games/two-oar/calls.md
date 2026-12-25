@@ -16,7 +16,7 @@ Play one game in your usual language. Put out the cards for the second. Teach on
 | After all tiles move, on the next left tap | Mila! | Four! |
 | After the game | Revel? | Again? |
 
-Try the rest between rounds or while demonstrating the rules. Leave the reach silent. A call never claims a tile or overrides a collision.
+Try the rest between rounds or while demonstrating the rules. Keep touch and pull silent during play. A call never claims a tile or overrides a collision.
 
 ## Speak through a round
 
@@ -25,7 +25,8 @@ Try the rest between rounds or while demonstrating the rules. Leave the reach si
 | Count out the set | Kir dor kora. | Twenty-four tiles. |
 | Check a suit | Xal lir. | Six seas. |
 | Seat partners | Redil, veren! | Partner, across from me! |
-| Rehearse the pulse | Tibi. Rekam. | Left. Right. Then stay silent for one beat. |
+| Rehearse the pulse | Tibi. Rekam. | Left. Right. Touch on three and pull on four, both silent. |
+| Rehearse beats 3 and 4 | Pekon. Mader. | Touch. Slide toward you. |
 | Mark an example | Pekon kora. | Touch a tile. |
 | Pick up the pace | Kajir! | Faster! |
 | Warn about rushing | Luma! | Slower! |
@@ -89,7 +90,7 @@ The last column identifies a [Take 2 root or derived English entry](https://gith
 | Rhythm | kehon | pulse or rhythm | PULSE |
 | Rhythm | pafin | drum | DRUM |
 | Rhythm | kut | one tap | trial |
-| Rhythm | meren | the silent beat | trial |
+| Rhythm | meren | the silent touch on three | trial |
 | Rhythm | poris | one cycle in play | TIME |
 | Rhythm | rufa | together | TOGETHER |
 | Rhythm | velen | ready | trial |

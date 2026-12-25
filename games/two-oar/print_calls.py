@@ -16,7 +16,7 @@ for i in range(6):
     c.setStrokeColor(HexColor("#A2B1B1"))
     c.rect(0,0,270,240)
     text(12,216,"Kir Peyam Xepala",16,True)
-    text(12,201,"TWO OAR THIEF    /    GEDISI    /    TRIAL 03",8,True,"#146C64")
+    text(12,201,"TWO OAR THIEF    /    GEDISI    /    TRIAL 04",8,True,"#146C64")
     for j,(name,sound,gloss) in enumerate([
         ("Ha velen?", "hah VEH-len", "Ready?"),
         ("Ia. / Ke.", "EYE-uh / keh", "Yes. / No."),
@@ -33,7 +33,7 @@ for i in range(6):
     c.line(12,84,258,84)
     text(12,68,"Lir / sea      Mali / fire      Ven / wind      Tel / earth",9,True)
     text(12,52,"Aen / 1       Kir / 2       Mir / 3       Mila / 4",10)
-    text(12,32,"Tap left. Tap right. Reach in silence.",11,True,"#146C64")
-    text(12,16,"Call Mila! on the next left tap if you still have four.",9)
+    text(12,32,"1 Left.   2 Right.   3 Touch.   4 Pull.",11,True,"#146C64")
+    text(12,16,"Hold until 4. Pull if alone. Call Mila! on the next 1.",9)
     c.restoreState()
 c.save()
