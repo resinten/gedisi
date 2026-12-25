@@ -34,6 +34,34 @@ Try loss of unstressed final **i** after **l** or **r** in two-syllable words wi
 
 We constructed the first three inputs to fit their outputs. An equally simple alternative is that all three words were already short. The ferry story gives people a reason to exchange words, but it cannot tell us which vowels they lost.
 
+## Field notes from the shore and the open country
+
+These three experiences come from Brian. The Gedisi names are sound trials drawn from his earlier favorites. The possible sayings and scenes are inventions. No common ancestry is assumed.
+
+### Kelach · KEH-lakh
+
+A low swell you recognize will stand much taller when it reaches a particular shallow patch. You can point to it while the surface still looks almost flat. By the time a hollow has formed beneath the crest, the moment for this word has passed.
+
+At the ferry landing, a child points to the biggest wave. Her aunt points a little farther out. “Watch the small one by the post.” The child learns where the sandbar runs.
+
+Try a figurative use for potential that depends on a meeting. A quiet singer might be a *kelach* to someone who knows the room in which that voice will carry.
+
+### Teumel · TOY-mel
+
+The turn of the wind that brings a sudden, substantial fall in temperature. The remembered Oklahoma example is a drop of about 25°F in twenty minutes. The numbers describe the scale of change. They set no threshold for the word.
+
+“The smoke came back across the yard. By the time we finished taking down the washing, I could hardly work the pegs.”
+
+A cold wind blowing steadily from the same direction all afternoon no longer marks the turn.
+
+### Vilaven · VEE-lah-ven
+
+A strong, sustained wind felt pushing across the body and lifting it at once, as though it could take you along. Two fronts meeting is one setting the speaker imagines. The word requires only the sensation. A single shove that throws you off balance lacks the sustained upward pull.
+
+“I leaned into it and for a moment I thought I weighed less.”
+
+Try the word at a gathering when the singing takes hold of someone who came only to listen. Compare *belach*, the sense of being in tune. You can feel the pull of a song before you know if you want to join it.
+
 ## Next open thread
 
 Test both accounts against one new family. Design a compound whose second member changes the stress environment or preserves a medial vowel. Specify the boundary and order of changes before comparing the outputs. Include a case that should remain unchanged and check for collisions with modern words. Retain the simpler history if an earlier vowel buys us nothing.
