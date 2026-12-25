@@ -62,8 +62,10 @@ A strong, sustained wind felt pushing across the body and lifting it at once, as
 
 Try the word at a gathering when the singing takes hold of someone who came only to listen. Compare *belach*, the sense of being in tune. You can feel the pull of a song before you know if you want to join it.
 
+## [The second fire](second-fire.md)
+
+Notebook 02 tests the two histories against a landing fire. The inherited-vowel proposal also predicts a change to *mali* in isolation. Keep the modern stems while that question remains open.
+
 ## Next open thread
 
-Test both accounts against one new family. Design a compound whose second member changes the stress environment or preserves a medial vowel. Specify the boundary and order of changes before comparing the outputs. Include a case that should remain unchanged and check for collisions with modern words. Retain the simpler history if an earlier vowel buys us nothing.
-
-A later historical question is who could establish a hearth at the landing. Follow the two accounts through one concrete dispute, keeping spiritual kinship distinct from physical distance and residence.
+Follow the first night the new household has no dry wood. Which bank owes the fuel, and who has the right to ask? Try two short exchanges that distinguish asking for a gift from calling in a shared obligation. Check whether context and existing words can carry that difference before adding a particle. Keep spiritual kinship and rights of residence distinct.
