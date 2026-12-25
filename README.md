@@ -12,6 +12,10 @@ We want to use Gedisi with friends at Renaissance faires and around a campfire. 
 
 [The Third Oar](learning/third-oar.md) is a short branching story for one reader or two friends. Follow the links to choose your replies. No installation needed. Read [the Lost Ones](culture/lost-ones.md) afterward.
 
+## Proto-Gedisi and world history
+
+[The ferry settlements](history/README.md) opens the historical notebook. Reconstructions are proposals. The field cards remain usable as written.
+
 ## Start here
 
 1. Try [the two-person field card](learning/field-card.md) aloud. Swap roles and change the order.
