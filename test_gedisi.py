@@ -1,5 +1,5 @@
 import unittest
-from gedisi import LIMIT, Request, dozenal, parse, spell
+from gedisi import LIMIT, Request, Supply, dozenal, parse, spell
 
 
 class FieldTest(unittest.TestCase):
@@ -22,6 +22,17 @@ class FieldTest(unittest.TestCase):
         for n in [-1, LIMIT, True, 1.2]:
             with self.assertRaises(ValueError):
                 spell(n)
+
+    def test_supply(self):
+        self.assertEqual(Supply("firewood", "landing fire").render(),
+                         "Ha pas ti axom do lirmali?")
+        self.assertEqual(Supply("firewood", giver="I", question=False).render(),
+                         "Pas mi axom.")
+        self.assertEqual(Supply("water").render(), "Ha pas ti mer?")
+        self.assertEqual(Supply("tile", "Two Oar").render(),
+                         "Ha pas ti kora do kir peyam?")
+        with self.assertRaises(KeyError):
+            Supply("firewood", "your obligation").render()
 
     def test_exchange(self):
         self.assertEqual(Request("loaf", 3, "you", True).render(), "Ha var ti mir puror?")

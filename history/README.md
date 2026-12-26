@@ -66,6 +66,10 @@ Try the word at a gathering when the singing takes hold of someone who came only
 
 Notebook 02 tests the two histories against a landing fire. The inherited-vowel proposal also predicts a change to *mali* in isolation. Keep the modern stems while that question remains open.
 
+## [Whose turn?](third-bundle.md)
+
+Notebook 03 gives the departing crew a duty to leave fuel at the far landing. The keeper may send a child to collect it. Neither a duty nor a voice in the ancestral choir settles the family's right to build.
+
 ## Next open thread
 
-Follow the first night the new household has no dry wood. Which bank owes the fuel, and who has the right to ask? Try two short exchanges that distinguish asking for a gift from calling in a shared obligation. Check whether context and existing words can carry that difference before adding a particle. Keep spiritual kinship and rights of residence distinct.
+Follow the cook's daughter into the hearth hearing. One bank calls the keeper a *dil* who can open the pot. The other points out that guests can do that too after a few winters. Find a practical test of residence that would give a different answer for a traveling *leu* and a long-term guest without making spiritual proximity a condition of belonging. Try one exchange about staying overnight versus making a home. Check existing roots before adding one.

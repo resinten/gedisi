@@ -70,6 +70,27 @@ class Request:
         return " ".join(filter(None, words)).capitalize() + ("?" if self.question else ".")
 
 
+@dataclass(frozen=True)
+class Supply:
+    """A transfer question. Purpose alone says nothing about who owes a turn."""
+    item: str
+    purpose: str | None = None
+    giver: str = "you"
+    question: bool = True
+
+    def render(self) -> str:
+        subject = {"I": "mi", "you": "ti"}[self.giver]
+        noun = {"firewood": "axom", "water": "mer", "tile": "kora"}[self.item]
+        words = ["pas", subject, noun]
+        if self.purpose is not None:
+            use = {"landing fire": "lirmali", "Two Oar": "kir peyam"}[self.purpose]
+            words.extend(["do", use])
+        if self.question:
+            words.insert(0, "ha")
+        words[0] = words[0].capitalize()
+        return " ".join(words) + ("?" if self.question else ".")
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("value", help="decimal digits or a quoted Gedisi numeral")
