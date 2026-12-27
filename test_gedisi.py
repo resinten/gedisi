@@ -1,5 +1,5 @@
 import unittest
-from gedisi import LIMIT, Request, Supply, dozenal, parse, spell
+from gedisi import LIMIT, Lodging, Request, Supply, dozenal, parse, spell
 
 
 class FieldTest(unittest.TestCase):
@@ -22,6 +22,29 @@ class FieldTest(unittest.TestCase):
         for n in [-1, LIMIT, True, 1.2]:
             with self.assertRaises(ValueError):
                 spell(n)
+
+    def test_hearth_exchange(self):
+        self.assertEqual(Lodging("sleep", "house", "you", question=True).render(),
+                         "Ha karil ti in dom?")
+        self.assertEqual(Lodging("reside", "house", "you", question=True).render(),
+                         "Ha xin ti in dom?")
+        self.assertEqual(Lodging("reside", "house", negative=True).render(),
+                         "Ke xin mi in dom.")
+        self.assertEqual(Lodging("sleep", "tent").render(), "Karil mi in ro.")
+        self.assertEqual(Lodging("reside", "tent").render(), "Xin mi in ro.")
+        self.assertEqual(Lodging("sleep", "house", "you", True, True).render(),
+                         "Ha ke karil ti in dom?")
+
+    def test_lodging_contrasts(self):
+        lines = {Lodging(activity, place, person, question, negative).render()
+                 for activity in ("sleep", "reside")
+                 for place in ("tent", "house")
+                 for person in ("I", "you")
+                 for question in (True, False)
+                 for negative in (True, False)}
+        self.assertEqual(len(lines), 32)
+        with self.assertRaises(KeyError):
+            Lodging("own", "house").render()
 
     def test_supply(self):
         self.assertEqual(Supply("firewood", "landing fire").render(),

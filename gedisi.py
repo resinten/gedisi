@@ -91,6 +91,24 @@ class Supply:
         return " ".join(words) + ("?" if self.question else ".")
 
 
+@dataclass(frozen=True)
+class Lodging:
+    """One claim about sleeping or residing, with no inference about the other."""
+    activity: str
+    place: str
+    subject: str = "I"
+    question: bool = False
+    negative: bool = False
+
+    def render(self) -> str:
+        verb = {"sleep": "karil", "reside": "xin"}[self.activity]
+        person = {"I": "mi", "you": "ti"}[self.subject]
+        shelter = {"tent": "ro", "house": "dom"}[self.place]
+        words = ["ha" if self.question else "", "ke" if self.negative else "",
+                 verb, person, "in", shelter]
+        return " ".join(filter(None, words)).capitalize() + ("?" if self.question else ".")
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("value", help="decimal digits or a quoted Gedisi numeral")

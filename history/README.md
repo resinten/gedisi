@@ -70,6 +70,10 @@ Notebook 02 tests the two histories against a landing fire. The inherited-vowel 
 
 Notebook 03 gives the departing crew a duty to leave fuel at the far landing. The keeper may send a child to collect it. Neither a duty nor a voice in the ancestral choir settles the family's right to build.
 
+## [The door that opens from inside](hearth-hearing.md)
+
+Notebook 04 asks who can offer a bed to a stranger. Try *karil* for sleeping somewhere and *xin* for making a home there. The proposed local ruling confirms a household’s place even while a member travels.
+
 ## Next open thread
 
-Follow the cook's daughter into the hearth hearing. One bank calls the keeper a *dil* who can open the pot. The other points out that guests can do that too after a few winters. Find a practical test of residence that would give a different answer for a traveling *leu* and a long-term guest without making spiritual proximity a condition of belonging. Try one exchange about staying overnight versus making a home. Check existing roots before adding one.
+Take the sailmaker’s second blanket upriver. Was it a loan to him, a gift to his guest, or something left in his care for the next crossing? Check the earlier roots for lend, borrow, give, keep and return. Try reversing lender and borrower while holding the blanket fixed. Test whether the listener can tell who owes what back without learning a new suffix.
