@@ -74,6 +74,10 @@ Notebook 03 gives the departing crew a duty to leave fuel at the far landing. Th
 
 Notebook 04 asks who can offer a bed to a stranger. Try *karil* for sleeping somewhere and *xin* for making a home there. The proposed local ruling confirms a household’s place even while a member travels.
 
+## [The second blanket](second-blanket.md)
+
+Notebook 05 follows the sailmaker upriver. Try *kirom* with *do* and *lo* to distinguish lending from borrowing even when a third person sleeps under the blanket.
+
 ## Next open thread
 
-Take the sailmaker’s second blanket upriver. Was it a loan to him, a gift to his guest, or something left in his care for the next crossing? Check the earlier roots for lend, borrow, give, keep and return. Try reversing lender and borrower while holding the blanket fixed. Test whether the listener can tell who owes what back without learning a new suffix.
+Bring the mended blanket back on a boat without the sailmaker. Compare “I came back,” “I brought it back” and “I gave it back.” Check the history of *tal* and *talen* against the Two-Oar calls. Can the blanket reach the landing while the loan is still open? Test which lines actually imply delivery to the lender.
