@@ -18,7 +18,7 @@ We want to use Gedisi with friends at Renaissance faires and around a campfire. 
 
 ## Start here
 
-1. Try [the two-person field card](learning/field-card.md) aloud. Swap roles and change the order.
+1. Try [the two-person field card](learning/field-card.md) aloud. Swap roles and change the order. Then try [Back at camp](learning/return.md) with a borrowed blanket.
 2. Read [the sound and grammar decisions](design.md) and [the choir](culture/choir.md).
 3. Run the number converter with Python 3.10+ and no dependencies.
 

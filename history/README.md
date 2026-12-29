@@ -78,6 +78,10 @@ Notebook 04 asks who can offer a bed to a stranger. Try *karil* for sleeping som
 
 Notebook 05 follows the sailmaker upriver. Try *kirom* with *do* and *lo* to distinguish lending from borrowing even when a third person sleeps under the blanket.
 
+## [Counting the fish](red-fish.md)
+
+Notebook 06 follows the blanket home without the sailmaker. Try [Back at camp](../learning/return.md) to separate a return trip from a handoff. Compare the timing of final vowel loss in *tali* and *talen*.
+
 ## Next open thread
 
-Bring the mended blanket back on a boat without the sailmaker. Compare “I came back,” “I brought it back” and “I gave it back.” Check the history of *tal* and *talen* against the Two-Oar calls. Can the blanket reach the landing while the loan is still open? Test which lines actually imply delivery to the lender.
+Give the carrier two similar blankets. Can the lender ask for the same one back even if the other is warmer? Check the table words *xus* and *tir* against Take 2. Try distinguishing “the same one” from “another like it” with two matching tiles and a hidden mark. Keep the loan open if the wrong tile changes hands.

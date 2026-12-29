@@ -1,6 +1,6 @@
 import unittest
 
-from ferry_trial import FIRE, compare, final_i
+from ferry_trial import FIRE, compare, ending_orders, final_i
 
 
 class FerryTrial(unittest.TestCase):
@@ -22,3 +22,12 @@ class FerryTrial(unittest.TestCase):
         self.assertEqual(compare(), {"compound first": "lirimali",
                                      "loss first": "lirmal",
                                      "short roots": "lirmali"})
+
+    def test_ending_orders(self):
+        # The reversive is a control. Only the three nouns merge with stems.
+        self.assertEqual(ending_orders(), {
+            "tal+i": ("tal", "tali"),
+            "mel+i": ("mel", "meli"),
+            "xer+i": ("xer", "xeri"),
+            "tal+en": ("talen", "talen"),
+        })

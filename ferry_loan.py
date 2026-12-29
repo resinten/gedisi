@@ -60,3 +60,48 @@ def hear(text: str, *, speaker: str, listener: str) -> Loan:
     if item is None:
         raise ValueError("Unknown item.")
     return Loan(*participants, item, question)
+
+
+@dataclass(frozen=True)
+class ReturnLine:
+    """Notebook 06. Two speakers reporting on a finished trip."""
+    item: str | None = None
+    handoff: bool = False
+    subject: str = "mi"
+    question: bool = False
+    negative: bool = False
+
+    def __post_init__(self):
+        if self.subject not in ("mi", "ti"):
+            raise ValueError("Use mi or ti.")
+        if self.item is None and self.handoff:
+            raise ValueError("Name the item handed over.")
+        if self.item is not None and self.item not in ITEMS:
+            raise ValueError("Unknown item.")
+
+    @property
+    def recipient(self) -> str | None:
+        if self.handoff:
+            return "ti" if self.subject == "mi" else "mi"
+        return None
+
+    def render(self) -> str:
+        words = ["pas" if self.handoff else "talen", self.subject]
+        if self.item is not None:
+            words.append(ITEMS[self.item])
+        if self.recipient:
+            words.extend(["do", self.recipient])
+        if self.negative:
+            words.insert(0, "ke")
+        if self.question:
+            words.insert(0, "ha")
+        return " ".join(words).capitalize() + ("?" if self.question else ".")
+
+    def claims_delivery(self, loan: Loan, *, speaker: str, listener: str) -> bool:
+        """Match a report to a lender and item kind. Never settle a loan from speech."""
+        if not speaker or not listener or speaker == listener:
+            raise ValueError("Use two distinct participant IDs.")
+        if self.question or self.negative or not self.recipient or loan.question:
+            return False
+        people = {"mi": speaker, "ti": listener}
+        return self.item == loan.item and people[self.recipient] == loan.lender
