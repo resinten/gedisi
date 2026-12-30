@@ -82,6 +82,10 @@ Notebook 05 follows the sailmaker upriver. Try *kirom* with *do* and *lo* to dis
 
 Notebook 06 follows the blanket home without the sailmaker. Try [Back at camp](../learning/return.md) to separate a return trip from a handoff. Compare the timing of final vowel loss in *tali* and *talen*.
 
+## [The second blue tail](blue-tail.md)
+
+Notebook 07 asks what happens when everybody copies a distinctive repair. Try [the hidden dot](../learning/return.md#the-hidden-dot) to distinguish a matching suit from the very tile you lent.
+
 ## Next open thread
 
-Give the carrier two similar blankets. Can the lender ask for the same one back even if the other is warmer? Check the table words *xus* and *tir* against Take 2. Try distinguishing “the same one” from “another like it” with two matching tiles and a hidden mark. Keep the loan open if the wrong tile changes hands.
+Take the girl who learned the running stitch to a sail loft. She can copy a pattern but cannot yet mend a sail alone. Check Take 2 for seeing, learning, knowing and being able. Give a beginner two ways to ask a friend for help at camp, one for a demonstration and one for a second pair of hands. Test whether the replies tell us who actually did the work.

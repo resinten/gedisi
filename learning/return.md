@@ -47,3 +47,28 @@ Use a tile (*kora*, KOH-rah) instead. Have your friend close their eyes. Leave t
 </details>
 
 Read [Counting the fish](../history/red-fish.md) for the ferry story. The [speech trial](../ferry_loan.py) checks whether a statement claims a handoff to the lender of that kind of item. Only the people there can check that it really happened with the right blanket.
+
+## The hidden dot
+
+*Proposed two-minute follow-up for two friends*
+
+Find two wind tiles from [Two Oar](../games/two-oar/calls.md). Put a removable dot on the back of one. Show your friend the dot, then lend them that tile. Let them mix the two out of sight and offer one face up.
+
+| You ask | Your friend checks | Answer |
+|---|---|---|
+| Ha xus sela? | Same suit? Look at the face. | Xus sela. |
+| Ha xus kora? | Same tile? Turn it over. | Xus kora. (dot) or Tir kora. (plain) |
+
+**Xus** is pronounced SHOOSS (end with the s in *hiss*). **Tir** rhymes with *lir* (leer). **Sela** (SEH-lah) is the suit. **Kora** (KOH-rah) is the tile.
+
+If you got the plain one, say **Talen xus kora.** “Give back the same tile.” Try putting *xus* before the thing you want. The loan ends when the dotted tile reaches your hand.
+
+Now cover the wind symbol on the dotted tile with a paper sea symbol. Ask both questions again as you compare it with what you lent.
+
+<details><summary>Check the surprise</summary>
+
+**Tir sela. Xus kora.** Different suit. Same tile.
+
+</details>
+
+At the ferry, try **Xus lohon. Tir mimon.** Same pattern. Different blanket. *Lohon* (LOH-hon) is the design stitched along the edge. Read [The second blue tail](../history/blue-tail.md) to find out why a better blanket might get sent back.

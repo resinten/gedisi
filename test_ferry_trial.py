@@ -31,3 +31,10 @@ class FerryTrial(unittest.TestCase):
             "xer+i": ("xer", "xeri"),
             "tal+en": ("talen", "talen"),
         })
+
+    def test_comparison_pair(self):
+        # Notebook 07. A common final i fails to yield both table verbs.
+        self.assertEqual(final_i(("ti", "ri")), "tir")
+        self.assertEqual(final_i(("xu", "si")), "xusi")
+        for form in [("tir",), ("xus",), ("ti", "ri", "mi"), ("xu", "si", "mi")]:
+            self.assertEqual(final_i(form), "".join(form))
