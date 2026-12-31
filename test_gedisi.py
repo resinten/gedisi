@@ -1,6 +1,6 @@
 import unittest
 from gedisi import (LIMIT, BreadPayment, BreadQuote, BreadStall, Lodging, Request,
-                    Supply, dozenal, parse, spell)
+                    Supply, Temperature, camp_reply, dozenal, parse, spell)
 
 
 class FieldTest(unittest.TestCase):
@@ -65,6 +65,45 @@ class FieldTest(unittest.TestCase):
         self.assertEqual(Request("tent", 13, "you", True, True).render(), "Ha ke var ti dor aen ro?")
         with self.assertRaises(ValueError):
             Request("water", 2).render()
+
+
+class CampTest(unittest.TestCase):
+    cold = Temperature("cold", "you", question=True)
+    blanket = Request("blanket", speaker="you", question=True)
+
+    def test_two_independent_answers(self):
+        self.assertEqual(self.cold.render(), "Ha pim ti?")
+        self.assertEqual(self.blanket.render(), "Ha var ti mimon?")
+        for first, feeling in [("Ia.", "Pim mi."), ("Ke.", "Ke pim mi.")]:
+            for second, want in [("Ia.", "Var mi mimon."), ("Ke.", "Ke var mi mimon.")]:
+                self.assertEqual(camp_reply(self.cold, first).render(), feeling)
+                self.assertEqual(camp_reply(self.blanket, second).render(), want)
+
+    def test_thanks_preserves_the_answer(self):
+        for answer in ("Ia.", "Ke."):
+            self.assertEqual(camp_reply(self.blanket, answer + " Tapa!"),
+                             camp_reply(self.blanket, answer))
+
+    def test_subject_and_polarity(self):
+        brick = Temperature("cold", "brick", question=True)
+        self.assertEqual(brick.render(), "Ha pim piles?")
+        self.assertEqual(camp_reply(brick, "Ia.").render(), "Pim piles.")
+        self.assertEqual(camp_reply(brick, "Ke.").render(), "Ke pim piles.")
+        self.assertEqual(Temperature("warm", "brick").render(), "Mimos piles.")
+        self.assertEqual(Temperature("cold", "you", True, True).render(), "Ha ke pim ti?")
+
+    def test_keep_the_count(self):
+        offer = Request("blanket", 2, "you", True)
+        self.assertEqual(camp_reply(offer, "Ia.").render(), "Var mi kir mimon.")
+
+    def test_no_guessing(self):
+        for line in (Temperature("cold"), Temperature("cold", "you", True, True),
+                     Temperature("cold", question=True), Request("blanket", question=True)):
+            with self.subTest(line=line), self.assertRaises(ValueError):
+                camp_reply(line, "Ia.")
+        for answer in ("Tapa!", "Ia?", "", "Ke. Ia."):
+            with self.subTest(answer=answer), self.assertRaises(ValueError):
+                camp_reply(self.blanket, answer)
 
 
 class BreadStallTest(unittest.TestCase):

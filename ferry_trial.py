@@ -1,5 +1,5 @@
-"""Compare proposed sound histories. Inputs are explicitly syllabified.
-Each tuple is one word. Stress defaults to the first syllable. No modern text is rewritten.
+"""Compare proposed sound histories. Syllable tuples represent one word each.
+Stress defaults to the first syllable. No modern text is rewritten.
 """
 
 from unicodedata import normalize
@@ -63,6 +63,13 @@ def initial_kl(stem: str) -> tuple[str, str]:
     return stem[1:], "k" + stem[2] + stem[1:]
 
 
+def before_mi(stem: str) -> tuple[str, str]:
+    """Notebook 14. Compare segment strings with and without m+m shortening before mi."""
+    if not stem or any(char.isspace() for char in stem):
+        raise ValueError("Supply one stem.")
+    return stem + "mi", stem.removesuffix("m") + "mi"
+
+
 if __name__ == "__main__":
     for history, result in compare().items():
         print(f"{history:16} {result}")
@@ -73,3 +80,7 @@ if __name__ == "__main__":
     for stem in ("klanem", "klevas", "klasin", "klis"):
         short, expanded = initial_kl(stem)
         print(f"{stem:10}{short} / {expanded}")
+    print("phrase    keep both / shorten m+m")
+    for stem in ("pim", "xom", "var", "mimos"):
+        full, short = before_mi(stem)
+        print(f"{stem + ' mi':10}{full} / {short}")

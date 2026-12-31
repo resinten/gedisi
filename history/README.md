@@ -110,6 +110,10 @@ Notebook 12 follows four coins home by two routes. Try [the second hand](../lear
 
 Notebook 13 follows *pasi* from a spare bundle of firewood to a gift at the bakery. Try [the last coin](../learning/bread-price.md#the-last-coin) to thank someone while still expecting change.
 
+## [The weather side](two-questions.md)
+
+Notebook 14 follows the warm brick down the bench on *Thyvél*. Try [Are you cold?](../learning/cold.md) to separate a feeling from a request. Compare two possible readings of *mimos* and two ways of saying *pim mi*.
+
 ## Next open thread
 
-Follow the brick onto the ferry during a *teumel*. Can a friend tell “I’m cold” from “the brick is cold” and “I want a blanket”? Check Take 2 for physical warmth and kindness. Try a camp exchange in which a cold person declines help, and listen for confusion between the words for warm and blanket before teaching them together.
+The woman trades seats with the boy to shelter him from the wind. How would he ask to sit beside her, or ask her to swap places? Check Take 2 and the table calls *tura* and *veren*. Try it with three chairs at camp. A listener should be able to pick the right chair and tell whether anyone else needs to move.

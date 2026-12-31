@@ -61,13 +61,47 @@ class Request:
     negative: bool = False
 
     def render(self) -> str:
-        noun = {"loaf": "puror", "tent": "ro", "coin": "kavas", "water": "mer"}[self.item]
+        noun = {"loaf": "puror", "tent": "ro", "coin": "kavas", "water": "mer",
+                "blanket": "mimon"}[self.item]
         if self.item == "water" and self.count is not None:
             raise ValueError("Water needs a unit.")
         subject = {"I": "mi", "you": "ti"}[self.speaker]
         words = ["ha" if self.question else "", "ke" if self.negative else "",
                  "var", subject, spell(self.count) if self.count is not None else "", noun]
         return " ".join(filter(None, words)).capitalize() + ("?" if self.question else ".")
+
+
+@dataclass(frozen=True)
+class Temperature:
+    """Physical temperature in the crossing scene. No inference about wants."""
+    state: str
+    subject: str = "I"
+    question: bool = False
+    negative: bool = False
+
+    def render(self) -> str:
+        verb = {"cold": "pim", "warm": "mimos"}[self.state]
+        who = {"I": "mi", "you": "ti", "brick": "piles"}[self.subject]
+        words = ["ha" if self.question else "", "ke" if self.negative else "", verb, who]
+        return " ".join(filter(None, words)).capitalize() + ("?" if self.question else ".")
+
+
+def camp_reply(question: Temperature | Request, reply: str) -> Temperature | Request:
+    """Expand a short answer to one positive question addressed to a friend."""
+    if not question.question or question.negative:
+        raise ValueError("Use a positive yes/no question.")
+    answer = " ".join(reply.lower().split()).removesuffix(" tapa!")
+    if answer not in ("ia.", "ke."):
+        raise ValueError("Answer Ia. or Ke. with optional Tapa!")
+    negative = answer == "ke."
+    if isinstance(question, Temperature):
+        if question.subject not in ("you", "brick"):
+            raise ValueError("Ask about your friend or the brick.")
+        subject = "I" if question.subject == "you" else "brick"
+        return replace(question, subject=subject, question=False, negative=negative)
+    if question.speaker != "you":
+        raise ValueError("Ask what your friend wants.")
+    return replace(question, speaker="I", question=False, negative=negative)
 
 
 @dataclass(frozen=True)

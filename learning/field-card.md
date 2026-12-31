@@ -71,6 +71,8 @@ Once you know what’s for sale, try [Two coins each?](bread-price.md) to check 
 
 **Mel** means see. **Ke** alone means no. Put it before a verb to negate that verb.
 
+Try [Are you cold?](cold.md) with a folded blanket. A friend can say yes to being cold and still decline the blanket.
+
 ## Try it without the script
 
 Ask if your friend sees two tents. Then tell them you want water. At the stall ask for thirteen loaves using **dor** for twelve. Have the listener write down the count before you compare.

@@ -1,6 +1,7 @@
 import unittest
 
-from ferry_trial import FIRE, compare, ending_orders, final_i, initial_kl, stress_index
+from ferry_trial import (FIRE, before_mi, compare, ending_orders, final_i, initial_kl,
+                         stress_index)
 
 
 class FerryTrial(unittest.TestCase):
@@ -74,3 +75,15 @@ class FerryTrial(unittest.TestCase):
         for stem in ("kl", "lanem", "kran", "aklanem", "klaen"):
             with self.assertRaises(ValueError):
                 initial_kl(stem)
+
+    def test_m_before_the_pronoun(self):
+        for stem, noun in [("pim", ("pi", "mi")), ("xom", ("xo", "mi"))]:
+            full, short = before_mi(stem)
+            self.assertEqual(full, stem + "mi")
+            self.assertEqual(short, final_i(noun))
+            self.assertNotEqual(full, short)
+        for stem in ("var", "mimos", "sel"):
+            self.assertEqual(before_mi(stem), (stem + "mi", stem + "mi"))
+        for bad in ("", "pim mi"):
+            with self.assertRaises(ValueError):
+                before_mi(bad)
