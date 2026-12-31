@@ -1,5 +1,5 @@
 import unittest
-from gedisi import LIMIT, Lodging, Request, Supply, dozenal, parse, spell
+from gedisi import LIMIT, BreadStall, Lodging, Request, Supply, dozenal, parse, spell
 
 
 class FieldTest(unittest.TestCase):
@@ -64,3 +64,42 @@ class FieldTest(unittest.TestCase):
         self.assertEqual(Request("tent", 13, "you", True, True).render(), "Ha ke var ti dor aen ro?")
         with self.assertRaises(ValueError):
             Request("water", 2).render()
+
+
+class BreadStallTest(unittest.TestCase):
+    def test_five_loaves(self):
+        stall = BreadStall(offered=2, held=3)
+        self.assertEqual(stall.exchange(for_sale=False),
+                         ("Ha bi puror?", "Bi fen puror."))
+        self.assertEqual(stall.exchange(for_sale=True),
+                         ("Ha bi puror do xemare?", "Bi kir puror do xemare."))
+        self.assertEqual(Request("loaf", 3).render(), "Var mi mir puror.")
+        with self.assertRaises(ValueError):
+            stall.sell(3)
+        sold_out = stall.sell(2)
+        self.assertEqual(sold_out.exchange(for_sale=True)[1], "Ke bi puror do xemare.")
+        self.assertEqual(sold_out.exchange(for_sale=False)[1], "Bi mir puror.")
+        self.assertEqual(stall, BreadStall(2, 3))
+
+    def test_same_board_different_answers(self):
+        for offered in range(6):
+            stall = BreadStall(offered, 5 - offered)
+            self.assertEqual(stall.exchange(for_sale=False)[1], "Bi fen puror.")
+            for count in range(1, 6):
+                if count <= offered:
+                    self.assertEqual(stall.sell(count), BreadStall(offered - count, 5 - offered))
+                else:
+                    with self.assertRaises(ValueError):
+                        stall.sell(count)
+
+    def test_empty_board_and_dozens(self):
+        self.assertEqual(BreadStall(0, 0).exchange(for_sale=False)[1], "Ke bi puror.")
+        stall = BreadStall(12, 1)
+        self.assertEqual(stall.exchange(for_sale=False)[1], "Bi dor aen puror.")
+        self.assertEqual(stall.exchange(for_sale=True)[1], "Bi dor puror do xemare.")
+        for count in [True, -1, 0, 1.5, 13]:
+            with self.assertRaises(ValueError):
+                stall.sell(count)
+        for pair in [(-1, 2), (2, -1), (True, 1), (1, 2.5), (LIMIT - 1, 1)]:
+            with self.assertRaises(ValueError):
+                BreadStall(*pair)

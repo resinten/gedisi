@@ -32,6 +32,31 @@ One **aen** (ayn), two **kir** (keer), three **mir** (meer), four **mila** (MEE-
 
 </details>
 
+## The cord on the board
+
+*Optional second round · a proposed exchange from [the ferry bakery](../history/oven-board.md)*
+
+Keep all five loaves in sight. Three are already paid for. Put a string between those three and the two you can sell.
+
+| Customer asks | Baker answers |
+|---|---|
+| **Ha bi puror?** Is there any bread? | **Bi fen puror.** There are five loaves. |
+| **Ha bi puror do xemare?** Any bread for sale? | **Bi kir puror do xemare.** Two loaves for sale. |
+
+**Bi** sounds like *bee*. Say **do xemare** as *doh SHEH-mah-reh*. Put it after the thing for sale. Keep the number before *puror*.
+
+The customer says **Var mi kir puror.** Hand over two loaves. Leave the other three where they are. Ask both questions again.
+
+<details><summary>What can the baker say now?</summary>
+
+**Bi mir puror.** There are three loaves.
+
+**Ke bi puror do xemare.** There’s no bread for sale.
+
+</details>
+
+Swap roles. This time the baker secretly writes down how many of the five are spoken for, anywhere from zero to five. Leave the string off. Ask about the bread for sale and repeat the number you heard before the baker shows the slip. Together, count the offered loaves and the crew’s share back up to five.
+
 ## Back at camp
 
 | Gedisi | English |

@@ -52,3 +52,9 @@ class FerryTrial(unittest.TestCase):
         self.assertEqual(final_i(("se", "le")), "sele")
         with self.assertRaises(ValueError):
             stress_index(("sé", "lí"))
+
+    def test_market_family(self):
+        # The same final ri that shortens in ma.ri survives in xe.ma.ri.
+        self.assertEqual(final_i(("ma", "ri")), "mar")
+        family = [final_i(("xe", "ma", ending)) for ending in ("ra", "re", "ri", "ro")]
+        self.assertEqual(family, ["xemara", "xemare", "xemari", "xemaro"])

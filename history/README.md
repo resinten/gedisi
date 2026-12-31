@@ -94,6 +94,10 @@ Notebook 08 takes the apprentice to the sail loft. Try [A second pair of hands](
 
 Notebook 09 follows one noise into three retellings. Try [the drum exercise](one-sail.md#a-drum-at-the-faire) to separate hearing something from hearing about it. The sound trial tests whether a stressed final vowel survives.
 
+## [The last loaf went twice](oven-board.md)
+
+Notebook 10 follows the crew’s prepaid bread to the cooling board. Try [the two stall questions](../learning/field-card.md#the-cord-on-the-board) before and after a sale. Five visible loaves can mean only two for sale.
+
 ## Next open thread
 
-At the faire, three friends have heard the baker sold the last loaf. The baker has bread cooling for a crew that already paid. Check Take 2 for having, keeping, selling and remaining. Give friends a way to ask whether there’s any bread left to buy. Test the case where five loaves are visible but only two are available, without changing how the field card counts them.
+The baker quotes two coins for three loaves. Does that mean two coins each or two for the lot? Check Take 2 for price, coin, each and together. Try a buyer’s confirmation that keeps the bread count and the payment distinct. Test a dozen loaves at two coins each against a dozen sold for two coins total.

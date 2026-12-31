@@ -109,6 +109,33 @@ class Lodging:
         return " ".join(filter(None, words)).capitalize() + ("?" if self.question else ".")
 
 
+@dataclass(frozen=True)
+class BreadStall:
+    """One cooling board. Every loaf is either offered or held for pickup."""
+    offered: int
+    held: int
+
+    def __post_init__(self):
+        if any(type(n) is not int or n < 0 for n in (self.offered, self.held)):
+            raise ValueError("Use whole, nonnegative loaf counts.")
+        if self.offered + self.held >= LIMIT:
+            raise ValueError("The board total exceeds the field numeral range.")
+
+    def exchange(self, *, for_sale: bool) -> tuple[str, str]:
+        """Ask whether there is any bread and answer with the relevant count."""
+        count = self.offered if for_sale else self.offered + self.held
+        noun = "puror do xemare" if for_sale else "puror"
+        question = f"Ha bi {noun}?"
+        answer = f"Bi {spell(count)} {noun}." if count else f"Ke bi {noun}."
+        return question, answer
+
+    def sell(self, count: int) -> "BreadStall":
+        """A completed walk-up sale. Asking for bread never changes stock."""
+        if type(count) is not int or not 0 < count <= self.offered:
+            raise ValueError("Sell only whole loaves currently offered.")
+        return BreadStall(self.offered - count, self.held)
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("value", help="decimal digits or a quoted Gedisi numeral")
