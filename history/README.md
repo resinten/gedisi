@@ -90,6 +90,10 @@ Notebook 07 asks what happens when everybody copies a distinctive repair. Try [t
 
 Notebook 08 takes the apprentice to the sail loft. Try [A second pair of hands](../learning/second-pair.md) to ask for a demonstration or a hand with a blanket. The sound trial compares the words for work, knife and help.
 
+## [How many sails?](one-sail.md)
+
+Notebook 09 follows one noise into three retellings. Try [the drum exercise](one-sail.md#a-drum-at-the-faire) to separate hearing something from hearing about it. The sound trial tests whether a stressed final vowel survives.
+
 ## Next open thread
 
-The ferry crew takes the patched sail out for its first crossing. The apprentice sees the patch hold from shore. A passenger tells her what it sounded like aboard. Check Take 2 for hearing, telling and knowing. Can friends distinguish “I heard it” from “I heard about it” without a compulsory ending? Try a camp retelling where the teller heard the news but only one person heard the sound.
+At the faire, three friends have heard the baker sold the last loaf. The baker has bread cooling for a crew that already paid. Check Take 2 for having, keeping, selling and remaining. Give friends a way to ask whether there’s any bread left to buy. Test the case where five loaves are visible but only two are available, without changing how the field card counts them.

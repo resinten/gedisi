@@ -12,6 +12,8 @@ Celtic and Gaelic sounds lead. A secondary Arabic and Hebrew influence, especial
 | c | /tʃ/ as in church | requested |
 | ch | /x/ as in loch | requested |
 | i | /i/ as in see | confirmed in lir, mir, kir and Gedisi |
+| y | /ɪ/ between consonants as in sit, /j/ before a vowel as in yes | trial, *Thyvél* and *peyam* |
+| acute accent | stress the marked vowel without changing its quality | rare, as in *Thyvél* |
 | ae | /eɪ/ as in lane | aen rhymes with lane |
 | oe | /eɪ/ like ae | trial merger, reserve for historical spellings and names |
 | eu | /ɔɪ/ as in boy, one syllable | requested for trial |
@@ -57,6 +59,12 @@ Use the lower lip against the top teeth for **f**. For **th**, bring the tongue 
 Try *Folach / Tholach* and *Feren / Theren*. Stress the first syllable and keep the rest of each pair identical. These are sound trials without meanings. In a busy stall, ask a friend to repeat one without looking at the spelling. Record ease of saying it separately from what they heard. Avoid assigning close pairs to easily confused calls or numbers.
 
 Each generator round now includes one vowel pair and one **f/th** pair. These sounds are available for new vocabulary. They imply no historical change from one into the other.
+
+## Sound audition 06 · Thyvél
+
+Brian preferred **Thyvél** (thih-VEHL, /θɪˈvɛl/) to *Thivel* (THEE-vehl, with the th of *thin*). Try *Thyvel* (THIH-vehl) between them to hear the two changes separately. The **y** changes the vowel. The **é** moves the beat. Leave ordinary first-syllable stress unmarked. Keep **i** as in *lir* and consonant **y** in *peyam* (PEH-yahm).
+
+Keep the sound of *Thyvél* available. Its use as a ferry name in [the crossing](history/one-sail.md) is a proposal. No dictionary meaning or historical origin is assigned.
 
 ## Everyday grammar · working proposal
 

@@ -56,3 +56,34 @@ class SailLoftTest(unittest.TestCase):
                      "Arul mi kamarel.", "Xom ti mimon do ti.", "Ia."]:
             with self.subTest(text=text), self.assertRaises(ValueError):
                 hear(text, speaker="guest", listener="friend")
+
+
+class CrossingTest(unittest.TestCase):
+    def test_what_the_apprentice_heard(self):
+        # The account and the sound can both reach the same person.
+        context = dict(speaker="apprentice", listener="passenger")
+        for text, sail, account in [
+            ("Sel mi kamarel.", True, None),
+            ("Ke sel mi kamarel.", False, None),
+            ("Sel mi xidis.", None, True),
+            ("Ke sel mi xidis.", None, False),
+            ("Ha sel mi kamarel?", None, None),
+            ("Ha ke sel mi xidis?", None, None),
+            ("Mel mi kamarel.", None, None),
+            ("Pespa mi xidis.", None, None),
+            ("Sel ti kamarel.", None, None),
+        ]:
+            with self.subTest(text=text):
+                line = hear(text, **context)
+                self.assertIs(line.hearing_claim("apprentice", "kamarel"), sail)
+                self.assertIs(line.hearing_claim("apprentice", "xidis"), account)
+
+    def test_swap_speakers_at_the_drum(self):
+        first = hear("Sel mi pafin.", speaker="guest", listener="friend")
+        echo = hear("Sel ti pafin.", speaker="friend", listener="guest")
+        self.assertEqual(first, echo)
+        self.assertIs(first.hearing_claim("guest", "pafin"), True)
+        self.assertIsNone(first.hearing_claim("friend", "pafin"))
+        self.assertIsNone(first.hearing_claim("guest", "xidis"))
+        self.assertIsNone(hear("Ha sel ti pafin?", speaker="friend", listener="guest")
+                          .hearing_claim("guest", "pafin"))

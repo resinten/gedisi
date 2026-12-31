@@ -26,3 +26,9 @@ class AuditionTest(unittest.TestCase):
     def test_vowels(self):
         self.assertEqual(sound_key("Oeven"), sound_key("Aeven"))
         self.assertNotEqual(sound_key("Oeven"), sound_key("Euven"))
+
+    def test_thyvel(self):
+        self.assertIn("Thyvél", REVIEWED)
+        self.assertIn("Thivel", REVIEWED)
+        self.assertEqual(sound_key("Thyvél"), sound_key("THYVE\u0301L"))
+        self.assertEqual(len({sound_key(w) for w in ("Thivel", "Thyvel", "Thyvél")}), 3)

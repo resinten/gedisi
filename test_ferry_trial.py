@@ -1,6 +1,6 @@
 import unittest
 
-from ferry_trial import FIRE, compare, ending_orders, final_i
+from ferry_trial import FIRE, compare, ending_orders, final_i, stress_index
 
 
 class FerryTrial(unittest.TestCase):
@@ -41,3 +41,14 @@ class FerryTrial(unittest.TestCase):
         self.assertEqual(final_i(("xu", "si")), "xusi")
         for form in [("tir",), ("xus",), ("ti", "ri", "mi"), ("xu", "si", "mi")]:
             self.assertEqual(final_i(form), "".join(form))
+
+    def test_stress_and_hearing(self):
+        self.assertEqual(stress_index(("thy", "vel")), 0)
+        self.assertEqual(stress_index(("thy", "vél")), 1)
+        self.assertEqual(stress_index(("thy", "ve\u0301l")), 1)
+        self.assertEqual(final_i(("se", "li")), "sel")
+        self.assertEqual(final_i(("se", "lí")), "selí")
+        self.assertEqual(final_i(("se", "li\u0301")), "selí")
+        self.assertEqual(final_i(("se", "le")), "sele")
+        with self.assertRaises(ValueError):
+            stress_index(("sé", "lí"))

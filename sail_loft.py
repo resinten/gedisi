@@ -1,12 +1,13 @@
-"""Notebook 08. Read one short line with a shared task already in view."""
+"""Notebooks 08–09. Read one short line with a shared task already in view."""
 from dataclasses import dataclass
 
 # Only the frames used in this lesson. Empty objects rely on shared context.
 FRAMES = {
     "xer mel": ("show", {""}),
-    "mel": ("see", {"lohon"}),
+    "mel": ("see", {"lohon", "kamarel"}),
+    "sel": ("hear", {"kamarel", "pafin", "xidis"}),
     "tin": ("learn", {"lohon"}),
-    "pespa": ("know", {"lohon"}),
+    "pespa": ("know", {"lohon", "xidis"}),
     "arul": ("can", {""}),
     "xom": ("hold", {"mimon", "polim"}),
     "xaher": ("fold", {"mimon"}),
@@ -21,6 +22,12 @@ class Line:
     noun: str
     question: bool
     negative: bool
+
+    def hearing_claim(self, actor: str, noun: str) -> bool | None:
+        """True for a claimed hearing, False for a denial, None if left open."""
+        if self.question or self.action != "hear" or (self.actor, self.noun) != (actor, noun):
+            return None
+        return not self.negative
 
     def reported_worker(self, task: str) -> str | None:
         """For a past retelling, who is said to have done this particular task?"""

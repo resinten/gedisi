@@ -1,6 +1,7 @@
 """Sound auditions only. Run python wordgen.py [seed] for a round of twelve."""
 import random
 import sys
+from unicodedata import normalize
 from itertools import product
 
 # Keep all rated and unrated forms out of future rounds.
@@ -13,8 +14,8 @@ ACCEPTED = (
     "Beran Moran Kiran Malen Chalir Tavan Kaman Basan Xavan Canach Davach "
     "Merel Oelor Beleren"
 ).split()
-ACCEPTED += "Teumel Veuver Serach Veren Vilavel Melen".split()
-LESS_LIKED += ["Daran", "Daron", "Silin"]
+ACCEPTED += "Teumel Veuver Serach Veren Vilavel Melen Thyvél".split()
+LESS_LIKED += ["Daran", "Daron", "Silin", "Thivel"]
 PENDING = "Koron Barach Malach Saravel Calaven Taran Valan".split()
 RESERVED = ["Leu", "Leuven"]
 REVIEWED = FAVORITES + LESS_LIKED + UNRATED + ACCEPTED + PENDING + RESERVED
@@ -30,7 +31,7 @@ PATTERNS = {
 
 
 def sound_key(word):
-    return word.lower().replace("oe", "ae")
+    return normalize("NFC", word.lower()).replace("oe", "ae")
 
 
 def audition(seed=3):

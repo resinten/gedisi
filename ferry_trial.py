@@ -1,15 +1,29 @@
 """Compare proposed sound histories. Inputs are explicitly syllabified.
-Each tuple is one word with first-syllable stress. No modern text is rewritten.
+Each tuple is one word. Stress defaults to the first syllable. No modern text is rewritten.
 """
+
+from unicodedata import normalize
 
 SEA = ("li", "ri")
 FIRE = ("ma", "li")
 
 
+def stress_index(word: tuple[str, ...]) -> int:
+    """Zero-based stress in supplied syllables. Accept either Unicode spelling."""
+    if not word or not all(word):
+        raise ValueError("Supply nonempty syllables.")
+    marked = [i for i, part in enumerate(word)
+              for char in normalize("NFD", part) if char == "\u0301"]
+    if len(marked) > 1:
+        raise ValueError("Mark at most one stressed vowel.")
+    return marked[0] if marked else 0
+
+
 def final_i(word: tuple[str, ...]) -> str:
     """One application of notebook 01 within one stress domain."""
-    surface = "".join(word)
-    if len(word) == 2 and word[-1].endswith(("li", "ri")):
+    stress = stress_index(word)
+    surface = normalize("NFC", "".join(word))
+    if len(word) == 2 and stress == 0 and word[-1].endswith(("li", "ri")):
         return surface[:-1]
     return surface
 
