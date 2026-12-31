@@ -58,3 +58,8 @@ class FerryTrial(unittest.TestCase):
         self.assertEqual(final_i(("ma", "ri")), "mar")
         family = [final_i(("xe", "ma", ending)) for ending in ("ra", "re", "ri", "ro")]
         self.assertEqual(family, ["xemara", "xemare", "xemari", "xemaro"])
+
+    def test_coin_citation_does_not_predict_the_stem(self):
+        # Take 1 lists kavasi beside kavas. The proposed loss cannot derive one from the other.
+        self.assertEqual(final_i(("ka", "va", "si")), "kavasi")
+        self.assertEqual(final_i(("ka", "vas")), "kavas")

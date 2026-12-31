@@ -98,6 +98,10 @@ Notebook 09 follows one noise into three retellings. Try [the drum exercise](one
 
 Notebook 10 follows the crew’s prepaid bread to the cooling board. Try [the two stall questions](../learning/field-card.md#the-cord-on-the-board) before and after a sale. Five visible loaves can mean only two for sale.
 
+## [One pile or three?](one-pile.md)
+
+Notebook 11 takes *rufa* from teammates to loaves sold together. Try [Two coins each?](../learning/bread-price.md) to check a unit price against the total, then repeat the bargain with a dozen loaves.
+
 ## Next open thread
 
-The baker quotes two coins for three loaves. Does that mean two coins each or two for the lot? Check Take 2 for price, coin, each and together. Try a buyer’s confirmation that keeps the bread count and the payment distinct. Test a dozen loaves at two coins each against a dozen sold for two coins total.
+The skipper gave the deckhand six coins, the bread cost two, and four came back. What would change if the deckhand had handed all six to the baker? Check Take 2 for paying, giving and getting change. Have a buyer distinguish “I owe two,” “I handed over six” and “I got four back.” Test the same net cost with and without a second handoff.

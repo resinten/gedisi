@@ -57,6 +57,8 @@ The customer says **Var mi kir puror.** Hand over two loaves. Leave the other th
 
 Swap roles. This time the baker secretly writes down how many of the five are spoken for, anywhere from zero to five. Leave the string off. Ask about the bread for sale and repeat the number you heard before the baker shows the slip. Together, count the offered loaves and the crew’s share back up to five.
 
+Once you know what’s for sale, try [Two coins each?](bread-price.md) to check the price before you pay.
+
 ## Back at camp
 
 | Gedisi | English |

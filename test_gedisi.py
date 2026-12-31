@@ -1,5 +1,5 @@
 import unittest
-from gedisi import LIMIT, BreadStall, Lodging, Request, Supply, dozenal, parse, spell
+from gedisi import LIMIT, BreadQuote, BreadStall, Lodging, Request, Supply, dozenal, parse, spell
 
 
 class FieldTest(unittest.TestCase):
@@ -103,3 +103,40 @@ class BreadStallTest(unittest.TestCase):
         for pair in [(-1, 2), (2, -1), (True, 1), (1, 2.5), (LIMIT - 1, 1)]:
             with self.assertRaises(ValueError):
                 BreadStall(*pair)
+
+
+class BreadQuoteTest(unittest.TestCase):
+    def test_price_check(self):
+        each = BreadQuote.hear("Aen puror, kir kavas.", loaves=3)
+        lot = BreadQuote.hear("Mir puror rufa, kir kavas.", loaves=3)
+        self.assertEqual(each, BreadQuote(3, 2, "each"))
+        self.assertEqual(lot, BreadQuote(3, 2, "lot"))
+        self.assertEqual(each.confirm(), "Mir puror rufa, xal kavas?")
+        self.assertEqual(lot.confirm(), "Mir puror rufa, kir kavas?")
+        self.assertEqual(BreadQuote(3, 6, "lot").confirm(), each.confirm())
+
+    def test_dozen_at_two(self):
+        each = BreadQuote.hear("aen puror kir kavas", loaves=12)
+        lot = BreadQuote.hear("dor puror rufa kir kavas", loaves=12)
+        self.assertEqual((each.total, lot.total), (24, 2))
+        self.assertEqual(each.confirm(), "Dor puror rufa, kir dor kavas?")
+        self.assertEqual(lot.confirm(), "Dor puror rufa, kir kavas?")
+
+    def test_keep_rate_even_when_totals_match(self):
+        for n in (1, 2, 12, 13, 144):
+            for price in (1, 2, 12, 13):
+                for basis in ("each", "lot"):
+                    quote = BreadQuote(n, price, basis)
+                    self.assertEqual(BreadQuote.hear(quote.render(), loaves=n), quote)
+        self.assertEqual(BreadQuote(LIMIT - 1, 2, "lot").total, 2)
+
+    def test_no_guessing(self):
+        for text in ("Kir kavas.", "Mir puror, kir kavas.", "Kir puror rufa, kir kavas.",
+                     "Mir puror rufa, kir kavas?", "Aen puror, kir puror.",
+                     "Aen puror, kavas.", "Aen puror, pakum kavas."):
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                BreadQuote.hear(text, loaves=3)
+        for args in [(True, 1, "lot"), (0, 2, "each"), (3, 1.5, "lot"),
+                     (3, 2, ""), (144, 144, "each")]:
+            with self.assertRaises(ValueError):
+                BreadQuote(*args)

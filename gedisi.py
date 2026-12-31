@@ -136,6 +136,48 @@ class BreadStall:
         return BreadStall(self.offered - count, self.held)
 
 
+@dataclass(frozen=True)
+class BreadQuote:
+    """One agreed order size, with a price per loaf or for the whole order."""
+    loaves: int
+    coins: int
+    basis: str
+
+    def __post_init__(self):
+        if self.basis not in ("each", "lot"):
+            raise ValueError("Specify each or lot.")
+        if any(type(n) is not int or not 0 < n < LIMIT for n in (self.loaves, self.coins)):
+            raise ValueError("Use positive whole loaves and coins in the field range.")
+        if self.total >= LIMIT:
+            raise ValueError("The total exceeds the field numeral range.")
+
+    @property
+    def total(self) -> int:
+        return self.coins * self.loaves if self.basis == "each" else self.coins
+
+    def render(self) -> str:
+        goods = "aen puror" if self.basis == "each" else f"{spell(self.loaves)} puror rufa"
+        return f"{goods.capitalize()}, {spell(self.coins)} kavas."
+
+    def confirm(self) -> str:
+        """The buyer always checks the whole lot, even after a unit quote."""
+        return f"{spell(self.loaves).capitalize()} puror rufa, {spell(self.total)} kavas?"
+
+    @classmethod
+    def hear(cls, text: str, *, loaves: int) -> "BreadQuote":
+        """Read a seller's quote against an existing order. Never guess a missing basis."""
+        words = text.strip().lower().removesuffix(".").split()
+        if not words or words[-1] != "kavas":
+            raise ValueError("Expected a price in coins.")
+        # Match the longer phrase first. A one-loaf lot still has an explicit basis.
+        statement = " ".join(words[:-1])
+        for basis, goods in (("lot", f"{spell(loaves)} puror rufa"), ("each", "aen puror")):
+            if statement.startswith((goods + ", ", goods + " ")):
+                price = statement[len(goods):].removeprefix(",").strip()
+                return cls(loaves, parse(price), basis)
+        raise ValueError("Ask for the price of one loaf or the agreed lot.")
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("value", help="decimal digits or a quoted Gedisi numeral")
