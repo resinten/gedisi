@@ -6,6 +6,8 @@ Celtic and Gaelic sounds lead. A secondary Arabic and Hebrew influence, especial
 
 | Spelling | Reading | Status |
 |---|---|---|
+| f | /f/ as in fire | requested, already in *fen* (five) and *efin* (mend) |
+| th | /θ/ as in thin | requested spelling, proposed sound |
 | x | /ʃ/ as in ship | requested |
 | c | /tʃ/ as in church | requested |
 | ch | /x/ as in loch | requested |
@@ -47,6 +49,14 @@ Run [wordgen.py](wordgen.py) with an optional integer seed. Each round has two c
 Take 2 used sh in shal. Write xal for six to retain the sound. Try dech for ten with the new loch sound. Compare dec aloud before freezing it. Avoid blindly respelling old x words.
 
 Sound audition only, no meanings assigned yet. Try caen / chaen / xaen, then hiel / hoel. Ask a friend to repeat them after one hearing.
+
+## Sound audition 05 · f and th
+
+Use the lower lip against the top teeth for **f**. For **th**, bring the tongue to the top teeth and let air through without a buzz. Read **th** as one consonant, like **ch**. Keep the voiced sound in English *this* out of the spelling contrast for now. No existing words change.
+
+Try *Folach / Tholach* and *Feren / Theren*. Stress the first syllable and keep the rest of each pair identical. These are sound trials without meanings. In a busy stall, ask a friend to repeat one without looking at the spelling. Record ease of saying it separately from what they heard. Avoid assigning close pairs to easily confused calls or numbers.
+
+Each generator round now includes one vowel pair and one **f/th** pair. These sounds are available for new vocabulary. They imply no historical change from one into the other.
 
 ## Everyday grammar · working proposal
 

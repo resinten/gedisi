@@ -33,6 +33,8 @@ All three inputs denote the same quantity. The converter covers whole numbers fr
 
 ## How we grow
 
+For the March–April 2027 faire, build toward a first outing friends can manage together. Start with greetings, ordering food and correcting a count on the [field card](learning/field-card.md). As the culture grows, turn useful exchanges into short workbook exercises with a role swap and an answer a friend can check. Keep sound auditions separate from the words a beginner needs to memorize.
+
 Start with a scene, write down the meanings that must stay distinct, then try the lines on a friend. Keep a record of mishearings, requests for clarification and newly improvised sentences. Count a successful exchange when the listener picks the right item and quantity without seeing the script.
 
 The [earlier project](https://github.com/resinten/sairlish) supplies candidate vocabulary. The separate atlas prototype uses association 0.60 as a starting weight. A shared metaphor suggests kinship between words. Merging their meanings needs a separate decision. Keep historical reconstructions provisional until the modern words work aloud.

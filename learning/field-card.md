@@ -1,6 +1,6 @@
 # Two friends at the faire
 
-One of you runs a stall. Put four small objects on the table as loaves. The customer secretly chooses how many to buy. The seller hands over the amount they hear. Swap places.
+One of you runs a stall. Put five small objects on the table as loaves. The customer secretly chooses how many to buy. The seller hands over the amount they hear. Swap places.
 
 | Gedisi | English |
 |---|---|
@@ -11,7 +11,26 @@ One of you runs a stall. Put four small objects on the table as loaves. The cust
 | Ke. Var mi kir puror. | No. I want two loaves. |
 | Tapa! | Thanks! |
 
-Try **aen** for one and **mila** for four. Put the count before the noun. **Var** means want, **mi** is I, **ti** is you. **Ha** introduces a yes/no question. Leave the verb alone.
+Try **aen** for one, **mila** for four and **fen** for five. Put the count before the noun. **Var** means want, **mi** is I, **ti** is you. **Ha** introduces a yes/no question. Leave the verb alone.
+
+## Five loaves before the gates open
+
+One friend wants to take breakfast back to camp. The seller has counted out four loaves. Can the customer correct the order without pointing or holding up fingers?
+
+| Speaker | Say | Meaning |
+|---|---|---|
+| Seller | Ha var ti mila puror? | Do you want four loaves? |
+| Customer | Ke. Var mi fen puror. | No. I want five loaves. |
+| Seller | Ha var ti fen puror? | Do you want five loaves? |
+| Customer | Ia. Tapa! | Yes. Thanks! |
+
+**Fen** rhymes with English *ten*. Now switch roles, cover the table above and secretly choose any number from one through five. The seller should hand over the right number before you show your choice.
+
+<details><summary>Check the five numbers</summary>
+
+One **aen** (ayn), two **kir** (keer), three **mir** (meer), four **mila** (MEE-lah), five **fen** (fen).
+
+</details>
 
 ## Back at camp
 

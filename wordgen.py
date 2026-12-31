@@ -41,10 +41,17 @@ def audition(seed=3):
         pair = [(onset, consonant + v + "n") for v in "ea"]
         if all(sound_key(a + b) not in used for a, b in pair):
             pairs.append(pair)
-    for pair in rng.sample(pairs, 2):
+    # Keep one vowel contrast and isolate f vs th in the other pair.
+    # Each onset stays in its syllable, including the two-letter th.
+    onsets = []
+    for vowel, tail in product(("e", "ae", "i", "o"), ("len", "ren", "ven", "lach", "vel")):
+        pair = [(sound + vowel, tail) for sound in ("f", "th")]
+        if all(sound_key(a + b) not in used for a, b in pair):
+            onsets.append(pair)
+    for label, pair in [("contrast", rng.choice(pairs)), ("f/th", rng.choice(onsets))]:
         for a, b in pair:
             used.add(sound_key(a + b))
-            yield "contrast", (a + b).capitalize(), a + "-" + b
+            yield label, (a + b).capitalize(), a + "-" + b
     for _ in range(2):
         for anchor, patterns in PATTERNS.items():
             for pattern in patterns:
