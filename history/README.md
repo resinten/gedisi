@@ -106,6 +106,10 @@ Notebook 11 takes *rufa* from teammates to loaves sold together. Try [Two coins 
 
 Notebook 12 follows four coins home by two routes. Try [the second hand](../learning/bread-price.md#the-second-hand) to separate owing, handing over and paying. Compare two possible histories for the first sound of *lanem*.
 
+## [The warm brick](last-coin.md)
+
+Notebook 13 follows *pasi* from a spare bundle of firewood to a gift at the bakery. Try [the last coin](../learning/bread-price.md#the-last-coin) to thank someone while still expecting change.
+
 ## Next open thread
 
-The baker owes the runner one last coin. What if the runner wants him to keep it? Check Take 2 for gifts, thanks and keeping. Try a short exchange where the baker can tell “thank you” from permission to keep the change. Compare a missing coin with one freely given, even when the same number of coins ends up in the till.
+Follow the brick onto the ferry during a *teumel*. Can a friend tell “I’m cold” from “the brick is cold” and “I want a blanket”? Check Take 2 for physical warmth and kindness. Try a camp exchange in which a cold person declines help, and listen for confusion between the words for warm and blanket before teaching them together.

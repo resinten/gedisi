@@ -1,6 +1,6 @@
 """First Gedisi field grammar and dozenal number adapter."""
 import argparse
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 DIGITS = "pakum aen kir mir mila fen xal tem mos bas dech gam".split()
 PLACES = [(1728, "bel"), (144, "sul"), (12, "dor")]
@@ -180,21 +180,43 @@ class BreadQuote:
 
 @dataclass(frozen=True)
 class BreadPayment:
-    """One accepted order so far. Count only coins that actually crossed the board."""
+    """Count physical handoffs separately from any agreed gift out of the change."""
     quote: BreadQuote
     handed: int = 0
     received: int = 0
+    gift: int = 0  # Agreed share of the change already in the baker's hands.
 
     def __post_init__(self):
         if any(type(n) is not int or not 0 <= n < LIMIT for n in (self.handed, self.received)):
             raise ValueError("Use whole, nonnegative coin counts in the field range.")
         if self.received > self.handed:
             raise ValueError("Change cannot exceed the coins handed over.")
+        available = max(0, self.handed - self.received - self.quote.total)
+        if type(self.gift) is not int or not 0 <= self.gift <= available:
+            raise ValueError("A gift can only come from outstanding change.")
 
     @property
     def balance(self) -> int:
         """Positive when the buyer owes, negative when the baker owes."""
-        return self.quote.total - (self.handed - self.received)
+        return self.quote.total + self.gift - (self.handed - self.received)
+
+    def hear_gift(self, *, buyer: str, baker: str) -> "BreadPayment":
+        """One exchange about change. Only the buyer can offer it, once per order."""
+        offer = " ".join(buyer.lower().split())
+        reply = " ".join(baker.lower().split())
+        if offer in ("tapa!", "tapa.", ""):
+            return self
+        suffix = " kavas. pasi."
+        if not offer.endswith(suffix):
+            raise ValueError("Ask the buyer to repeat the count, kavas and pasi.")
+        count = parse(offer.removesuffix(suffix))
+        if self.gift or not 0 < count <= -self.balance:
+            raise ValueError("Check the gift against the change still due.")
+        if reply in ("ia.", "ia. tapa!"):
+            return replace(self, gift=count)
+        if reply in ("", "tapa!", "tapa.", "ke.", "ke. tapa!", "pasi?"):
+            return self
+        raise ValueError("Ask the baker to answer Ia or Ke.")
 
     def render(self) -> tuple[str, ...]:
         """The buyer reviews the handoffs with the baker, then checks the balance."""
@@ -203,6 +225,8 @@ class BreadPayment:
             lines.append(f"Pas mi {spell(self.handed)} kavas do ti.")
         if self.received:
             lines.append(f"Pas ti {spell(self.received)} kavas do mi.")
+        if self.gift:
+            lines.append(f"{spell(self.gift).capitalize()} kavas. Pasi.")
         if self.balance:
             debtor = "mi" if self.balance > 0 else "ti"
             lines.append(f"Koyis {debtor} {spell(abs(self.balance))} kavas.")

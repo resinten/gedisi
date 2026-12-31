@@ -47,4 +47,4 @@ Take 2 records older project stems alongside redesigned ones. Borrow four as hyp
 
 Even *klanem* and *klasin* split despite starting with the same syllable. Neither repair works across the set. Keep inherited \*lanem open alongside \*klanem. The ferry story, earlier designs and generated outputs give us no independent evidence to choose between them.
 
-Run `python ferry_trial.py` to compare the predictions and `python -m unittest test_ferry_trial test_gedisi.BreadPaymentTest` to check both trials. The [payment model](../gedisi.py) starts when a buyer accepts a price. It counts equal-value coins in one purchase, with no tips or prior debts.
+Run `python ferry_trial.py` to compare the predictions and `python -m unittest test_ferry_trial test_gedisi.BreadPaymentTest` to check both trials. The [payment model](../gedisi.py) starts when a buyer accepts a price. This round uses equal-value coins in one purchase, with no tips or prior debts. [The warm brick](last-coin.md) adds an optional gift.

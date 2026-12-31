@@ -66,7 +66,30 @@ Now keep four coins in your pocket and pay exactly two. Which *pas* line do you 
 
 **Pas mi kir kavas do ti. Lanem mi kir kavas.** I handed you two. I paid two. The four in my pocket never moved.
 
-**Pas ti mir kavas do mi. Koyis ti aen kavas.** You gave me three back. You owe one coin. Wait for the last coin before saying **Lanem mi kir kavas.**
+**Pas ti mir kavas do mi. Koyis ti aen kavas.** You gave me three back. You owe one coin. When you want all your change, wait for the last coin before saying **Lanem mi kir kavas.**
+
+</details>
+
+## The last coin
+
+*Optional two-minute round · [the warm brick](../history/last-coin.md)*
+
+The bread costs two. The buyer hands over six. The baker gives back three, then pauses with the last coin in hand. The buyer secretly chooses a line.
+
+| Buyer | Baker |
+|---|---|
+| **Tapa!** Thanks! | Hand over the last coin. |
+| **Aen kavas. Pasi.** One coin. A gift. | Say **Ia. Tapa!** to keep it or **Ke. Tapa!** to return it. |
+
+**Pasi** (PAH-see) is a gift. Give the last syllable a full *ee*. **Pas** (pahs) means hand over. If you missed the ending, ask **Pasi?** (“A gift?”) and wait for the buyer to repeat the offer.
+
+Swap roles. This time the baker gives back only **two** of the six coins. The buyer says **Aen kavas. Pasi.** The baker replies **Ia. Tapa!** How many more coins should cross the table? Say what the bread cost once you’re even.
+
+<details><summary>Check the last coin</summary>
+
+**Koyis ti aen kavas.** You still owe one coin. The baker hands it over.
+
+**Lanem mi kir kavas.** I paid two coins. Of the six, three came back, two bought the bread and one was a gift.
 
 </details>
 

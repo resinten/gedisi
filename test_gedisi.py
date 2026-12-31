@@ -174,3 +174,48 @@ class BreadPaymentTest(unittest.TestCase):
         for pair in [(-1, 0), (True, 0), (6, False), (6, -1), (6, 3.5), (2, 3), (LIMIT, 0)]:
             with self.subTest(pair=pair), self.assertRaises(ValueError):
                 BreadPayment(self.lot, *pair)
+
+
+class ChangeGiftTest(unittest.TestCase):
+    short = BreadPayment(BreadQuote(3, 2, "lot"), handed=6, received=3)
+
+    def test_same_till_different_obligations(self):
+        thanks = self.short.hear_gift(buyer="Tapa!", baker="Ia.")
+        gift = self.short.hear_gift(buyer="Aen kavas. Pasi.", baker="Ia. Tapa!")
+        self.assertEqual(thanks.balance, -1)
+        self.assertEqual(gift.balance, 0)
+        self.assertEqual(thanks.render()[-1], "Koyis ti aen kavas.")
+        self.assertEqual(gift.render(), thanks.render()[:2] + (
+            "Aen kavas. Pasi.", "Lanem mi kir kavas."))
+        self.assertEqual((gift.handed, gift.received, gift.gift), (6, 3, 1))
+
+    def test_wait_for_the_baker(self):
+        for reply in ("", "Ke.", "Ke. Tapa!", "Tapa!", "Pasi?"):
+            with self.subTest(reply=reply):
+                self.assertEqual(self.short.hear_gift(buyer="Aen kavas. Pasi.", baker=reply),
+                                 self.short)
+
+    def test_one_coin_given_one_still_owed(self):
+        payment = BreadPayment(self.short.quote, handed=6, received=2)
+        result = payment.hear_gift(buyer="Aen kavas. Pasi.", baker="Ia.")
+        self.assertEqual(result.render()[-1], "Koyis ti aen kavas.")
+        self.assertEqual(result.balance, -1)
+
+    def test_give_only_part_of_the_change(self):
+        payment = BreadPayment(BreadQuote(3, 2, "each"), handed=20)
+        result = payment.hear_gift(buyer="Dor kavas. Pasi.", baker="Ia.")
+        self.assertEqual(result.gift, 12)
+        self.assertEqual(result.render()[-1], "Koyis ti kir kavas.")
+        with self.assertRaises(ValueError):
+            result.hear_gift(buyer="Aen kavas. Pasi.", baker="Ia.")
+
+    def test_no_inferred_gifts(self):
+        for line in ("Aen kavas. Pasi?", "Aen kavas.", "Pasi.", "Ke. Aen kavas. Pasi.",
+                     "Kir kavas. Pasi.", "Pakum kavas. Pasi.", "Aen puror. Pasi."):
+            with self.subTest(line=line), self.assertRaises(ValueError):
+                self.short.hear_gift(buyer=line, baker="Ia.")
+        with self.assertRaises(ValueError):
+            self.short.hear_gift(buyer="Aen kavas. Pasi.", baker="Ia?")
+        for handed, gift in [(1, 1), (2, 1), (3, True), (3, -1), (3, 0.5), (3, 2)]:
+            with self.subTest(handed=handed, gift=gift), self.assertRaises(ValueError):
+                BreadPayment(self.short.quote, handed=handed, gift=gift)
