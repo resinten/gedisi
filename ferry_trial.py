@@ -38,7 +38,7 @@ def compare():
 
 
 def ending_orders():
-    """Notebooks 06, 08 and 13. Supply syllables both before and after suffixation."""
+    """Notebooks 06, 08, 13 and 15. Supply syllables both before and after suffixation."""
     trials = [
         (("tal",), "i", ("ta", "li")),
         (("mel",), "i", ("me", "li")),
@@ -46,6 +46,7 @@ def ending_orders():
         (("tal",), "en", ("ta", "len")),
         (("mar",), "i", ("ma", "ri")),
         (("pas",), "i", ("pa", "si")),
+        (("me", "wir"), "i", ("me", "wi", "ri")),
         (("ke", "wir"), "i", ("ke", "wi", "ri")),
         (("ka", "jol"), "i", ("ka", "jo", "li")),
     ]

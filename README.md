@@ -31,6 +31,12 @@ python -m unittest -v
 
 All three inputs denote the same quantity. The converter covers whole numbers from zero through 20,735 decimal. The Python phrase builder accepts a small meaning record. It does not translate arbitrary English.
 
+## A first dictionary
+
+Try [Three chairs](learning/three-chairs.md) with a friend or run `python three_chairs.py` for solo practice. Its [starter dictionary](lexicon/entries.csv) covers the seating lesson and related senses. Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
+
+Keep the ID if a spelling changes. Add a row when a new sense needs its own example or contrast. The source column gives a path from the repository root. *Protected* marks a fixed form, *field* an existing teaching use, *trial* an audition in context and *proposal* a suggested sense. Only protected forms are locked. These labels record design decisions, with no claim of independent speaker testing.
+
 ## How we grow
 
 For the March–April 2027 faire, build toward a first outing friends can manage together. Start with greetings, ordering food and correcting a count on the [field card](learning/field-card.md). As the culture grows, turn useful exchanges into short workbook exercises with a role swap and an answer a friend can check. Keep sound auditions separate from the words a beginner needs to memorize.

@@ -33,6 +33,7 @@ class FerryTrial(unittest.TestCase):
             "tal+en": ("talen", "talen"),
             "mar+i": ("mar", "mari"),
             "pas+i": ("pasi", "pasi"),
+            "mewir+i": ("mewiri", "mewiri"),
             "kewir+i": ("kewiri", "kewiri"),
             "kajol+i": ("kajoli", "kajoli"),
         })

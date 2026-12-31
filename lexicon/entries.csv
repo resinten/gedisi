@@ -1,0 +1,18 @@
+sense_id,form,reading,gloss,boundary,status,source
+question.polar,ha,hah,starts a yes or no question,asks without assuming agreement,field,design.md
+answer.yes,ia,EYE-uh,yes,answers the question just asked,field,learning/cold.md
+answer.no,ke,keh,no,standalone reply,field,learning/field-card.md
+clause.negate,ke,keh,negate a verb,before the verb,field,design.md
+person.speaker,mi,mee,I or me,current speaker,field,learning/field-card.md
+person.listener,ti,tee,you,person addressed,field,learning/field-card.md
+person.inclusive,ni,nee,we including you,here the two people trading seats,proposal,history/one-bench.md
+posture.sit,xin,sheen,sit,relative to a person at the bench,proposal,history/one-bench.md
+home.reside,xin,sheen,make a home,household context beyond a night of sleep,proposal,history/hearth-hearing.md
+position.beside,tura,TOO-rah,beside,either side on the same bench,trial,games/two-oar/calls.md
+position.opposite,veren,VEH-ren,opposite,facing across a gap,trial,games/two-oar/calls.md
+furniture.bench,mewir,MEH-weer,chair or bench,the physical furniture,proposal,history/one-bench.md
+seating.place,sokal,SOH-kahl,place to sit,one bench may have several,proposal,history/one-bench.md
+exchange.seats,xemar,SHEH-mahr,swap,with sokal each takes the other's place,proposal,history/one-bench.md
+exchange.trade,xemar,SHEH-mahr,trade,buyer and seller depend on context,proposal,history/oven-board.md
+number.one,aen,ayn,one,cardinal count,protected,design.md
+number.three,mir,meer,three,cardinal count,protected,design.md
