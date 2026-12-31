@@ -86,6 +86,10 @@ Notebook 06 follows the blanket home without the sailmaker. Try [Back at camp](.
 
 Notebook 07 asks what happens when everybody copies a distinctive repair. Try [the hidden dot](../learning/return.md#the-hidden-dot) to distinguish a matching suit from the very tile you lent.
 
+## [Both hands](both-hands.md)
+
+Notebook 08 takes the apprentice to the sail loft. Try [A second pair of hands](../learning/second-pair.md) to ask for a demonstration or a hand with a blanket. The sound trial compares the words for work, knife and help.
+
 ## Next open thread
 
-Take the girl who learned the running stitch to a sail loft. She can copy a pattern but cannot yet mend a sail alone. Check Take 2 for seeing, learning, knowing and being able. Give a beginner two ways to ask a friend for help at camp, one for a demonstration and one for a second pair of hands. Test whether the replies tell us who actually did the work.
+The ferry crew takes the patched sail out for its first crossing. The apprentice sees the patch hold from shore. A passenger tells her what it sounded like aboard. Check Take 2 for hearing, telling and knowing. Can friends distinguish “I heard it” from “I heard about it” without a compulsory ending? Try a camp retelling where the teller heard the news but only one person heard the sound.

@@ -1,0 +1,58 @@
+import unittest
+
+from sail_loft import hear
+
+
+class SailLoftTest(unittest.TestCase):
+    def test_requests(self):
+        for text, action in [("Ha xer mel ti?", "show"),
+                             ("Ha xom ti mimon?", "hold")]:
+            line = hear(text, speaker="guest", listener="friend")
+            self.assertEqual((line.action, line.actor), (action, "friend"))
+            self.assertTrue(line.question)
+            self.assertIsNone(line.reported_worker(action))
+            self.assertIsNone(line.reported_worker("fold"))
+
+    def test_same_work_from_either_side(self):
+        for speaker, listener, holder, folder in [
+            ("friend", "guest", "mi", "ti"),
+            ("guest", "friend", "ti", "mi"),
+        ]:
+            context = dict(speaker=speaker, listener=listener)
+            support = hear(f"Xom {holder} mimon.", **context)
+            job = hear(f"Xaher {folder} mimon.", **context)
+            self.assertEqual(support.reported_worker("hold"), "friend")
+            self.assertIsNone(support.reported_worker("fold"))
+            self.assertEqual(job.reported_worker("fold"), "guest")
+            self.assertIsNone(job.reported_worker("hold"))
+        demo = hear("Xer mel mi.", speaker="friend", listener="guest")
+        self.assertEqual(demo.reported_worker("show"), "friend")
+        self.assertIsNone(demo.reported_worker("fold"))
+
+    def test_camp_retelling(self):
+        context = dict(speaker="guest", listener="friend")
+        for text in ["Ha xaher mi mimon?", "Ke xaher mi mimon."]:
+            self.assertIsNone(hear(text, **context).reported_worker("fold"))
+        self.assertEqual(hear("Xaher ti mimon.", **context).reported_worker("fold"),
+                         "friend")
+        self.assertEqual(hear("Ha xom ti polim?", **context).noun, "polim")
+
+    def test_skill_is_not_a_repair(self):
+        context = dict(speaker="apprentice", listener="sailmaker")
+        for text, action in [("Mel mi lohon.", "see"), ("Tin mi lohon.", "learn"),
+                             ("Pespa mi lohon.", "know"), ("Arul mi.", "can"),
+                             ("Xom ti polim.", "hold")]:
+            line = hear(text, **context)
+            self.assertEqual(line.action, action)
+            self.assertIsNone(line.reported_worker("mend"))
+        for text in ["Ha efin ti kamarel?", "Ke efin ti kamarel.",
+                     "Ha ke efin ti kamarel?"]:
+            self.assertIsNone(hear(text, **context).reported_worker("mend"))
+        self.assertEqual(hear("Efin mi kamarel.", **context).reported_worker("mend"),
+                         "apprentice")
+
+    def test_no_guessing(self):
+        for text in ["Ha xer mel ti.", "Xom mimon.", "Xaher mi.", "Mel mi.",
+                     "Arul mi kamarel.", "Xom ti mimon do ti.", "Ia."]:
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                hear(text, speaker="guest", listener="friend")

@@ -24,12 +24,15 @@ class FerryTrial(unittest.TestCase):
                                      "short roots": "lirmali"})
 
     def test_ending_orders(self):
-        # The reversive is a control. Only the three nouns merge with stems.
+        # The reversive is a control. Only the two-syllable nouns merge with stems.
         self.assertEqual(ending_orders(), {
             "tal+i": ("tal", "tali"),
             "mel+i": ("mel", "meli"),
             "xer+i": ("xer", "xeri"),
             "tal+en": ("talen", "talen"),
+            "mar+i": ("mar", "mari"),
+            "kewir+i": ("kewiri", "kewiri"),
+            "kajol+i": ("kajoli", "kajoli"),
         })
 
     def test_comparison_pair(self):
