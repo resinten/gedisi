@@ -178,6 +178,39 @@ class BreadQuote:
         raise ValueError("Ask for the price of one loaf or the agreed lot.")
 
 
+@dataclass(frozen=True)
+class BreadPayment:
+    """One accepted order so far. Count only coins that actually crossed the board."""
+    quote: BreadQuote
+    handed: int = 0
+    received: int = 0
+
+    def __post_init__(self):
+        if any(type(n) is not int or not 0 <= n < LIMIT for n in (self.handed, self.received)):
+            raise ValueError("Use whole, nonnegative coin counts in the field range.")
+        if self.received > self.handed:
+            raise ValueError("Change cannot exceed the coins handed over.")
+
+    @property
+    def balance(self) -> int:
+        """Positive when the buyer owes, negative when the baker owes."""
+        return self.quote.total - (self.handed - self.received)
+
+    def render(self) -> tuple[str, ...]:
+        """The buyer reviews the handoffs with the baker, then checks the balance."""
+        lines = []
+        if self.handed:
+            lines.append(f"Pas mi {spell(self.handed)} kavas do ti.")
+        if self.received:
+            lines.append(f"Pas ti {spell(self.received)} kavas do mi.")
+        if self.balance:
+            debtor = "mi" if self.balance > 0 else "ti"
+            lines.append(f"Koyis {debtor} {spell(abs(self.balance))} kavas.")
+        else:
+            lines.append(f"Lanem mi {spell(self.quote.total)} kavas.")
+        return tuple(lines)
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("value", help="decimal digits or a quoted Gedisi numeral")

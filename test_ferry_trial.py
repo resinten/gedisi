@@ -1,6 +1,6 @@
 import unittest
 
-from ferry_trial import FIRE, compare, ending_orders, final_i, stress_index
+from ferry_trial import FIRE, compare, ending_orders, final_i, initial_kl, stress_index
 
 
 class FerryTrial(unittest.TestCase):
@@ -63,3 +63,13 @@ class FerryTrial(unittest.TestCase):
         # Take 1 lists kavasi beside kavas. The proposed loss cannot derive one from the other.
         self.assertEqual(final_i(("ka", "va", "si")), "kavasi")
         self.assertEqual(final_i(("ka", "vas")), "kavas")
+
+    def test_competing_cluster_repairs(self):
+        # Even the two kla- designs favor different repairs.
+        self.assertEqual(initial_kl("klanem"), ("lanem", "kalanem"))
+        self.assertEqual(initial_kl("klevas"), ("levas", "kelevas"))
+        self.assertEqual(initial_kl("klasin"), ("lasin", "kalasin"))
+        self.assertEqual(initial_kl("klis"), ("lis", "kilis"))
+        for stem in ("kl", "lanem", "kran", "aklanem", "klaen"):
+            with self.assertRaises(ValueError):
+                initial_kl(stem)

@@ -45,4 +45,29 @@ The baker secretly picks one of the two prices and says it without pointing. The
 
 </details>
 
+## The second hand
+
+*Optional follow-up · [the skipper’s two trips](../history/four-coins.md)*
+
+Agree on three loaves for two coins in all. Start with six coins. The buyer says every line, facing the baker.
+
+| When | Say | Meaning here |
+|---|---|---|
+| Before paying | **Koyis mi kir kavas.** | I owe two coins. |
+| Hand over all six | **Pas mi xal kavas do ti.** | I handed you six coins. |
+| Get four back | **Pas ti mila kavas do mi.** | You gave me four coins back. |
+| Check the cost | **Lanem mi kir kavas.** | I paid two coins. |
+
+Say **koyis** (KOH-yeess, with the y of *yes*), **pas** (pahs) and **lanem** (LAH-nehm). **Xal** sounds like *shahl*. In each *pas* line, listen for the giver first. The person after *do* receives the coins.
+
+Now keep four coins in your pocket and pay exactly two. Which *pas* line do you need? Swap roles. This time hand over six and have the baker quietly give back just three. Tell the baker what you got and who still owes a coin.
+
+<details><summary>Check the two trips</summary>
+
+**Pas mi kir kavas do ti. Lanem mi kir kavas.** I handed you two. I paid two. The four in my pocket never moved.
+
+**Pas ti mir kavas do mi. Koyis ti aen kavas.** You gave me three back. You owe one coin. Wait for the last coin before saying **Lanem mi kir kavas.**
+
+</details>
+
 [Back to the stall](field-card.md#the-cord-on-the-board) · [Why the baker uses a cord](../history/one-pile.md)

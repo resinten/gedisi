@@ -54,9 +54,21 @@ def ending_orders():
     }
 
 
+def initial_kl(stem: str) -> tuple[str, str]:
+    """Notebook 12. Compare loss of k with copying a single vowel into the cluster."""
+    if (not stem.startswith("kl") or len(stem) < 3 or stem[2] not in "aeiou"
+            or stem[2:4] in ("ae", "oe", "ia", "ie", "eu")):
+        raise ValueError("Supply a trial stem beginning with kl and a simple vowel.")
+    return stem[1:], "k" + stem[2] + stem[1:]
+
+
 if __name__ == "__main__":
     for history, result in compare().items():
         print(f"{history:16} {result}")
     print("form      ending before loss / ending after loss")
     for form, (early, late) in ending_orders().items():
         print(f"{form:10}{early} / {late}")
+    print("stem      drop k / copy vowel")
+    for stem in ("klanem", "klevas", "klasin", "klis"):
+        short, expanded = initial_kl(stem)
+        print(f"{stem:10}{short} / {expanded}")

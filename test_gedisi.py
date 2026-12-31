@@ -1,5 +1,6 @@
 import unittest
-from gedisi import LIMIT, BreadQuote, BreadStall, Lodging, Request, Supply, dozenal, parse, spell
+from gedisi import (LIMIT, BreadPayment, BreadQuote, BreadStall, Lodging, Request,
+                    Supply, dozenal, parse, spell)
 
 
 class FieldTest(unittest.TestCase):
@@ -140,3 +141,36 @@ class BreadQuoteTest(unittest.TestCase):
                      (3, 2, ""), (144, 144, "each")]:
             with self.assertRaises(ValueError):
                 BreadQuote(*args)
+
+
+class BreadPaymentTest(unittest.TestCase):
+    lot = BreadQuote(3, 2, "lot")
+
+    def test_four_coins_home_either_way(self):
+        exact = BreadPayment(self.lot, handed=2)
+        change = BreadPayment(self.lot, handed=6, received=4)
+        self.assertEqual((exact.balance, change.balance), (0, 0))
+        self.assertEqual(exact.render(), ("Pas mi kir kavas do ti.", "Lanem mi kir kavas."))
+        self.assertEqual(change.render(), ("Pas mi xal kavas do ti.",
+                                           "Pas ti mila kavas do mi.", "Lanem mi kir kavas."))
+
+    def test_who_still_owes(self):
+        self.assertEqual(BreadPayment(self.lot).render(), ("Koyis mi kir kavas.",))
+        self.assertEqual(BreadPayment(self.lot, 1).render()[-1], "Koyis mi aen kavas.")
+        self.assertEqual(BreadPayment(self.lot, 6).render(),
+                         ("Pas mi xal kavas do ti.", "Koyis ti mila kavas."))
+        short = BreadPayment(self.lot, 6, 3)
+        self.assertEqual(short.balance, -1)
+        self.assertEqual(short.render(), ("Pas mi xal kavas do ti.",
+                                          "Pas ti mir kavas do mi.", "Koyis ti aen kavas."))
+
+    def test_unit_price_in_dozens(self):
+        quote = BreadQuote.hear("Aen puror, kir kavas.", loaves=12)
+        self.assertEqual(BreadPayment(quote, 36, 12).render(),
+                         ("Pas mi mir dor kavas do ti.", "Pas ti dor kavas do mi.",
+                          "Lanem mi kir dor kavas."))
+
+    def test_invalid_counts(self):
+        for pair in [(-1, 0), (True, 0), (6, False), (6, -1), (6, 3.5), (2, 3), (LIMIT, 0)]:
+            with self.subTest(pair=pair), self.assertRaises(ValueError):
+                BreadPayment(self.lot, *pair)

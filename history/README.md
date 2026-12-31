@@ -102,6 +102,10 @@ Notebook 10 follows the crew’s prepaid bread to the cooling board. Try [the tw
 
 Notebook 11 takes *rufa* from teammates to loaves sold together. Try [Two coins each?](../learning/bread-price.md) to check a unit price against the total, then repeat the bargain with a dozen loaves.
 
+## [The four coins](four-coins.md)
+
+Notebook 12 follows four coins home by two routes. Try [the second hand](../learning/bread-price.md#the-second-hand) to separate owing, handing over and paying. Compare two possible histories for the first sound of *lanem*.
+
 ## Next open thread
 
-The skipper gave the deckhand six coins, the bread cost two, and four came back. What would change if the deckhand had handed all six to the baker? Check Take 2 for paying, giving and getting change. Have a buyer distinguish “I owe two,” “I handed over six” and “I got four back.” Test the same net cost with and without a second handoff.
+The baker owes the runner one last coin. What if the runner wants him to keep it? Check Take 2 for gifts, thanks and keeping. Try a short exchange where the baker can tell “thank you” from permission to keep the change. Compare a missing coin with one freely given, even when the same number of coins ends up in the till.
