@@ -49,6 +49,29 @@ def route_orders(word: tuple[str, ...]) -> tuple[str, str, str]:
     return loss_only, front_vowel_loss(raised), loss_only[:-1] + "i"
 
 
+def medial_i(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Notebook 26. Keep i, drop it between s and p/t/k, or only with s first.
+
+    Compare syllables 2 and 3 after initial stress. The middle syllable must
+    be exactly Ci. Match a single consonant before the next vowel, excluding th.
+    """
+    original = normalize("NFC", "".join(word))
+    unchanged = (original,) * 3
+    if stress_index(word) != 0 or len(word) < 3:
+        return unchanged
+    middle, following = word[1:3]
+    if len(following) < 2 or following[1] not in "aeiouy":
+        return unchanged
+    if following[1] == "y" and (len(following) == 2 or following[2] in "aeiou"):
+        return unchanged  # Before a vowel, y is a glide.
+    forward = middle == "si" and following[0] in "ptk"
+    reverse = middle in ("pi", "ti", "ki") and following[0] == "s"
+    if not (forward or reverse):
+        return unchanged
+    short = normalize("NFC", word[0] + middle[0] + "".join(word[2:]))
+    return original, short, short if forward else original
+
+
 def owner_boundary(noun: tuple[str, ...], owner: str) -> tuple[str, str]:
     """Notebook 18. Compare independent and joined stress groups under wider loss."""
     if owner not in ("mi", "ti"):
@@ -207,3 +230,7 @@ if __name__ == "__main__":
     print("stem      drop p / drop r / copy vowel")
     for stem in ("pragul", "prihel", "prihis", "priyen", "prisin"):
         print(f"{stem:10}{' / '.join(initial_pr(stem))}")
+    print("input        keep i / either order / s first")
+    for word in (("pe", "si", "pa"), ("pe", "si", "pa", "ni"), ("pe", "sí", "pa"),
+                 ("ri", "ti", "si"), ("ri", "ti", "sa"), ("ge", "di", "si"), ("pes", "pa")):
+        print(f"{'.'.join(word):12} {' / '.join(medial_i(word))}")

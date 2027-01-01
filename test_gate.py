@@ -1,6 +1,6 @@
 import unittest
 
-from gate import crossing_rounds, fork_rounds, meeting_rounds, rounds, spoken
+from gate import crossing_rounds, fork_rounds, meeting_rounds, rounds, spoken, witness_rounds
 
 
 class GateTest(unittest.TestCase):
@@ -119,3 +119,35 @@ class GateTest(unittest.TestCase):
         ):
             with self.subTest(scene=scene):
                 self.assertEqual(tuple(answers[f"{scene} {q}"] for q in questions), expected)
+
+    def test_witness_prompts(self):
+        turns = list(witness_rounds())
+        answers = dict(turns)
+        self.assertEqual(len(answers), len(turns))
+        self.assertEqual(len(turns), 30)
+        self.assertEqual(answers["Say: Did the cart pass through the gate?"], "Ha paxul xotan xir?")
+        self.assertEqual(answers["Say: Did you see the cart?"], "Ha mel ti xotan?")
+        self.assertEqual(answers["Say: Did you hear the news?"], "Ha sel ti xidis?")
+        self.assertEqual(answers["Say: I don't know."], "Ke pespa mi.")
+        self.assertEqual(answers["Say: I didn't see the cart."], "Ke mel mi xotan.")
+        self.assertEqual(answers["Say: I heard the news."], "Sel mi xidis.")
+
+    def test_keep_the_two_witnesses_separate(self):
+        answers = dict(witness_rounds())
+        scene = ('Sea Gate: "Ke pespa mi. Ke mel mi xotan. Sel mi xidis." '
+                 'Fire Gate: "Ia. Mel mi xotan."')
+        for gate, result, sight, news in (("Sea", "Ke pespa mi.", "Ke.", "Ia."),
+                                          ("Fire", "Ia.", "Ia.", "Ke pespa mi.")):
+            source = f"{scene} According to {gate} Gate: "
+            self.assertEqual(answers[source + "Did the cart get through?"], result)
+            self.assertEqual(answers[source + "Did they see the cart?"], sight)
+            self.assertEqual(answers[source + "Did they hear the news?"], news)
+
+    def test_sighting_alone_leaves_outcome_open(self):
+        answers = dict(witness_rounds())
+        for report, expected in (("Ke. Mel mi xotan.", "Ke."),
+                                 ("Ke pespa mi. Mel mi xotan. Ke sel mi xidis.", "Ke pespa mi."),
+                                 ("Ia. Ke mel mi xotan. Sel mi xidis.", "Ia.")):
+            matching = [a for q, a in answers.items() if q.startswith(f'Sea Gate: "{report}"')
+                        and q.endswith("According to Sea Gate: Did the cart get through?")]
+            self.assertEqual(matching, [expected])

@@ -1,4 +1,4 @@
-"""Notebooks 22–25. Speak a line at the faire gate, then type it to check the words."""
+"""Notebooks 22–26. Speak a line at the faire gate, then type it to check the words."""
 from argparse import ArgumentParser
 from random import shuffle
 
@@ -128,6 +128,48 @@ def crossing_rounds():
                 yield f"{scene} {question}", answer.capitalize() + "."
 
 
+def witness_rounds():
+    """Retell only what the named speaker said about one cart on one tide."""
+    words = vocabulary()
+    ha, ke = words["question.polar"].capitalize(), words["clause.negate"]
+    mi, ti = words["person.speaker"], words["person.listener"]
+    see, cart = words["perception.see"], words["transport.cart"]
+    hear, news = words["hearing.report"], words["speech.account"]
+    gate = words["waypoint.gate"]
+    unknown = f"{ke.capitalize()} {words['knowledge.answer']} {mi}."
+    answers = {True: words["answer.yes"].capitalize() + ".",
+               False: words["answer.no"].capitalize() + ".", None: unknown}
+
+    yield "Say: Did the cart pass through the gate?", f"{ha} {words['motion.cross']} {cart} {gate}?"
+    yield "Say: Did you see the cart?", f"{ha} {see} {ti} {cart}?"
+    yield "Say: Did you hear the news?", f"{ha} {hear} {ti} {news}?"
+    yield "Say: I don't know.", unknown
+    yield "Say: I didn't see the cart.", f"{ke.capitalize()} {see} {mi} {cart}."
+    yield "Say: I heard the news.", f"{hear.capitalize()} {mi} {news}."
+
+    def report(crossed, saw, heard):
+        # Only a bare yes or no answers the crossing question.
+        parts = [answers[crossed]]
+        for fact, verb, noun in ((saw, see, cart), (heard, hear, news)):
+            if fact is not None:
+                line = f"{verb} {mi} {noun}."
+                parts.append((line if fact else f"{ke} {line}").capitalize())
+        return " ".join(parts)
+
+    topics = ("Did the cart get through?", "Did they see the cart?", "Did they hear the news?")
+    # None leaves a fact open in this account, even if the other speaker supplies it.
+    for sea, fire in (
+        ((None, False, True), (True, True, None)),
+        ((False, True, None), (None, False, True)),
+        ((None, True, False), (None, None, True)),
+        ((True, False, True), (None, True, True)),
+    ):
+        scene = f'Sea Gate: "{report(*sea)}" Fire Gate: "{report(*fire)}"'
+        for source, facts in (("Sea", sea), ("Fire", fire)):
+            for topic, fact in zip(topics, facts):
+                yield f"{scene} According to {source} Gate: {topic}", answers[fact]
+
+
 def spoken(line):
     """Compare spoken words. The learner need not type punctuation."""
     return line.strip().rstrip("?!.").casefold().split()
@@ -139,8 +181,13 @@ if __name__ == "__main__":
     modes.add_argument("--meet", action="store_true", help="track a call between two gates")
     modes.add_argument("--fork", action="store_true", help="guide someone at a fork")
     modes.add_argument("--cross", action="store_true", help="separate permission from ability")
+    modes.add_argument("--witness", action="store_true", help="compare two accounts of a crossing")
     args = parser.parse_args()
-    if args.cross:
+    if args.witness:
+        print("Translate 'Say' prompts. Both witnesses were asked: Did the cart get through?")
+        print("Use only the named account. Ia = yes, Ke = no, Ke pespa mi = left open.")
+        turns = list(witness_rounds())
+    elif args.cross:
         print("Translate 'Say' prompts. Otherwise answer as keeper in a full sentence.")
         print("Check permission and ground separately. Use ke before the verb to deny.")
         turns = list(crossing_rounds())

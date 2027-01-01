@@ -82,3 +82,8 @@ access.permit,pihes,PEE-hehss,let through,the person granting access comes befor
 ability.task,arul,AH-rool,be able to do it,a person can manage the task in view,proposal,history/both-hands.md
 ability.passage,arul,AH-rool,be able to get through,the traveler or cart can manage this crossing under present conditions,proposal,history/wheel-track.md
 transport.cart,xotan,SHOH-tahn,cart,the wheeled load considered separately from the person pulling it,proposal,history/wheel-track.md
+knowledge.familiar,pespa,PEHS-pah,know a pattern,familiarity with a named thing leaves practical skill open,proposal,history/both-hands.md
+knowledge.answer,pespa,PEHS-pah,know the answer,with a question already in view leaves the source open,proposal,history/white-spoke.md
+hearing.sound,sel,sehl,hear a sound,the named object makes the sound,proposal,history/one-sail.md
+hearing.report,sel,sehl,hear about it,with xidis says an account reached the listener,proposal,history/one-sail.md
+speech.account,xidis,SHEE-deess,news or account,can travel through many mouths from one witness,proposal,history/one-sail.md

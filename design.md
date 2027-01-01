@@ -115,3 +115,7 @@ At [a fork](learning/fork.md) try **Kia tali do Mali Xir?** “Which way to Fire
 ## Asking to pass · trial
 
 With a crossing in view, **Ha pihes ti mi?** asks “Will you let me through?” and **Ha arul mi?** asks “Can I make it?” Try replacing *mi* with *xotan* (cart) in either question. In [the gate lesson](learning/crossing.md) the keeper answers **Pihes mi xotan.** “I’ll let the cart through” even when **Ke arul xotan.** “The cart can’t get through.” Keep the shorter **Ha xin mi tu?** for asking to sit where the intent is clear.
+
+## Leaving an answer open · trial
+
+After **Ha paxul xotan xir?** “Did the cart get through the gate?” let *pespa* take its topic from the question. **Ke pespa mi.** “I don’t know.” **Ke.** alone answers no. To ask about someone’s source, try **Ha mel ti xotan?** “Did you see the cart?” or **Ha sel ti xidis?** “Did you hear the news?” In [the two accounts](learning/witness.md) the same person can answer yes to both and still be unsure about the crossing.

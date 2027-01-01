@@ -1,7 +1,7 @@
 import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul,
-                         front_vowel_loss, initial_kl, initial_kr, initial_pr,
+                         front_vowel_loss, initial_kl, initial_kr, initial_pr, medial_i,
                          owner_boundary, request_boundary, route_orders, stress_index)
 
 
@@ -212,3 +212,22 @@ class FerryTrial(unittest.TestCase):
         for bad in ("pr", "praen", "prien", "preu", "krim", "paxul", "apri"):
             with self.assertRaises(ValueError):
                 initial_pr(bad)
+
+    def test_medial_i_and_the_knowledge_family(self):
+        self.assertEqual(medial_i(("pe", "si", "pa")), ("pesipa", "pespa", "pespa"))
+        self.assertEqual(medial_i(("pe", "si", "pa", "ni")), ("pesipani", "pespani", "pespani"))
+        self.assertEqual(medial_i(("ri", "ti", "si")), ("ritisi", "ritsi", "ritisi"))
+        self.assertEqual(medial_i(("ri", "ti", "sa")), ("ritisa", "ritsa", "ritisa"))
+        self.assertEqual(medial_i(("pe", "si", "ka")), ("pesika", "peska", "peska"))
+
+    def test_medial_i_controls(self):
+        for word in (("ge", "di", "si"), ("lir",), ("mi", "la"), ("pes", "pa"),
+                     ("pe", "sí", "pa"), ("pe", "si", "pá"), ("pe", "sia", "pa"),
+                     ("pe", "si", "tha"), ("pe", "si", "pra"), ("pe", "si", "pya"),
+                     ("pe", "si")):
+            self.assertEqual(medial_i(word), ("".join(word),) * 3)
+        self.assertEqual(medial_i(("pe", "si\u0301", "pa")), ("pesípa",) * 3)
+        self.assertEqual(medial_i(("pe\u0301", "si", "pa")), ("pésipa", "péspa", "péspa"))
+        self.assertEqual(medial_i(("pe", "si", "pyn")), ("pesipyn", "pespyn", "pespyn"))
+        with self.assertRaises(ValueError):
+            medial_i(("pe", "", "pa"))

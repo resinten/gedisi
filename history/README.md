@@ -158,6 +158,10 @@ Notebook 24 follows a barrow round the flooded gate. Try [Which way?](../learnin
 
 Notebook 25 follows a carter through Sea Gate without his cart. Try [Can I get through?](../learning/crossing.md) to separate permission from physical possibility. Compare three treatments of initial *pr* across the earlier designs.
 
+## [The rest of the answer](white-spoke.md)
+
+Notebook 26 follows a visitor carrying scales between the gates. Try [Do you know?](../learning/witness.md) with a hidden tile. Compare two ways an unstressed vowel could have disappeared inside *pespa*.
+
 ## Next open thread
 
-The white spoke is down. Has a wheel sunk, or has nobody tried yet? Let a visitor ask two witnesses at opposite gates. Try *Ke pespa mi* “I don’t know” beside *Ke mel mi xotan* “I didn’t see a cart” and the [report from the sail loft](one-sail.md). Give friends a way to leave an answer open without turning it into a refusal.
+The fleeces are through the gate, but their buyer has gone back to the boat. Can the visitor ask a runner to tell the buyer where the wool is? Check Take 2 *xer pespa* “inform” alongside *sel mi xidis* “I heard the news.” Try a message relay with two familiar landmarks. Keep agreeing to carry the message, delivering it and hearing back distinct.
