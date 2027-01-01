@@ -2,7 +2,7 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
-                         kl_repairs, medial_i, or_orders, owner_boundary, p_orders, pl_orders,
+                         kl_repairs, medial_i, n_before_ni, or_orders, owner_boundary, p_orders, pl_orders,
                          r_before_t, request_boundary, route_orders, stress_index, xer_boundary)
 
 
@@ -356,3 +356,20 @@ class FerryTrial(unittest.TestCase):
             self.assertEqual(or_orders(word), ("".join(word),) * 3)
         with self.assertRaises(ValueError):
             or_orders(("ta", "sor"), "wen")
+
+    def test_early_n_shortening_can_make_ready_sound_like_start(self):
+        ready = n_before_ni(("ve", "len"), "ni")
+        start = n_before_ni(("vel",), "ni")
+        self.assertEqual(ready, ("velen ni", "vel ni", "vele ni"))
+        self.assertEqual(start, ("vel ni",) * 3)
+        self.assertEqual(n_before_ni(("ta", "len"), "ni"), ("talen ni", "tali ni", "tale ni"))
+        self.assertEqual(n_before_ni(("mo", "ken"), "ni"), ("moken ni", "moke ni", "moke ni"))
+
+    def test_n_shortening_respects_stress_and_the_pronoun(self):
+        self.assertEqual(n_before_ni(("ve", "le\u0301n"), "ni"), ("velén ni", "velé ni", "velé ni"))
+        for who in ("mi", "ti"):
+            self.assertEqual(n_before_ni(("ve", "len"), who), ("velen " + who,) * 3)
+        with self.assertRaises(ValueError):
+            n_before_ni(("ve", "len"), "mi ni")
+        with self.assertRaises(ValueError):
+            n_before_ni(("vele", "n"), "ni")

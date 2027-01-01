@@ -194,6 +194,10 @@ Notebook 33 follows a name from the baker’s doorway to a quiet fire. Try [What
 
 Notebook 34 follows Vela’s bit of sailcloth up the steps twice. In [May I take it?](../learning/pickup.md) change one pronoun to ask a friend to help. Try raising the vowel in final *or* while the bread and the crocodile still have their old endings.
 
+## [The loose end](loose-end.md)
+
+Notebook 35 follows *Ha velen?* from the game board to the oven. In [Ready now?](../learning/ready.md) check the crew, the bag and the decision to leave. Try shortening the two adjacent *n* sounds in *velen ni* before and after vowel loss.
+
 ## Next open thread
 
-The baker says **Ke** while she ties a knot. A visitor walks away. How can friends say “Not yet” and ask “Ready now?” without promising a time? Bring **Ha velen?** from [Two Oar](../games/two-oar/calls.md) to the ferry. Try *kemel* “wait” and *tu kewar* “now” with a crew ready before their load and a load ready before its crew.
+A player takes the loose end so the buyer can join a game. What did the player agree to do? Try “Hold my place” and “Take my turn” with a friend in a queue and at the table. Compare [*xom*](basket.md) “hold, save,” [*poris*](third-bundle.md) “turn” and Take 2 *tejem* “replace.” Let the buyer come back before the bread is ready in one round and after it has changed hands in another.

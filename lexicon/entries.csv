@@ -121,3 +121,8 @@ permission.act,pihes,PEE-hehss,let someone do it,the action comes from the reque
 work.job,mari,MAH-ree,a job,one agreed piece of work with or without pay,proposal,history/both-hands.md
 commitment.accept,kuran,KOO-rahn,accept a job,agree to do the named task before anything moves,proposal,history/wet-scrap.md
 transfer.receive,kuran,KOO-rahn,receive an item,the receiver comes first and the object names the goods,proposal,history/wet-scrap.md
+game.start,vel,vehl,start,call to begin play,trial,games/two-oar/calls.md
+readiness.people,velen,VEH-lehn,be ready,people prepared for the activity in view,trial,games/two-oar/calls.md
+readiness.load,velen,VEH-lehn,be ready to move,applies only to the named load,proposal,history/loose-end.md
+readiness.pending,ke velen,keh VEH-lehn,not yet,short reply while preparation is still expected with no estimate of time,proposal,history/loose-end.md
+game.almost,tilen,TEE-lehn,almost,one tile short in the game,trial,games/two-oar/calls.md

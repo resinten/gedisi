@@ -83,6 +83,26 @@ def route_orders(word: tuple[str, ...]) -> tuple[str, str, str]:
     return loss_only, front_vowel_loss(raised), loss_only[:-1] + "i"
 
 
+def n_before_ni(word: tuple[str, ...], pronoun: str) -> tuple[str, str, str]:
+    """Notebook 35. Shorten n+n before or after the raising-first path of 24.
+
+    Keep the pronoun intact, assigning the surviving n to ni. Compare
+    only stems with a vowel in the last syllable and the three field pronouns.
+    """
+    if pronoun not in ("mi", "ti", "ni"):
+        raise ValueError("Use mi, ti or ni.")
+    stress_index(word)
+    word = tuple(normalize("NFC", part) for part in word)
+    if not any(v in "aeiouy" for v in normalize("NFD", word[-1])):
+        raise ValueError("Supply a vowel in the final syllable.")
+    kept = route_orders(word)[1]
+    early = late = kept
+    if pronoun == "ni" and word[-1].endswith("n"):
+        early = route_orders(word[:-1] + (word[-1][:-1],))[1]
+        late = kept.removesuffix("n")
+    return tuple(form + " " + pronoun for form in (kept, early, late))
+
+
 def or_orders(stem: tuple[str, ...], ending: str = "") -> tuple[str, str, str]:
     """Notebook 34. Remove a supplied citation vowel, raising final or before or after.
 
@@ -378,3 +398,9 @@ if __name__ == "__main__":
                          (("xo", "lor"), ""), (("pe", "sor"), ""), (("ta", "sór"), "")):
         label = ".".join(stem) + ("+" + ending if ending else "")
         print(f"{label:13}{' / '.join(or_orders(stem, ending))}")
+    print("input        keep n+n / shorten first / shorten last")
+    for word, pronoun in ((("ve", "len"), "ni"), (("vel",), "ni"), (("ve", "len"), "ti"),
+                          (("ve", "lén"), "ni"), (("ta", "len"), "ni"), (("tal",), "ni"),
+                          (("mo", "ken"), "ni"), (("ve", "len"), "mi")):
+        label = ".".join(word) + " " + pronoun
+        print(f"{label:13}{' / '.join(n_before_ni(word, pronoun))}")

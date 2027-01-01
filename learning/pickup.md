@@ -30,6 +30,8 @@ The runner is the taker both times. The first yes sends the runner up the steps.
 
 </details>
 
+Try again with the baker still tying the knot. Ask [**Ha velen puror?**](ready.md) “Is the bread ready?” before asking to take it.
+
 ## Found on the steps
 
 Reset. Vela drops the scrap before asking anyone. The runner finds it and hands it back. The baker sees only that the halves fit. Can the baker say whether the runner agreed to collect the bread?

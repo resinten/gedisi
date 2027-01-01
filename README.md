@@ -45,6 +45,7 @@ Try these with friends or use the solo practice commands.
 | [A clean bowl before we go](learning/turning-shelf.md) | `python supper.py --shelf` |
 | [Which bowl?](learning/which-bowl.md) | `python supper.py --which` |
 | [Where’s the bowl?](learning/where.md) | `python supper.py --where` |
+| [Ready now?](learning/ready.md) | `python ready.py` |
 | [Shall we go?](learning/gate.md) | `python gate.py` |
 | [Come here!](learning/two-gates.md) | `python gate.py --meet` |
 | [Which way?](learning/fork.md) | `python gate.py --fork` |
