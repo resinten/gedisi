@@ -1,6 +1,6 @@
 import unittest
 
-from supper import rounds, wash_rounds
+from supper import rounds, shelf_rounds, wash_rounds
 from vocabulary import vocabulary
 
 
@@ -56,3 +56,25 @@ class SupperTest(unittest.TestCase):
             self.assertEqual(answers[scene, "Penel ko?"], f"Penel {mine}.")
             self.assertEqual(answers[scene, "Penel do ko?"], f"Penel do {meal}.")
             self.assertEqual(answers[scene, "Kolal ko penel?"], "Kolal Brian penel.")
+
+    def test_wet_clean_bowl_and_dry_dirty_bowl(self):
+        responses = {prompt: answer for scene, prompt, answer in shelf_rounds()
+                     if scene == "Clean = A, dry = B. Pointing at A."}
+        self.assertEqual(responses, {
+            "Var mi aen ijar penel.": "A", "Ha ijar penel?": "Ia",
+            "Var mi aen xolor penel.": "B", "Ha xolor penel?": "Ke",
+            "Ha kolal ti penel?": "wash",
+        })
+
+    def test_independent_conditions(self):
+        turns = list(shelf_rounds())
+        self.assertEqual(len(turns), 20)
+        self.assertEqual(len({(s, q) for s, q, _ in turns}), 20)
+        for clean in "AB":
+            for dry in "AB":
+                scene = f"Clean = {clean}, dry = {dry}. Pointing at A."
+                replies = {q: a for s, q, a in turns if s == scene}
+                self.assertEqual(replies["Ha kolal ti penel?"], "wash")
+                for word, target in (("ijar", clean), ("xolor", dry)):
+                    self.assertEqual(replies[f"Var mi aen {word} penel."], target)
+                    self.assertEqual(replies[f"Ha {word} penel?"], "Ia" if target == "A" else "Ke")

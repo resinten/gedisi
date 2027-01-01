@@ -2,6 +2,8 @@
 import argparse
 from dataclasses import dataclass, replace
 
+from vocabulary import vocabulary
+
 DIGITS = "pakum aen kir mir mila fen xal tem mos bas dech gam".split()
 PLACES = [(1728, "bel"), (144, "sul"), (12, "dor")]
 LIMIT = 12**4
@@ -59,15 +61,30 @@ class Request:
     speaker: str = "I"
     question: bool = False
     negative: bool = False
+    condition: str | None = None
 
     def render(self) -> str:
-        noun = {"loaf": "puror", "tent": "ro", "coin": "kavas", "water": "mer",
-                "blanket": "mimon"}[self.item]
+        """The wash-bench trial puts a single condition between count and item."""
+        gear = {"bowl": "table.bowl", "towel": "cloth.towel"}
+        modifier = ""
+        if self.item in gear:
+            forms = vocabulary()
+            noun = forms[gear[self.item]]
+            if self.condition is not None:
+                if self.condition not in ("clean", "dry"):
+                    raise ValueError("Choose clean or dry for the wash bench.")
+                modifier = forms["condition." + self.condition]
+        else:
+            if self.condition is not None:
+                raise ValueError("Try conditions only on bowls and towels.")
+            noun = {"loaf": "puror", "tent": "ro", "coin": "kavas", "water": "mer",
+                    "blanket": "mimon"}[self.item]
         if self.item == "water" and self.count is not None:
             raise ValueError("Water needs a unit.")
         subject = {"I": "mi", "you": "ti"}[self.speaker]
         words = ["ha" if self.question else "", "ke" if self.negative else "",
-                 "var", subject, spell(self.count) if self.count is not None else "", noun]
+                 "var", subject, spell(self.count) if self.count is not None else "",
+                 modifier, noun]
         return " ".join(filter(None, words)).capitalize() + ("?" if self.question else ".")
 
 

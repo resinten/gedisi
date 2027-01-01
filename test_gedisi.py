@@ -24,6 +24,19 @@ class FieldTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 spell(n)
 
+    def test_shelf_requests(self):
+        self.assertEqual(Request("bowl").render(), "Var mi penel.")
+        self.assertEqual(Request("bowl", condition="clean").render(), "Var mi ijar penel.")
+        self.assertEqual(Request("bowl", 1, condition="clean").render(),
+                         "Var mi aen ijar penel.")
+        offer = Request("towel", 12, "you", question=True, condition="dry")
+        self.assertEqual(offer.render(), "Ha var ti dor xolor xusem?")
+        self.assertEqual(camp_reply(offer, "Ke.").render(), "Ke var mi dor xolor xusem.")
+        self.assertEqual(camp_reply(offer, "Ia.").render(), "Var mi dor xolor xusem.")
+        for item, condition in [("bowl", "wash"), ("towel", ""), ("water", "clean")]:
+            with self.assertRaises(ValueError):
+                Request(item, condition=condition).render()
+
     def test_hearth_exchange(self):
         self.assertEqual(Lodging("sleep", "house", "you", question=True).render(),
                          "Ha karil ti in dom?")

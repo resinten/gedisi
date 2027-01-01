@@ -38,3 +38,7 @@ claim.yours,tiva,TEE-vah,yours,standalone reply identifying the listener's item,
 duty.my_turn,miva,MEE-vah,my turn,accept a task when the work is clear,proposal,history/third-bundle.md
 cleaning.wash,kolal,KOH-lahl,wash,action on dishes with no claim about the result,proposal,history/wash-basket.md
 bedding.blanket,mimon,MEE-mon,blanket,the item that comes back after a loan,field,learning/return.md
+desire.want,var,vahr,want,names a desired item and leaves the method open,field,learning/field-card.md
+condition.clean,ijar,EE-jahr,be clean,physical condition of dishes or cloth independent of washing history,proposal,history/turning-shelf.md
+condition.dry,xolor,SHOH-lohr,be dry,can still be dirty,proposal,history/turning-shelf.md
+cloth.towel,xusem,SHOO-sehm,towel,cloth for drying at the wash bench,proposal,history/turning-shelf.md

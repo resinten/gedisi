@@ -87,3 +87,7 @@ Try [the supper exchange](learning/pass-the-bowl.md) for a person after **do**. 
 ## Personal gear · trial
 
 Point to a particular item and put its owner after it. **Penel mi.** My bowl. **Penel ko?** Whose bowl? Keep **do** for the intended user in **Penel do ko?** Try [the wash basket](learning/wash-basket.md) with a borrowed bowl. Use *miva* (mine) and *tiva* (yours) as whole replies when the claim is clear. Leave possession of shared gear open.
+
+## Asking for a particular kind · trial
+
+Try one condition before the noun, after any count. **Ijar penel.** The bowl is clean. **Var mi aen ijar penel.** I want one clean bowl. Use **Ha kolal ti penel?** to ask a friend to wash it. The [shelf lesson](learning/turning-shelf.md) tries *ijar* (clean) and *xolor* (dry) with bowls and towels. Keep the ordinary spelling of *mi ijar* and give both vowels time. Read **j** as in *jam*, following [*Kajir!*](games/two-oar/calls.md).

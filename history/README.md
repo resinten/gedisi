@@ -130,6 +130,10 @@ Notebook 17 follows a bowl from the supper house to the sail loft. Try [Who’s 
 
 Notebook 18 follows a borrowed bowl into the wrong basket. Try [Whose bowl?](../learning/wash-basket.md) to name its owner, diner and washer. Compare vowel loss with and without a word boundary before *mi* and *ti*.
 
+## [The turning shelf](turning-shelf.md)
+
+Notebook 19 follows the tide out before the washing is done. Try [A clean bowl before we go](../learning/turning-shelf.md) to choose a dish, check its condition or ask for help. Compare the sound of *mi ijar* with *mi aen ijar*.
+
 ## Next open thread
 
-The tide turns before the washing is done. A crew member asks for a clean bowl. The helper starts washing a dirty one while a clean one sits on the shelf. Check Take 2 for “clean” and “wash,” then try requesting a state versus asking for an action. Give friends a way to correct the misunderstanding with a bowl and a towel.
+The skipper recognizes her three-footed mark on two bowls. She wants the one with a chipped rim because it fits the hook by her berth. How does a friend ask “Which one?” and point out “this one” or “that one” when neither knows the owner? Check Take 2 demonstratives against *tu* and *rol* for location and *xus* and *tir* for identity. Try two people swapping places while the bowls stay put.

@@ -1,8 +1,9 @@
-"""Notebooks 17 and 18. Practice at supper and the wash bench."""
+"""Notebooks 17–19. Practice at supper and the wash bench."""
 from argparse import ArgumentParser
 from itertools import permutations, product
 from random import shuffle
 
+from gedisi import Request
 from vocabulary import vocabulary
 
 
@@ -43,10 +44,34 @@ def wash_rounds():
                    f"{wash.capitalize()} {people[washer]} {bowl}.")
 
 
+def shelf_rounds():
+    """One clean bowl and one dry bowl. They can be the same bowl."""
+    words = vocabulary()
+    bowl, ask = words["table.bowl"], words["question.polar"].capitalize()
+    yes, no = words["answer.yes"].capitalize(), words["answer.no"].capitalize()
+    wash, you = words["cleaning.wash"], words["person.listener"]
+    requests = {state: Request("bowl", 1, condition=state).render()
+                for state in ("clean", "dry")}
+    for clean, dry in product("AB", repeat=2):
+        scene = f"Clean = {clean}, dry = {dry}. Pointing at A."
+        for state, target in (("clean", clean), ("dry", dry)):
+            verb = words["condition." + state]
+            yield scene, requests[state], target
+            yield scene, f"{ask} {verb} {bowl}?", yes if target == "A" else no
+        yield scene, f"{ask} {wash} {you} {bowl}?", "wash"
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--wash", action="store_true", help="practice with borrowed bowls")
-    if parser.parse_args().wash:
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--wash", action="store_true", help="practice with borrowed bowls")
+    modes.add_argument("--shelf", action="store_true", help="select, check or wash a bowl")
+    args = parser.parse_args()
+    if args.shelf:
+        print("Only the named bowl has each quality. Your friend points at A.")
+        print("Choose A or B, answer Ia or Ke, or type wash if asked to do the job.")
+        turns = list(shelf_rounds())
+    elif args.wash:
         print("Your friend asks. You = mi, friend = ti, Brian = Brian.")
         print("Answer in full, replacing ko with the right person.")
         turns = list(wash_rounds())

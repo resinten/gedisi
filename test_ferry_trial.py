@@ -1,7 +1,7 @@
 import unittest
 
 from ferry_trial import (FIRE, before_mi, compare, ending_orders, final_i, initial_kl,
-                         owner_boundary, stress_index)
+                         owner_boundary, request_boundary, stress_index)
 
 
 class FerryTrial(unittest.TestCase):
@@ -115,3 +115,16 @@ class FerryTrial(unittest.TestCase):
                 self.assertEqual(separate.replace(" ", ""), joined)
         with self.assertRaises(ValueError):
             owner_boundary(("pe", "nel"), "miva")
+
+    def test_request_boundary(self):
+        for pronoun in ("mi", "ti"):
+            initial = pronoun[0]
+            self.assertEqual(request_boundary(pronoun, "ijar"),
+                             (pronoun + "ijar", initial + "ijar", initial + "ijar"))
+            self.assertEqual(request_boundary(pronoun, "aen"),
+                             (pronoun + "aen", pronoun + "aen", initial + "aen"))
+            for word in ("xolor", "penel"):
+                self.assertEqual(request_boundary(pronoun, word), (pronoun + word,) * 3)
+        for pair in [("mi", "ia"), ("lir", "aen"), ("ti", "ijar penel")]:
+            with self.assertRaises(ValueError):
+                request_boundary(*pair)

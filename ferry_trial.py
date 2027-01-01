@@ -80,6 +80,21 @@ def before_mi(stem: str) -> tuple[str, str]:
     return stem + "mi", stem.removesuffix("m") + "mi"
 
 
+def request_boundary(pronoun: str, following: str) -> tuple[str, str, str]:
+    """Notebook 19. Compare two reductions at a pronoun boundary in the shelf trial.
+
+    Supply a plain i, the vowel ae or a consonant at the start of the next word.
+    Restrict the inputs to the words under comparison to avoid guessing at ia or ie.
+    """
+    if pronoun not in ("mi", "ti") or following not in ("ijar", "aen", "xolor", "penel"):
+        raise ValueError("Use a wash-bench pronoun and comparison word.")
+    full = pronoun + following
+    reduced = pronoun[:-1] + following
+    same = reduced if following.startswith("i") else full
+    any_vowel = reduced if following.startswith(("i", "ae")) else full
+    return full, same, any_vowel
+
+
 if __name__ == "__main__":
     for history, result in compare().items():
         print(f"{history:16} {result}")
@@ -103,3 +118,8 @@ if __name__ == "__main__":
                         (("mi", "mon"), "mi")]:
         separate, joined = owner_boundary(noun, owner)
         print(f"{'.'.join(noun)} + {owner}  {separate} / {joined}")
+    print("phrase     keep both / merge i+i / drop i before a vowel")
+    for pronoun in ("mi", "ti"):
+        for following in ("ijar", "aen", "xolor", "penel"):
+            versions = request_boundary(pronoun, following)
+            print(f"{pronoun + ' ' + following:11}{' / '.join(versions)}")
