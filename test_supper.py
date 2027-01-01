@@ -1,6 +1,6 @@
 import unittest
 
-from supper import choice_rounds, rounds, shelf_rounds, wash_rounds
+from supper import choice_rounds, location_rounds, rounds, shelf_rounds, wash_rounds
 from vocabulary import vocabulary
 
 
@@ -99,3 +99,23 @@ class SupperTest(unittest.TestCase):
             # Starting opposite one another reverses the call. One swap cancels that.
             one_swap = (people == "Swap places.") != (bowls == "Swap bowls.")
             self.assertEqual(answer[2:], "Tu penel." if this == one_swap else "Rol penel.")
+
+    def test_same_words_different_question(self):
+        scene = "Choose the far bowl. Pack it in the bag. Leave the bag at the table."
+        answers = {q: a for job, q, a in location_rounds() if job == scene}
+        self.assertEqual(answers, {"Kia penel?": "Rol penel.", "Penel kia?": "In mahar.",
+                                   "Mahar kia?": "In pasal."})
+
+    def test_move_container_without_repacking(self):
+        turns = list(location_rounds())
+        answers = {(job, q): a for job, q, a in turns}
+        self.assertEqual(len(turns), 24)
+        self.assertEqual(len(answers), 24)
+        for choice, label in [("near", "Tu penel."), ("far", "Rol penel.")]:
+            for container, word in [("bag", "mahar"), ("basket", "pazos")]:
+                for place, reply in [("at the table", "In pasal."), ("in the tent", "In ro.")]:
+                    job = (f"Choose the {choice} bowl. Pack it in the {container}. "
+                           f"Leave the {container} {place}.")
+                    self.assertEqual(answers[job, "Kia penel?"], label)
+                    self.assertEqual(answers[job, "Penel kia?"], f"In {word}.")
+                    self.assertEqual(answers[job, f"{word.capitalize()} kia?"], reply)

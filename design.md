@@ -95,3 +95,7 @@ Try one condition before the noun, after any count. **Ijar penel.** The bowl is 
 ## Picking one out · trial
 
 When both people see the alternatives, try **Kia penel?** (Which bowl?) and replace *kia* with **tu** (this) or **rol** (that). Judge distance from the person speaking. In **Var mi rol penel** the choice comes before the noun. In **Ha xin mi rol?** the place comes last. Keep **Penel ko?** for ownership. Try [switching ends of the table](learning/which-bowl.md) before combining choice with counts or other descriptions.
+
+## Finding a known item · trial
+
+**Kia penel?** asks which bowl. **Penel kia?** asks where it is. Try the latter as a short form of **Bi penel kia?** Answer with **in** and a place, as in **In mahar.** (In the bag.) Keep **ha** for a guess like **Ha bi penel in mahar?** The [packing lesson](learning/where.md) asks for one place at a time. A landmark can leave the exact position open.

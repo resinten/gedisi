@@ -1,6 +1,6 @@
 import unittest
 
-from ferry_trial import (FIRE, before_mi, compare, ending_orders, final_i, final_ul, initial_kl,
+from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul, initial_kl,
                          owner_boundary, request_boundary, stress_index)
 
 
@@ -141,3 +141,13 @@ class FerryTrial(unittest.TestCase):
         for word in [("tu", "lí"), ("leul",), ("lir",), ("ge", "di", "si"), ("tu",)]:
             self.assertEqual(final_ul(word), ("".join(word),) * 3)
         self.assertEqual(final_ul(("tu\u0301", "li")), ("túl", "tú", "tú"))
+
+    def test_location_boundary(self):
+        self.assertEqual(after_in("mahar"), ("inmahar", "immahar", "imahar"))
+        for noun in ("pasal", "pazos", "buku"):
+            self.assertEqual(after_in(noun), ("in" + noun, "im" + noun, "im" + noun))
+        for noun in ("ro", "dom", "telir", "amma"):
+            self.assertEqual(after_in(noun), ("in" + noun,) * 3)
+        for bad in ("", "in mahar"):
+            with self.assertRaises(ValueError):
+                after_in(bad)

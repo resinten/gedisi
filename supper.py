@@ -1,4 +1,4 @@
-"""Notebooks 17–20. Practice at supper and the wash bench."""
+"""Notebooks 17–21. Practice at supper, the wash bench and camp."""
 from argparse import ArgumentParser
 from itertools import permutations, product
 from random import shuffle
@@ -80,14 +80,42 @@ def choice_rounds():
         yield scene, people, bowls, f"{chosen} {reply}."
 
 
+def location_rounds():
+    """Replay a packing job. Answer one question at the stage it belongs to."""
+    words = vocabulary()
+    bowl = words["table.bowl"]
+    which = words["question.which"].capitalize()
+    where = words["question.where"]
+    choices = {"near": "choice.this", "far": "choice.that"}
+    containers = {"bag": "container.bag", "basket": "container.basket"}
+    places = {"at the table": ("position.at", "furniture.table"),
+              "in the tent": ("position.in", "shelter.tent")}
+    for choice, container, place in product(choices, containers, places):
+        scene = (f"Choose the {choice} bowl. Pack it in the {container}. "
+                 f"Leave the {container} {place}.")
+        selected = words[choices[choice]]
+        packed_in = words[containers[container]]
+        relation, landmark = places[place]
+        yield scene, f"{which} {bowl}?", f"{selected.capitalize()} {bowl}."
+        inside = f"{words['position.in'].capitalize()} {packed_in}."
+        location = f"{words[relation].capitalize()} {words[landmark]}."
+        yield scene, f"{bowl.capitalize()} {where}?", inside
+        yield scene, f"{packed_in.capitalize()} {where}?", location
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--wash", action="store_true", help="practice with borrowed bowls")
     modes.add_argument("--shelf", action="store_true", help="select, check or wash a bowl")
     modes.add_argument("--which", action="store_true", help="follow a choice across the table")
+    modes.add_argument("--where", action="store_true", help="choose a bowl and trace its location")
     args = parser.parse_args()
-    if args.which:
+    if args.where:
+        print("Answer which while choosing, and where after packing.")
+        print("Give two words. Name the container for the bowl and the landmark for the container.")
+        turns = list(location_rounds())
+    elif args.which:
         print("A and B label bowls. Remember your friend's choice through both moves.")
         print("Give its letter and name it from your new position, e.g. A Tu penel or B Rol penel.")
         turns = list(choice_rounds())

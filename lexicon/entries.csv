@@ -50,3 +50,10 @@ comparison.other,tir,teer,different,compare against an earlier feature or object
 design.pattern,lohon,LOH-hohn,pattern,a design that can occur on several objects,field,learning/return.md
 vessel.rim,telul,TEH-lool,rim,edge of the bowl where the chip is,proposal,history/three-feet.md
 gear.hook,minar,MEE-nahr,hook,holds the bowl by the rim in this scene,proposal,history/three-feet.md
+question.where,kia,KYE-uh,where,after the item in a short location question,proposal,history/empty-hook.md
+position.in,in,een,in,a container when the scene involves packing,proposal,history/empty-hook.md
+position.at,in,een,at,a landmark without specifying a surface,proposal,history/empty-hook.md
+container.bag,mahar,MAH-hahr,bag or pouch,holds packed gear or game tiles,trial,games/two-oar/calls.md
+furniture.table,pasal,PAH-sahl,table,serves as a meeting or search point,trial,games/two-oar/calls.md
+game.tile,kora,KOH-rah,playing tile,one piece or the pieces collectively,trial,games/two-oar/calls.md
+presence.exist,bi,bee,be present,availability for sale requires more context,field,learning/field-card.md

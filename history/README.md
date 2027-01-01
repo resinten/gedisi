@@ -138,6 +138,10 @@ Notebook 19 follows the tide out before the washing is done. Try [A clean bowl b
 
 Notebook 20 follows the skipper’s chipped bowl below deck. Try [Which bowl?](../learning/which-bowl.md) to keep track of the same object as the speakers trade places. Test whether a proposed loss of *l* can explain *tu* while preserving *sul* and *kolul*.
 
+## [The empty hook](empty-hook.md)
+
+Notebook 21 follows the last supper bag aboard. Try [Where’s the bowl?](../learning/where.md) to ask for an item and then its container. Compare a possible change to the last sound of *in* before *mahar* and *pasal*.
+
 ## Next open thread
 
-The ferry is ready to leave. The skipper can see a hook by the berth and an empty space where the bowl should be. A deckhand knows where it is but can’t point through the deck. Try “Where’s the bowl?” and a short answer that names a place. Check Take 2’s provisional use of *kia* for location against *in* and the seating calls. Give two friends a way to distinguish “which bowl?” from “where?” using a bag and a table.
+The bag is aboard. The last hand is still on the landing. One friend wants to leave now and another wants to wait for the person ashore. Check Take 2 for “go,” “wait,” “now” and the proposal particle *xe*. Try “Shall we go?” against “Are you going?” and give two friends a short way to suggest waiting at the faire gate. Keep an invitation distinct from a report or an order.

@@ -73,11 +73,24 @@ def initial_kl(stem: str) -> tuple[str, str]:
     return stem[1:], "k" + stem[2] + stem[1:]
 
 
+def _shorten_mm(left: str, right: str) -> str:
+    """Shorten only the m+m that crosses this word boundary."""
+    return (left.removesuffix("m") if right.startswith("m") else left) + right
+
+
 def before_mi(stem: str) -> tuple[str, str]:
     """Notebook 14. Compare segment strings with and without m+m shortening before mi."""
     if not stem or any(char.isspace() for char in stem):
         raise ValueError("Supply one stem.")
-    return stem + "mi", stem.removesuffix("m") + "mi"
+    return stem + "mi", _shorten_mm(stem, "mi")
+
+
+def after_in(noun: str) -> tuple[str, str, str]:
+    """Notebook 21. Keep n, assimilate before a lip closure, then optionally shorten mm."""
+    if not noun or any(char.isspace() for char in noun):
+        raise ValueError("Supply one place word.")
+    marker = "im" if noun.startswith(("m", "p", "b")) else "in"
+    return "in" + noun, marker + noun, _shorten_mm(marker, noun)
 
 
 def request_boundary(pronoun: str, following: str) -> tuple[str, str, str]:
@@ -137,3 +150,6 @@ if __name__ == "__main__":
     for word in (("tu", "li"), ("ro", "li"), ("sul",), ("te", "lul"),
                  ("ko", "lu", "li"), ("ko", "lul")):
         print(f"{'.'.join(word):11}{' / '.join(final_ul(word))}")
+    print("phrase     keep n / assimilate / assimilate then shorten m+m")
+    for noun in ("mahar", "pasal", "pazos", "ro", "dom"):
+        print(f"{'in ' + noun:11}{' / '.join(after_in(noun))}")
