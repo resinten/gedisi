@@ -2,7 +2,7 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
-                         medial_i, owner_boundary, pl_orders, r_before_t, request_boundary, route_orders,
+                         medial_i, owner_boundary, p_orders, pl_orders, r_before_t, request_boundary, route_orders,
                          stress_index, xer_boundary)
 
 
@@ -310,3 +310,19 @@ class FerryTrial(unittest.TestCase):
             self.assertEqual(glide_trial(word), ("".join(word),) * 3)
         with self.assertRaises(ValueError):
             glide_trial(("u", ""))
+
+    def test_early_weakening_blocks_i_loss_and_early_loss_protects_p(self):
+        self.assertEqual(p_orders(("pe", "si", "pa")), ("pespa", "pesifa", "pespa"))
+        self.assertEqual(p_orders(("pe", "si\u0301", "pa")), ("pesípa", "pesífa", "pesífa"))
+        self.assertEqual(p_orders(("pe", "si", "ta")), ("pesta",) * 3)
+
+    def test_weakening_costs(self):
+        for left, right in (("mo", "pim"), ("pa", "pin"), ("e", "pin"),
+                            ("ta", "pa"), ("xe", "pal"), ("pa", "pim")):
+            weak = left + "f" + right[1:]
+            self.assertEqual(p_orders((left, right)), (left + right, weak, weak))
+
+    def test_p_requires_simple_flanking_vowels(self):
+        for word in (("pes", "pa"), ("mo", "fim"), ("pa", "si"), ("mae", "pa"),
+                     ("mo", "pie"), ("thy", "vél"), ("ge", "di", "si"), ("kir",)):
+            self.assertEqual(p_orders(word), ("".join(word),) * 3)

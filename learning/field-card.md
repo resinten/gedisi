@@ -13,7 +13,7 @@ One of you runs a stall. Put five small objects on the table as loaves. The cust
 
 Try **aen** for one, **mila** for four and **fen** for five. Put the count before the noun. **Var** means want, **mi** is I, **ti** is you. **Ha** introduces a yes/no question. Leave the verb alone.
 
-Missed the count? Try [**Uyus!**](bell.md#at-the-faire) (OO-yooss), “Say that again!”
+Missed the count? Try [**Uyus!**](bell.md#at-the-faire) (OO-yooss), “Say that again!” Still too fast? [**Uyus luma!**](pace.md) (OO-yooss LOO-mah) asks for a slower repeat.
 
 ## Five loaves before the gates open
 

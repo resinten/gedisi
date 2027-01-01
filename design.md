@@ -139,3 +139,7 @@ Try **Aen puror. Pos?** “One loaf for the job?” before a carry. During a han
 ## Asking for a repeat · trial
 
 Immediately after speech, try **Uyus!** (OO-yooss) for “Say that again!” In [the bell lesson](learning/bell.md), the speaker repeats the call and the listener checks **Kir mimon?** “Two blankets?” The original errand stays open. A new pebble starts a new errand, even if the words match. Keep **Revel?** for inviting another game.
+
+## A slower repeat · trial
+
+In [the bread stall lesson](learning/pace.md), **Uyus luma!** asks the speaker to space out one repeat. **Luma!** at Two Oar slows the shared beat. Try **Sel mi. Ke mofim mi.** “I heard you. I didn’t understand.” Check the number even after **Mofim mi** “I understand.”

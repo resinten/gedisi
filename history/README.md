@@ -182,6 +182,10 @@ Notebook 30 follows the carrier’s wage and Meren’s breakfast loaf. Try [Was 
 
 Notebook 31 follows a blanket order through the ferry bell. Try [Say that again!](../learning/bell.md) to recover a count or an item before moving anything. Test whether the vowels on either side predict the *y* in *uyus* and the *w* in *mewir*.
 
+## [A beat for the bread](loaf-beat.md)
+
+Notebook 32 follows *luma* from the game board to the bread stall. Try [Give the number a beat](../learning/pace.md) to slow a repeat while the table keeps tapping. Test whether losing *i* first protects the *p* in *pespa* and what that still costs *tapa*.
+
 ## Next open thread
 
-The apprentice repeats a call louder and the visitor still misses the count. Borrow **Luma!** “Slower!” from [Two Oar](../games/two-oar/calls.md). Compare Take 2 *sel* “hear” and *mofim* “understand.” Can a friend ask a fast speaker to slow down at a stall without asking the whole table to slow the game? Try one spoken order over a steady tapping beat.
+Two visitors answer to the same name when the baker calls out a paid order. How do you introduce yourself at the faire and then ask what a friend wants to be called? Compare Take 2 *mun* “name” and *kelus* “call, name, summon.” Try the exchange with two names, one nickname and a parcel that has to reach the right person. Keep the pronunciation each visitor gives.

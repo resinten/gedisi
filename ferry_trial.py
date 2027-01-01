@@ -106,6 +106,27 @@ def medial_i(word: tuple[str, ...]) -> tuple[str, str, str]:
     return original, short, short if forward else original
 
 
+def p_orders(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Notebook 32. Try p > f before or after Notebook 26's s-first loss.
+
+    Test just the onset of the last syllable of a two- or three-syllable
+    word. Require one simple vowel on either side of p.
+    """
+    word = tuple(normalize("NFC", part) for part in word)
+    base = medial_i(word)[2]
+    if len(word) not in (2, 3):
+        return (base,) * 3
+    left, right = (normalize("NFD", part).replace("\u0301", "") for part in word[-2:])
+    consonants = "[bcdfghjklmnprstvwxz]*"
+    if not (fullmatch(consonants + "[aeiou]", left) and fullmatch("p[aeiou]" + consonants, right)):
+        return (base,) * 3
+    weakened = word[:-1] + ("f" + word[-1][1:],)
+    early = medial_i(weakened)[2]
+    # Any loss in these inputs removes the vowel immediately before p.
+    late = base if base != "".join(word) else "".join(weakened)
+    return base, early, late
+
+
 def xer_boundary(verb: tuple[str, ...]) -> tuple[str, str]:
     """Notebook 27. Compare loss in an independent verb with loss after joining xer."""
     def reduce(group):
@@ -325,3 +346,8 @@ if __name__ == "__main__":
     for word in (("u", "us"), ("mu", "un"), ("pe", "am"), ("ko", "is"),
                  ("me", "ir"), ("ko", "ar"), ("u", "yus"), ("aen",)):
         print(f"{'.'.join(word):11}{' / '.join(glide_trial(word))}")
+    print("input      i loss alone / weaken p first / weaken p last")
+    for word in (("mo", "pim"), ("mo", "fim"), ("pa", "pin"), ("e", "pin"),
+                 ("pe", "si", "pa"), ("pe", "sí", "pa"), ("pes", "pa"),
+                 ("ta", "pa"), ("xe", "pal"), ("pa", "pim")):
+        print(f"{'.'.join(word):11}{' / '.join(p_orders(word))}")

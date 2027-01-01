@@ -109,3 +109,7 @@ speech.repeat,uyus,OO-yooss,say that again,repeat the words of the call in progr
 signal.bell,levas,LEH-vahs,bell,the instrument heard at the landing,proposal,history/bell.md
 teaching.show,xer mel,sher mehl,show how,demonstrate the task in view on a sample,trial,history/both-hands.md
 game.replay,revel,REH-vehl,play again,invite a new game after finishing one,trial,games/two-oar/calls.md
+game.slower,luma,LOO-mah,slower,ask the players to ease the shared beat,trial,games/two-oar/calls.md
+speech.slow_repeat,uyus luma,OO-yooss LOO-mah,say that again slowly,space out one repeat of the current call,proposal,history/loaf-beat.md
+hearing.call,sel,sehl,hear the call,with the last speaker audible and the message still in question,proposal,history/loaf-beat.md
+comprehension.understand,mofim,MOH-feem,understand,grasp the message even if the answer is no,proposal,history/loaf-beat.md
