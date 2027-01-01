@@ -1,4 +1,4 @@
-"""Notebooks 22–24. Speak a line at the faire gate, then type it to check the words."""
+"""Notebooks 22–25. Speak a line at the faire gate, then type it to check the words."""
 from argparse import ArgumentParser
 from random import shuffle
 
@@ -93,6 +93,41 @@ def fork_rounds():
                     yield f"{layout} {question} Walker checks: {check}", f"{reply}. {call}."
 
 
+def crossing_rounds():
+    """The keeper answers for one traveler or cart, one question at a time."""
+    words = vocabulary()
+    ha = words["question.polar"].capitalize()
+    mi, ti = words["person.speaker"], words["person.listener"]
+    permit, able = words["access.permit"], words["ability.passage"]
+    cart = words["transport.cart"]
+    cross, gate = words["motion.cross"], words["waypoint.gate"]
+    yield "Say: Do I pass through the gate?", f"{ha} {cross} {mi} {gate}?"
+
+    # Each set names who is allowed or who can get through. Neither implies the other.
+    scenes = (
+        ("Both have passes. Firm for both.", {mi, cart}, {mi, cart}),
+        ("Walkers only. Mud stops wheels only.", {mi}, {mi}),
+        ("Both have passes. Mud stops wheels only.", {mi, cart}, {mi}),
+        ("Walkers only. Firm for both.", {mi}, {mi, cart}),
+        ("Closed for unloading. Firm for both.", set(), {mi, cart}),
+        ("Both have passes. Tide blocks both.", {mi, cart}, set()),
+    )
+    for traveler, reply_subject, label, subject in (
+        (mi, ti, "me", "I"), (cart, cart, "the cart", "the cart")
+    ):
+        permission = f"{ha} {permit} {ti} {traveler}?"
+        ability = f"{ha} {able} {traveler}?"
+        yield f"Say: Will you let {label} through?", permission
+        yield f"Say: Can {subject} get through?", ability
+        for scene, allowed, passable in scenes:
+            for question, claim, fact in (
+                (permission, f"{permit} {mi} {reply_subject}", allowed),
+                (ability, f"{able} {reply_subject}", passable),
+            ):
+                answer = claim if traveler in fact else f"{words['clause.negate']} {claim}"
+                yield f"{scene} {question}", answer.capitalize() + "."
+
+
 def spoken(line):
     """Compare spoken words. The learner need not type punctuation."""
     return line.strip().rstrip("?!.").casefold().split()
@@ -103,8 +138,13 @@ if __name__ == "__main__":
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--meet", action="store_true", help="track a call between two gates")
     modes.add_argument("--fork", action="store_true", help="guide someone at a fork")
+    modes.add_argument("--cross", action="store_true", help="separate permission from ability")
     args = parser.parse_args()
-    if args.fork:
+    if args.cross:
+        print("Translate 'Say' prompts. Otherwise answer as keeper in a full sentence.")
+        print("Check permission and ground separately. Use ke before the verb to deny.")
+        turns = list(crossing_rounds())
+    elif args.fork:
         print("Translate 'Say' prompts. Otherwise guide the walker on two dry paths.")
         print("Answer Tibi or Rekam from their side. For a check, add Ia or Ke first.")
         turns = list(fork_rounds())

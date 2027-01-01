@@ -154,6 +154,10 @@ Notebook 23 follows a call across the winter market. Try [Come here!](../learnin
 
 Notebook 24 follows a barrow round the flooded gate. Try [Which way?](../learning/fork.md) with the guide facing the walker. Compare two orders of vowel raising and loss against *tale* “road, river” and *tali* “plan, chosen route.”
 
+## [The wheel track](wheel-track.md)
+
+Notebook 25 follows a carter through Sea Gate without his cart. Try [Can I get through?](../learning/crossing.md) to separate permission from physical possibility. Compare three treatments of initial *pr* across the earlier designs.
+
 ## Next open thread
 
-The tide has gone out. Children can walk through Sea Gate, but the cart wheels sink to their hubs. How does the carter ask “Can I cross?” when the keeper hears a request for permission? Check Take 2 *paxul* “cross,” *arul* “be able” and *pihes* “permit.” Try a short way to clarify what can get through on foot or on wheels.
+The white spoke is down. Has a wheel sunk, or has nobody tried yet? Let a visitor ask two witnesses at opposite gates. Try *Ke pespa mi* “I don’t know” beside *Ke mel mi xotan* “I didn’t see a cart” and the [report from the sail loft](one-sail.md). Give friends a way to leave an answer open without turning it into a refusal.

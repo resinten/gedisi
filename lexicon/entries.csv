@@ -77,3 +77,8 @@ side.left,tibi,TEE-bee,left side,own left hand in the game,trial,games/two-oar/c
 side.right,rekam,REH-kahm,right side,own right hand in the game,trial,games/two-oar/calls.md
 direction.left,tibi,TEE-bee,take the left branch,walker facing into the fork,proposal,history/tide-road.md
 direction.right,rekam,REH-kahm,take the right branch,walker facing into the fork,proposal,history/tide-road.md
+motion.cross,paxul,PAH-shool,pass through,name the gate being crossed without asserting permission,proposal,history/wheel-track.md
+access.permit,pihes,PEE-hehss,let through,the person granting access comes before the person or cart allowed through,proposal,history/wheel-track.md
+ability.task,arul,AH-rool,be able to do it,a person can manage the task in view,proposal,history/both-hands.md
+ability.passage,arul,AH-rool,be able to get through,the traveler or cart can manage this crossing under present conditions,proposal,history/wheel-track.md
+transport.cart,xotan,SHOH-tahn,cart,the wheeled load considered separately from the person pulling it,proposal,history/wheel-track.md

@@ -1,8 +1,8 @@
 import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul,
-                         front_vowel_loss, initial_kl, initial_kr, owner_boundary,
-                         request_boundary, route_orders, stress_index)
+                         front_vowel_loss, initial_kl, initial_kr, initial_pr,
+                         owner_boundary, request_boundary, route_orders, stress_index)
 
 
 class FerryTrial(unittest.TestCase):
@@ -198,3 +198,17 @@ class FerryTrial(unittest.TestCase):
         for word in (("ta", "lé"), ("ma", "ré"), ("ta", "ke"), ("pe", "ne", "le"),
                      ("lir",), ("mi", "la"), ("ge", "di", "si"), FIRE):
             self.assertEqual(route_orders(word), ("".join(word),) * 3)
+
+    def test_gate_clusters(self):
+        self.assertEqual(initial_pr("pragul"), ("ragul", "pagul", "paragul"))
+        self.assertEqual(initial_pr("prihel"), ("rihel", "pihel", "pirihel"))
+        self.assertNotIn("paxul", initial_pr("pragul"))
+        self.assertNotIn("pihes", initial_pr("prihel"))
+
+    def test_same_pri_three_repairs(self):
+        self.assertEqual(initial_pr("prisin")[0], "risin")
+        self.assertEqual(initial_pr("priyen")[1], "piyen")
+        self.assertEqual(initial_pr("prihis")[2], "pirihis")
+        for bad in ("pr", "praen", "prien", "preu", "krim", "paxul", "apri"):
+            with self.assertRaises(ValueError):
+                initial_pr(bad)

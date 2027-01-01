@@ -89,7 +89,7 @@ def _copy_vowel(stem: str, cluster: str) -> str:
     if (not stem.startswith(cluster) or len(stem) < 3 or stem[2] not in "aeiou"
             or stem[2:4] in ("ae", "oe", "ia", "ie", "eu")):
         raise ValueError(f"Supply a trial stem beginning with {cluster} and a simple vowel.")
-    return "k" + stem[2] + stem[1:]
+    return stem[0] + stem[2] + stem[1:]
 
 
 def initial_kl(stem: str) -> tuple[str, str]:
@@ -97,10 +97,19 @@ def initial_kl(stem: str) -> tuple[str, str]:
     return stem[1:], _copy_vowel(stem, "kl")
 
 
+def _initial_r(stem: str, cluster: str) -> tuple[str, str, str]:
+    expanded = _copy_vowel(stem, cluster)
+    return stem[1:], stem[0] + stem[2:], expanded
+
+
 def initial_kr(stem: str) -> tuple[str, str, str]:
     """Notebook 22. Compare losing either consonant with copying the following vowel."""
-    expanded = _copy_vowel(stem, "kr")
-    return stem[1:], "k" + stem[2:], expanded
+    return _initial_r(stem, "kr")
+
+
+def initial_pr(stem: str) -> tuple[str, str, str]:
+    """Notebook 25. Test the same three repairs at the start of pr stems."""
+    return _initial_r(stem, "pr")
 
 
 def _shorten_mm(left: str, right: str) -> str:
@@ -195,3 +204,6 @@ if __name__ == "__main__":
     for word in (("ta", "le"), ("ta", "li"), ("me", "le"), ("me", "li"),
                  ("ma", "re"), ("ma", "ri")):
         print(f"{'.'.join(word):12} {' / '.join(route_orders(word))}")
+    print("stem      drop p / drop r / copy vowel")
+    for stem in ("pragul", "prihel", "prihis", "priyen", "prisin"):
+        print(f"{stem:10}{' / '.join(initial_pr(stem))}")

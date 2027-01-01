@@ -1,6 +1,6 @@
 import unittest
 
-from gate import fork_rounds, meeting_rounds, rounds, spoken
+from gate import crossing_rounds, fork_rounds, meeting_rounds, rounds, spoken
 
 
 class GateTest(unittest.TestCase):
@@ -90,3 +90,32 @@ class GateTest(unittest.TestCase):
         self.assertEqual(answers[prompt], "Rekam.")
         self.assertEqual(answers[prompt + " Walker checks: Ha tibi mi?"], "Ke. Rekam.")
         self.assertEqual(answers[prompt + " Walker checks: Ha rekam mi?"], "Ia. Rekam.")
+
+    def test_gate_questions(self):
+        turns = list(crossing_rounds())
+        answers = dict(turns)
+        self.assertEqual(len(answers), len(turns))
+        self.assertEqual(len(turns), 29)
+        self.assertEqual(answers["Say: Do I pass through the gate?"], "Ha paxul mi xir?")
+        self.assertEqual(answers["Say: Will you let me through?"], "Ha pihes ti mi?")
+        self.assertEqual(answers["Say: Can I get through?"], "Ha arul mi?")
+
+    def test_permission_and_ground_vary_independently(self):
+        answers = dict(crossing_rounds())
+        questions = ("Ha pihes ti mi?", "Ha arul mi?", "Ha pihes ti xotan?", "Ha arul xotan?")
+        for scene, expected in (
+            ("Both have passes. Firm for both.",
+             ("Pihes mi ti.", "Arul ti.", "Pihes mi xotan.", "Arul xotan.")),
+            ("Walkers only. Mud stops wheels only.",
+             ("Pihes mi ti.", "Arul ti.", "Ke pihes mi xotan.", "Ke arul xotan.")),
+            ("Both have passes. Mud stops wheels only.",
+             ("Pihes mi ti.", "Arul ti.", "Pihes mi xotan.", "Ke arul xotan.")),
+            ("Walkers only. Firm for both.",
+             ("Pihes mi ti.", "Arul ti.", "Ke pihes mi xotan.", "Arul xotan.")),
+            ("Closed for unloading. Firm for both.",
+             ("Ke pihes mi ti.", "Arul ti.", "Ke pihes mi xotan.", "Arul xotan.")),
+            ("Both have passes. Tide blocks both.",
+             ("Pihes mi ti.", "Ke arul ti.", "Pihes mi xotan.", "Ke arul xotan.")),
+        ):
+            with self.subTest(scene=scene):
+                self.assertEqual(tuple(answers[f"{scene} {q}"] for q in questions), expected)

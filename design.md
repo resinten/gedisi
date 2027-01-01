@@ -111,3 +111,7 @@ At a decision point **Ha tal ni?** asks “Shall we go?” Compare **Ha tal ti?*
 ## Giving directions · trial
 
 At [a fork](learning/fork.md) try **Kia tali do Mali Xir?** “Which way to Fire Gate?” Use **do** for the goal in **Tal mi do Mali Xir.** and **in** for the place in **Kemel mi in Mali Xir.** Give **Tibi.** (Left.) or **Rekam.** (Right.) from the walker’s side as they approach the fork. In **Ha tibi mi?** “My left?” the walker can check the side before setting off.
+
+## Asking to pass · trial
+
+With a crossing in view, **Ha pihes ti mi?** asks “Will you let me through?” and **Ha arul mi?** asks “Can I make it?” Try replacing *mi* with *xotan* (cart) in either question. In [the gate lesson](learning/crossing.md) the keeper answers **Pihes mi xotan.** “I’ll let the cart through” even when **Ke arul xotan.** “The cart can’t get through.” Keep the shorter **Ha xin mi tu?** for asking to sit where the intent is clear.
