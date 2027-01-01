@@ -113,3 +113,6 @@ game.slower,luma,LOO-mah,slower,ask the players to ease the shared beat,trial,ga
 speech.slow_repeat,uyus luma,OO-yooss LOO-mah,say that again slowly,space out one repeat of the current call,proposal,history/loaf-beat.md
 hearing.call,sel,sehl,hear the call,with the last speaker audible and the message still in question,proposal,history/loaf-beat.md
 comprehension.understand,mofim,MOH-feem,understand,grasp the message even if the answer is no,proposal,history/loaf-beat.md
+identity.introduce,is,eess,be in an introduction,follow with the speaker and the name they give,proposal,history/two-voices.md
+person.name,mun,moon,name,a name the person offers in this exchange,proposal,history/two-voices.md
+speech.call_name,kelus,KEH-looss,call out a name,ask which name to use without assuming who will answer,proposal,history/two-voices.md

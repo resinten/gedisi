@@ -186,6 +186,10 @@ Notebook 31 follows a blanket order through the ferry bell. Try [Say that again!
 
 Notebook 32 follows *luma* from the game board to the bread stall. Try [Give the number a beat](../learning/pace.md) to slow a repeat while the table keeps tapping. Test whether losing *i* first protects the *p* in *pespa* and what that still costs *tapa*.
 
+## [Both of you, then](two-voices.md)
+
+Notebook 33 follows a name from the baker’s doorway to a quiet fire. Try [What should I call you?](../learning/names.md) with two people who answer to the same sound. Compare three repairs for initial *kl* in *kelus* and check what happens to the duck and the sea.
+
 ## Next open thread
 
-Two visitors answer to the same name when the baker calls out a paid order. How do you introduce yourself at the faire and then ask what a friend wants to be called? Compare Take 2 *mun* “name” and *kelus* “call, name, summon.” Try the exchange with two names, one nickname and a parcel that has to reach the right person. Keep the pronunciation each visitor gives.
+On the next crossing Vela sends the boy back with her scrap of sailcloth. Try the trip twice. Once she asks him to collect the bread. Once he finds the scrap on the steps and brings it back. Can a friend ask “May I take it?” or “Will you take it?” without confusing permission with accepting a job? Compare Take 2 *pihes* (permit), *tasur* (take) and *kuran* (accept) with [the cook’s handoff](second-bowl.md).

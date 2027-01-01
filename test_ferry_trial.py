@@ -2,8 +2,8 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
-                         medial_i, owner_boundary, p_orders, pl_orders, r_before_t, request_boundary, route_orders,
-                         stress_index, xer_boundary)
+                         kl_repairs, medial_i, owner_boundary, p_orders, pl_orders, r_before_t,
+                         request_boundary, route_orders, stress_index, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -326,3 +326,16 @@ class FerryTrial(unittest.TestCase):
         for word in (("pes", "pa"), ("mo", "fim"), ("pa", "si"), ("mae", "pa"),
                      ("mo", "pie"), ("thy", "vél"), ("ge", "di", "si"), ("kir",)):
             self.assertEqual(p_orders(word), ("".join(word),) * 3)
+
+    def test_kl_insertion_can_be_distinguished_only_away_from_e(self):
+        self.assertEqual(kl_repairs("klus"), ("lus", "kulus", "kelus"))
+        self.assertEqual(kl_repairs("klun"), ("lun", "kulun", "kelun"))
+        self.assertEqual(kl_repairs("klis"), ("lis", "kilis", "kelis"))
+        self.assertEqual(kl_repairs("klenos"), ("lenos", "kelenos", "kelenos"))
+
+    def test_kl_collisions_and_scope(self):
+        self.assertEqual(kl_repairs("klir")[0], "lir")  # duck would sound like sea
+        self.assertEqual(kl_repairs("klos")[2], "kelos")  # broom like cliff
+        for stem in ("kl", "kelus", "klia", "kleu", "Thyvél", "Brian"):
+            with self.assertRaises(ValueError):
+                kl_repairs(stem)

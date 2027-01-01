@@ -196,6 +196,12 @@ def initial_kl(stem: str) -> tuple[str, str]:
     return stem[1:], _copy_vowel(stem, "kl")
 
 
+def kl_repairs(stem: str) -> tuple[str, str, str]:
+    """Notebook 33. Compare the two earlier repairs with fixed e insertion."""
+    reduced, copied = initial_kl(stem)
+    return reduced, copied, "ke" + stem[1:]
+
+
 def _initial_r(stem: str, cluster: str) -> tuple[str, str, str]:
     expanded = _copy_vowel(stem, cluster)
     return stem[1:], stem[0] + stem[2:], expanded
@@ -277,10 +283,9 @@ if __name__ == "__main__":
     print("form      ending before loss / ending after loss")
     for form, (early, late) in ending_orders().items():
         print(f"{form:10}{early} / {late}")
-    print("stem      drop k / copy vowel")
-    for stem in ("klanem", "klevas", "klasin", "klis"):
-        short, expanded = initial_kl(stem)
-        print(f"{stem:10}{short} / {expanded}")
+    print("stem      drop k / copy vowel / insert e")
+    for stem in ("klanem", "klevas", "klasin", "klis", "klus", "klun", "klenos", "klir", "klos"):
+        print(f"{stem:10}{' / '.join(kl_repairs(stem))}")
     print("phrase    keep both / shorten m+m")
     for stem in ("pim", "xom", "var", "mimos"):
         full, short = before_mi(stem)

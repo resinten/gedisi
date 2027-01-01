@@ -1,5 +1,7 @@
 # Two friends at the faire
 
+Meeting someone new? Try [**Hala! Is mi Brian. Mun ti?**](names.md) “Hello! I’m Brian. Your name?” Use your own name.
+
 One of you runs a stall. Put five small objects on the table as loaves. The customer secretly chooses how many to buy. The seller hands over the amount they hear. Swap places.
 
 | Gedisi | English |

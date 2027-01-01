@@ -37,6 +37,7 @@ Try these with friends or use the solo practice commands.
 
 | Lesson | Practice |
 |---|---|
+| [What should I call you?](learning/names.md) | `python names.py` |
 | [Three chairs](learning/three-chairs.md) | `python three_chairs.py` |
 | [Who’s it for?](learning/pass-the-bowl.md) | `python supper.py` |
 | [Whose bowl?](learning/wash-basket.md) | `python supper.py --wash` |

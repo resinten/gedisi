@@ -78,6 +78,10 @@ Preserve quantities as integers between parsing and speech. Decimal 12, dozenal 
 
 Retain the Take 2 order aen, kir, mir, mila and the place words dor, sul, bel. Fractions, ordinals, larger values and currency subdivisions are future work. Test roles, polarity and amounts independently of spelling.
 
+## Introductions · trial
+
+Try **Is mi Brian. Mun ti?** “I’m Brian. Your name?” Use *is* for identity here and a rising voice for the short question. **Kelus mi kia mun?** “What should I call you?” extends *kia* before a noun to choices the listener can supply. In [the name lesson](learning/names.md) two people answer the same call. Follow each person’s pronunciation and use the name they offer.
+
 ## Intended use · trial
 
 Use **do** (doh) between an item and its intended activity. *Kora do Kir Peyam* means tiles for Two Oar. This extends the earlier directional and purpose marker to nouns. The game label uses the bare noun generically.
