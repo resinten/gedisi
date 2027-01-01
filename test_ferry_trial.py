@@ -1,7 +1,7 @@
 import unittest
 
-from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul,
-                         front_vowel_loss, initial_kl, initial_kr, initial_pr, medial_i,
+from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
+                         final_ul, front_vowel_loss, initial_kl, initial_kr, initial_pr, medial_i,
                          owner_boundary, pl_orders, r_before_t, request_boundary, route_orders,
                          stress_index, xer_boundary)
 
@@ -276,3 +276,21 @@ class FerryTrial(unittest.TestCase):
                      "pleral mi", "pralal", "mila", "lir"):
             with self.assertRaises(ValueError):
                 pl_orders(stem)
+
+    def test_wage_and_gift_under_si_loss(self):
+        for first in ("po", "mu", "xu"):
+            self.assertEqual(final_si((first, "si")), (first + "si", first + "s", first + "s"))
+        self.assertEqual(final_si(("pa", "si")), ("pasi", "pas", "pasi"))
+        self.assertEqual(final_si(("ka", "va", "si")), ("kavasi", "kavas", "kavasi"))
+        self.assertEqual(final_si(("pi", "le", "si")), ("pilesi", "piles", "pilesi"))
+        self.assertEqual(final_si(("ge", "di", "si")), ("gedisi", "gedis", "gedisi"))
+
+    def test_si_boundaries_and_stress(self):
+        self.assertEqual(final_si(("peu", "si")), ("peusi", "peus", "peusi"))
+        self.assertEqual(final_si(("mo\u0301", "si")), ("mósi", "mós", "mós"))
+        self.assertEqual(final_si(("po", "si\u0301")), ("posí",) * 3)
+        for word in (("si",), ("pos",), ("li", "ri"), ("mi", "la"), ("xu", "si", "mi"),
+                     ("pa", "sii"), ("pa", "lú", "si")):
+            self.assertEqual(final_si(word), ("".join(word),) * 3)
+        with self.assertRaises(ValueError):
+            final_si(("po", ""))

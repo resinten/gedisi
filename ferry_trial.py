@@ -30,6 +30,21 @@ def final_i(word: tuple[str, ...], *, include_longer: bool = False) -> str:
     return surface
 
 
+def final_si(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Notebook 30. Keep i, drop it in final si, or only after plain o/u.
+
+    Like the wider li/ri trial, require initial stress and at least two
+    syllables. Test si alone so the earlier rule stays independently usable.
+    """
+    stress = stress_index(word)
+    full = normalize("NFC", "".join(word))
+    if stress or len(word) < 2 or word[-1] != "si":
+        return (full,) * 3
+    previous = normalize("NFD", word[-2]).replace("\u0301", "")
+    rounded = previous.endswith(("o", "u")) and not previous.endswith("eu")
+    return full, full[:-1], full[:-1] if rounded else full
+
+
 def front_vowel_loss(word: tuple[str, ...]) -> str:
     """Notebook 23. Restrict the original two-syllable trial to simple e or i."""
     candidate = final_i(word)
@@ -284,3 +299,7 @@ if __name__ == "__main__":
     print("stem      lose l alone / round before loss / round after loss")
     for stem in ("pledal", "plifal", "pifal", "plakal", "pasal", "pesal"):
         print(f"{stem:10}{' / '.join(pl_orders(stem))}")
+    print("input      keep i / lose in final si / only after o or u")
+    for word in (("po", "si"), ("pa", "si"), ("mu", "si"), ("xu", "si"),
+                 ("ka", "va", "si"), ("pi", "le", "si"), ("ge", "di", "si")):
+        print(f"{'.'.join(word):11}{' / '.join(final_si(word))}")

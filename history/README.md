@@ -174,6 +174,10 @@ Notebook 28 follows two loads down a beach as the tide turns. Try [Bring the bag
 
 Notebook 29 follows a fleece across the scales twice. Try [One dry blanket](../learning/dry-blanket.md) to ask for a condition and handle two matches or none. Test whether early rounding can preserve the difference between *piful* and *pifal*.
 
+## [A thumb on the cord](breakfast.md)
+
+Notebook 30 follows the carrier’s wage and Meren’s breakfast loaf. Try [Was that my pay?](../learning/wages.md) to give two different accounts of the same handoff. Test final *si* against *pos*, *pasi*, *xus* and the name of the language.
+
 ## Next open thread
 
-The boy asks for his share for carrying the wet fleece. The visitor offers a coin and Meren offers him breakfast. Which settles the job? Compare Take 2 *pos* “wages” with [*pasi* “gift”](last-coin.md) and [*lanem* “pay”](four-coins.md). At a faire, try offering the same loaf before and after agreeing on a price for helping. Can a friend thank you for breakfast and still ask for their pay?
+The ferry bell covered the one word that mattered. At the next landing the boy hears the count but misses whether he should bring a bag or a blanket. Compare Take 2 *uyus* “repeat” with [*sel* “hear”](one-sail.md) and [*xer mel* “show”](both-hands.md). Try a short call for “Say that again” at a noisy faire. Can a friend ask for the words again without having the load delivered twice?

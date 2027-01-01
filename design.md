@@ -131,3 +131,7 @@ In [the two-load lesson](learning/loads.md), **Xer tes mahar tu!** “Bring the 
 ## When two things fit · trial
 
 **Var mi aen xolor mimon.** “I want one dry blanket.” If both fit, ask **Kia mimon?** If neither fits, try **Ke bi xolor mimon.** “There’s no dry blanket.” In [the packing lesson](learning/dry-blanket.md), check moisture (*pedul*, wet or *xolor*, dry) separately from weight (*pelu*, heavy or *kimul*, light). Use **Ha polen ti mimon?** before packing to ask someone to weigh it.
+
+## Checking the bargain · trial
+
+Try **Aen puror. Pos?** “One loaf for the job?” before a carry. During a handoff **Pos?** checks whether this is the agreed pay. In [the breakfast lesson](learning/wages.md), **Aen puror. Pasi.** offers a gift even when the customer owes exactly one loaf. **Pas** reports what changed hands, **koyis** what remains due and **lanem** what settled the job.
