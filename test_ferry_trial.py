@@ -2,8 +2,8 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
-                         kl_repairs, medial_i, owner_boundary, p_orders, pl_orders, r_before_t,
-                         request_boundary, route_orders, stress_index, xer_boundary)
+                         kl_repairs, medial_i, or_orders, owner_boundary, p_orders, pl_orders,
+                         r_before_t, request_boundary, route_orders, stress_index, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -339,3 +339,20 @@ class FerryTrial(unittest.TestCase):
         for stem in ("kl", "kelus", "klia", "kleu", "Thyvél", "Brian"):
             with self.assertRaises(ValueError):
                 kl_repairs(stem)
+
+    def test_citation_vowel_shields_the_crocodile_only_early(self):
+        self.assertEqual(or_orders(("ta", "sor")), ("tasor", "tasur", "tasur"))
+        self.assertEqual(or_orders(("ta", "sor"), "a"), ("tasor", "tasor", "tasur"))
+        self.assertEqual(or_orders(("ta", "sur")), ("tasur",) * 3)
+        for stem, ending in ((("pu", "ror"), "i"), (("te", "lor"), "e"), (("me", "ror"), "o")):
+            base = "".join(stem)
+            self.assertEqual(or_orders(stem, ending), (base, base, base[:-2] + "ur"))
+        self.assertEqual(or_orders(("xo", "lor")), ("xolor", "xolur", "xolur"))
+
+    def test_raising_respects_stress_and_marked_endings(self):
+        self.assertEqual(or_orders(("ta", "so\u0301r")), ("tasór",) * 3)
+        for word in (("dor",), ("pu", "ro", "ri"), ("ta", "so", "ra"), ("mi", "la"),
+                     ("thy", "vél"), ("ge", "di", "si"), ("li", "ri")):
+            self.assertEqual(or_orders(word), ("".join(word),) * 3)
+        with self.assertRaises(ValueError):
+            or_orders(("ta", "sor"), "wen")

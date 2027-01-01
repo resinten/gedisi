@@ -190,6 +190,10 @@ Notebook 32 follows *luma* from the game board to the bread stall. Try [Give the
 
 Notebook 33 follows a name from the baker’s doorway to a quiet fire. Try [What should I call you?](../learning/names.md) with two people who answer to the same sound. Compare three repairs for initial *kl* in *kelus* and check what happens to the duck and the sea.
 
+## [The wet scrap](wet-scrap.md)
+
+Notebook 34 follows Vela’s bit of sailcloth up the steps twice. In [May I take it?](../learning/pickup.md) change one pronoun to ask a friend to help. Try raising the vowel in final *or* while the bread and the crocodile still have their old endings.
+
 ## Next open thread
 
-On the next crossing Vela sends the boy back with her scrap of sailcloth. Try the trip twice. Once she asks him to collect the bread. Once he finds the scrap on the steps and brings it back. Can a friend ask “May I take it?” or “Will you take it?” without confusing permission with accepting a job? Compare Take 2 *pihes* (permit), *tasur* (take) and *kuran* (accept) with [the cook’s handoff](second-bowl.md).
+The baker says **Ke** while she ties a knot. A visitor walks away. How can friends say “Not yet” and ask “Ready now?” without promising a time? Bring **Ha velen?** from [Two Oar](../games/two-oar/calls.md) to the ferry. Try *kemel* “wait” and *tu kewar* “now” with a crew ready before their load and a load ready before its crew.

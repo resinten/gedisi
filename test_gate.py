@@ -1,6 +1,7 @@
 import unittest
 
-from gate import crossing_rounds, fork_rounds, load_rounds, meeting_rounds, rounds, spoken, witness_rounds
+from gate import (crossing_rounds, fork_rounds, load_rounds, meeting_rounds, pickup_rounds,
+                  rounds, spoken, witness_rounds)
 
 
 class GateTest(unittest.TestCase):
@@ -188,3 +189,24 @@ class GateTest(unittest.TestCase):
                 self.assertEqual(answers[start + event + question], f"Ke pas mi {noun} do ti.")
             self.assertEqual(answers[start + "You handed it to Meren." + question],
                              f"Pas mi {noun} do ti.")
+
+    def test_pickup_changes_only_the_person(self):
+        answers = dict(pickup_rounds())
+        for item, noun in (("bread", "puror"), ("bag", "mahar"), ("blanket", "mimon")):
+            self.assertEqual(answers[f"Say: May I take the {item}?"], f"Ha tasur mi {noun}?")
+            self.assertEqual(answers[f"Say: Will you take the {item}?"], f"Ha tasur ti {noun}?")
+
+    def test_permission_and_accepting_the_job_are_independent(self):
+        turns = list(pickup_rounds())
+        answers = dict(turns)
+        self.assertEqual(len(answers), len(turns))
+        job = "Vela to boy: Ha tasur ti puror? Boy: "
+        pickup = "Boy to baker: Ha tasur mi puror? Baker: "
+        for scene, accepted, allowed in (
+            (job + "Ia. " + pickup + "Ke.", "Ia.", "Ke."),
+            (job + "Ke. " + pickup + "Ia.", "Ke.", "Ia."),
+            (job + "Ia.", "Ia.", "Ke pespa mi."),
+            (pickup + "Ke.", "Ke pespa mi.", "Ke."),
+        ):
+            self.assertEqual(answers[scene + " Did he agree to run Vela's errand?"], accepted)
+            self.assertEqual(answers[scene + " Did the baker allow him to take the bread?"], allowed)

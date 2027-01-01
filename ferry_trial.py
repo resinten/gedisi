@@ -83,6 +83,22 @@ def route_orders(word: tuple[str, ...]) -> tuple[str, str, str]:
     return loss_only, front_vowel_loss(raised), loss_only[:-1] + "i"
 
 
+def or_orders(stem: tuple[str, ...], ending: str = "") -> tuple[str, str, str]:
+    """Notebook 34. Remove a supplied citation vowel, raising final or before or after.
+
+    The dot division is for the stem alone. An ending shields its final r
+    until removed. Never guess from the spelling whether a vowel is an ending.
+    """
+    if ending not in ("", "a", "e", "i", "o"):
+        raise ValueError("Use a bare stem or mark one citation vowel: a, e, i or o.")
+    stress = stress_index(stem)
+    base = normalize("NFC", "".join(stem))
+    if len(stem) != 2 or stress != 0 or not fullmatch("[bcdfghjklmnprstvwxz]*or", stem[-1]):
+        return base, base, base
+    raised = base[:-2] + "ur"
+    return base, base if ending else raised, raised
+
+
 def medial_i(word: tuple[str, ...]) -> tuple[str, str, str]:
     """Notebook 26. Keep i, drop it between s and p/t/k, or only with s first.
 
@@ -356,3 +372,9 @@ if __name__ == "__main__":
                  ("pe", "si", "pa"), ("pe", "sí", "pa"), ("pes", "pa"),
                  ("ta", "pa"), ("xe", "pal"), ("pa", "pim")):
         print(f"{'.'.join(word):11}{' / '.join(p_orders(word))}")
+    print("input        remove ending only / raise or first / raise or last")
+    for stem, ending in ((("ta", "sor"), ""), (("ta", "sor"), "a"), (("ta", "sur"), ""),
+                         (("pu", "ror"), "i"), (("te", "lor"), "e"), (("me", "ror"), "o"),
+                         (("xo", "lor"), ""), (("pe", "sor"), ""), (("ta", "sór"), "")):
+        label = ".".join(stem) + ("+" + ending if ending else "")
+        print(f"{label:13}{' / '.join(or_orders(stem, ending))}")

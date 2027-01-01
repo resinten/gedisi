@@ -33,4 +33,4 @@ Call **Vela!** Hand over **kir puror**, two loaves. Swap the paper halves betwee
 
 Run `python names.py`. Enter your own name for the opening line. Say the questions, then type them. Use `left` or `right` to match the single red or blue stripe in this round. Type the requested call to finish, or `quit` during the exchange. The program checks spelling and shows you the lines to try again. Ask a friend to check the sounds.
 
-[Both of you, then](../history/two-voices.md) · [Order bread](field-card.md) · [Who’s it for?](pass-the-bowl.md)
+[Both of you, then](../history/two-voices.md) · [Collect the bread for Vela](pickup.md) · [Order bread](field-card.md) · [Who’s it for?](pass-the-bowl.md)

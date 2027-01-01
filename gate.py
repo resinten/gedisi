@@ -1,4 +1,4 @@
-"""Notebooks 22–26 and 28. Speak a line at the faire gate, then type it to check the words."""
+"""Notebooks 22–26, 28 and 34. Speak a line at the faire gate, then type it to check the words."""
 from argparse import ArgumentParser
 from random import shuffle
 
@@ -214,6 +214,35 @@ def load_rounds():
                 yield f"{start} {update} Destination for the {item}?", answer
 
 
+def pickup_rounds():
+    """At the counter, track the runner's agreement and the baker's permission."""
+    words = vocabulary()
+    ha, take = words["question.polar"].capitalize(), words["handling.take"]
+    mi, ti = words["person.speaker"], words["person.listener"]
+    yes, no = (words[key].capitalize() + "." for key in ("answer.yes", "answer.no"))
+    unknown = f"{words['clause.negate'].capitalize()} {words['knowledge.answer']} {mi}."
+
+    def ask(person, item):
+        return f"{ha} {take} {person} {item}?"
+
+    for item, key in (("bread", "food.bread"), ("bag", "container.bag"), ("blanket", "bedding.blanket")):
+        yield f"Say: May I take the {item}?", ask(mi, words[key])
+        yield f"Say: Will you take the {item}?", ask(ti, words[key])
+
+    bread = words["food.bread"]
+    job = f"Vela to boy: {ask(ti, bread)}"
+    permission = f"Boy to baker: {ask(mi, bread)}"
+    for accepted, permitted in ((yes, yes), (yes, no), (no, yes), (yes, None), (None, no)):
+        lines = []
+        if accepted:
+            lines.append(f"{job} Boy: {accepted}")
+        if permitted:
+            lines.append(f"{permission} Baker: {permitted}")
+        scene = " ".join(lines)
+        yield scene + " Did he agree to run Vela's errand?", accepted or unknown
+        yield scene + " Did the baker allow him to take the bread?", permitted or unknown
+
+
 def spoken(line):
     """Compare spoken words. The learner need not type punctuation."""
     return line.strip().rstrip("?!.").casefold().split()
@@ -227,8 +256,13 @@ if __name__ == "__main__":
     modes.add_argument("--cross", action="store_true", help="separate permission from ability")
     modes.add_argument("--witness", action="store_true", help="compare two accounts of a crossing")
     modes.add_argument("--loads", action="store_true", help="track two loads to the shore")
+    modes.add_argument("--pickup", action="store_true", help="ask to take an item or ask a friend to take it")
     args = parser.parse_args()
-    if args.loads:
+    if args.pickup:
+        print("Translate 'Say' prompts with tasur. Otherwise report only the replies you heard.")
+        print("Ia = yes, Ke = no, Ke pespa mi = I don't know. Start fresh each turn.")
+        turns = list(pickup_rounds())
+    elif args.loads:
         print("Translate 'Say' prompts. For a destination use Do + gate or ask Kia xir?")
         print("Answer Meren about a handoff in a full sentence. Each turn starts fresh.")
         turns = list(load_rounds())
