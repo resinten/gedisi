@@ -87,3 +87,7 @@ knowledge.answer,pespa,PEHS-pah,know the answer,with a question already in view 
 hearing.sound,sel,sehl,hear a sound,the named object makes the sound,proposal,history/one-sail.md
 hearing.report,sel,sehl,hear about it,with xidis says an account reached the listener,proposal,history/one-sail.md
 speech.account,xidis,SHEE-deess,news or account,can travel through many mouths from one witness,proposal,history/one-sail.md
+material.wool,kirun,KEE-roon,wool,fleece as cargo before it becomes cloth,proposal,history/return-word.md
+speech.inform,xer pespa,sher PEHS-pah,tell someone,pass on a fact to a named listener without assuming a reply,proposal,history/return-word.md
+speech.ask,kugil,KOO-geel,ask,put a question to someone,proposal,history/return-word.md
+speech.reply,kugilen,KOO-gee-lehn,reply,give an answer that may still be mistaken,proposal,history/return-word.md

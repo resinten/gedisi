@@ -48,6 +48,7 @@ Try these with friends or use the solo practice commands.
 | [Which way?](learning/fork.md) | `python gate.py --fork` |
 | [Can I get through?](learning/crossing.md) | `python gate.py --cross` |
 | [Do you know?](learning/witness.md) | `python gate.py --witness` |
+| [Will you tell Brian?](learning/relay.md) | `python relay.py` |
 
 These programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
 

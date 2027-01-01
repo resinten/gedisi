@@ -2,7 +2,8 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul,
                          front_vowel_loss, initial_kl, initial_kr, initial_pr, medial_i,
-                         owner_boundary, request_boundary, route_orders, stress_index)
+                         owner_boundary, request_boundary, route_orders, stress_index,
+                         xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -231,3 +232,16 @@ class FerryTrial(unittest.TestCase):
         self.assertEqual(medial_i(("pe", "si", "pyn")), ("pesipyn", "pespyn", "pespyn"))
         with self.assertRaises(ValueError):
             medial_i(("pe", "", "pa"))
+
+    def test_xer_changes_the_position_of_the_vowel(self):
+        self.assertEqual(xer_boundary(("pe", "si", "pa")), ("xer pespa", "xerpesipa"))
+        self.assertEqual(xer_boundary(("me", "li")), ("xer mel", "xermeli"))
+        self.assertEqual(xer_boundary(("pe", "sí", "pa")), ("xer pesípa", "xerpesípa"))
+
+    def test_short_inputs_leave_the_boundary_undecided(self):
+        for verb in (("pes", "pa"), ("mel",), ("tin",), ("tes",)):
+            separate, joined = xer_boundary(verb)
+            self.assertEqual(separate, "xer " + "".join(verb))
+            self.assertEqual(joined, separate.replace(" ", ""))
+        with self.assertRaises(ValueError):
+            xer_boundary(())

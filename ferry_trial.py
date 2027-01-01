@@ -72,6 +72,15 @@ def medial_i(word: tuple[str, ...]) -> tuple[str, str, str]:
     return original, short, short if forward else original
 
 
+def xer_boundary(verb: tuple[str, ...]) -> tuple[str, str]:
+    """Notebook 27. Compare loss in an independent verb with loss after joining xer."""
+    def reduce(group):
+        # Both rules inspect the original syllables. Their length ranges do not overlap.
+        return front_vowel_loss(group) if len(group) == 2 else medial_i(group)[2]
+
+    return "xer " + reduce(verb), reduce(("xer",) + verb)
+
+
 def owner_boundary(noun: tuple[str, ...], owner: str) -> tuple[str, str]:
     """Notebook 18. Compare independent and joined stress groups under wider loss."""
     if owner not in ("mi", "ti"):
@@ -234,3 +243,7 @@ if __name__ == "__main__":
     for word in (("pe", "si", "pa"), ("pe", "si", "pa", "ni"), ("pe", "sí", "pa"),
                  ("ri", "ti", "si"), ("ri", "ti", "sa"), ("ge", "di", "si"), ("pes", "pa")):
         print(f"{'.'.join(word):12} {' / '.join(medial_i(word))}")
+    print("after xer    independent / joined before loss")
+    for verb in (("pe", "si", "pa"), ("pes", "pa"), ("me", "li"), ("mel",),
+                 ("tin",), ("pe", "sí", "pa")):
+        print(f"{'.'.join(verb):12} {' / '.join(xer_boundary(verb))}")

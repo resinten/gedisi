@@ -119,3 +119,7 @@ With a crossing in view, **Ha pihes ti mi?** asks “Will you let me through?”
 ## Leaving an answer open · trial
 
 After **Ha paxul xotan xir?** “Did the cart get through the gate?” let *pespa* take its topic from the question. **Ke pespa mi.** “I don’t know.” **Ke.** alone answers no. To ask about someone’s source, try **Ha mel ti xotan?** “Did you see the cart?” or **Ha sel ti xidis?** “Did you hear the news?” In [the two accounts](learning/witness.md) the same person can answer yes to both and still be unsure about the crossing.
+
+## Passing on a message · trial
+
+Treat **xer pespa** “tell” like **xer mel** “show.” Put the speaker and then the person told after the pair. In [the relay](learning/relay.md), **Ha xer pespa ti Brian?** asks “Will you tell Brian?” before the trip and “Did you tell Brian?” afterward. Give the message in a separate sentence. **Ha kugilen Brian?** asks if Brian replied. **Kia xir?** can check which gate he heard.

@@ -162,6 +162,10 @@ Notebook 25 follows a carter through Sea Gate without his cart. Try [Can I get t
 
 Notebook 26 follows a visitor carrying scales between the gates. Try [Do you know?](../learning/witness.md) with a hidden tile. Compare two ways an unstressed vowel could have disappeared inside *pespa*.
 
+## [A word in each pan](return-word.md)
+
+Notebook 27 follows a runner down to the boat and back. Try [Will you tell Brian?](../learning/relay.md) to keep the buyer’s reply separate from the sender’s message. Test whether joining *xer* to a verb before vowel loss changes the predicted forms of “tell” and “show.”
+
 ## Next open thread
 
-The fleeces are through the gate, but their buyer has gone back to the boat. Can the visitor ask a runner to tell the buyer where the wool is? Check Take 2 *xer pespa* “inform” alongside *sel mi xidis* “I heard the news.” Try a message relay with two familiar landmarks. Keep agreeing to carry the message, delivering it and hearing back distinct.
+Meren needs the fleeces brought down from Fire Gate before the tender leaves. She sends the boy uphill and then walks along the beach to meet the receding water. Where should he bring them? Compare Take 2 *xer tes* “bring,” *xer tal* “send” and *xom* “carry” against [the meeting place](two-gates.md). Try moving a bag between two landmarks while the caller changes position. Keep the destination and the handoff separate.
