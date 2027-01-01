@@ -206,6 +206,10 @@ Notebook 36 keeps *pama* and *renzo* and follows a saved seat into the bread lin
 
 Notebook 37 follows *le* “with” from walking together to playing against a friend. Try [Can I join you?](../learning/fifth-stool.md) at two table sizes. Compare quick and careful readings of *pasal* while keeping *tasur* and *taxom* steady.
 
+## [The short leg](short-leg.md)
+
+Notebook 38 follows the baker’s needle from his hat to the blanket and back. Try [A hand or a needle?](../learning/needle.md) with two independent answers. Test whether the old citation vowel could have protected the *r* in *kluri*.
+
 ## Next open thread
 
-The baker wants to fix the short leg. The child wants it left alone for the sloping landing. Can you ask a friend to help mend something and then ask to borrow a tool instead? Try *efin* “mend” with a blanket at camp. Keep *le* for the helper while testing whether the tool needs a separate word or just a second request.
+What if the needle breaks, as it did on [the upriver trip](second-blanket.md)? The borrower brings back both pieces and offers another needle. Try *xus* and *tir* for identity, *arul* with a sewing task in view for usability, and *koyis* for what the two agree is still owed. Give friends a way to say “It broke” without guessing who broke it.

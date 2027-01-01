@@ -91,6 +91,8 @@ Use light agglutination. For the first lessons allow at most one productive affi
 
 Add **le** (leh) and a companion after the person acting. **Ha mobel mi le ti?** “Can I play with you?” leaves both of us in the game. **Ha tejem mi ti?** “Shall I take your place?” offers a substitution. Try [the same invitation at camp](learning/fifth-stool.md) with **tal** (go). Leave the use of *with* for tools open.
 
+In [the mending lesson](learning/needle.md) put the object before the companion. **Ha efin ti mimon le mi?** asks you to mend the blanket with me. Make a separate request for the tool. **Ha kirom mi ku lo ti?** asks to borrow your needle. With *kirom*, **lo** points to the lender and **do** to the borrower. Each request gets its own answer.
+
 ## Translation contract
 
 Preserve quantities as integers between parsing and speech. Decimal 12, dozenal 10 and dor all map to the same value. Never infer the base of an unmarked input from its digits. The CLI defaults to decimal for digit strings. A future English parser must distinguish one order for three loaves from three orders for one loaf.

@@ -93,6 +93,29 @@ def voicing_options(word: tuple[str, ...], *, quick: bool = False,
     return (usual,)
 
 
+def needle_orders(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Notebook 38. Simplify initial kl to k, then try losing final r
+    after simple u before or after the two-syllable final i trial.
+    """
+    stress_index(word)
+    first = normalize("NFC", word[0])
+    if first.startswith("kl"):
+        first = "k" + first[2:]
+    reduced = (first,) + word[1:]
+    base = final_i(reduced)
+
+    def drop_r(form: str) -> str:
+        plain = normalize("NFD", form).replace("\u0301", "")
+        if plain.endswith("ur") and not plain.endswith("eur"):
+            return form[:-1]
+        return form
+
+    # If early loss applies, the new final u is outside the i rule.
+    before = normalize("NFC", "".join(reduced))
+    early = drop_r(before) if before.endswith("r") else base
+    return base, early, drop_r(base)
+
+
 def front_vowel_loss(word: tuple[str, ...]) -> str:
     """Notebook 23. Restrict the original two-syllable trial to simple e or i."""
     candidate = final_i(word)
@@ -443,3 +466,7 @@ if __name__ == "__main__":
         readings = (voicing_options(word), voicing_options(word, quick=True),
                     voicing_options(word, voicing_accent=True))
         print(f"{''.join(word):13}{' / '.join(' or '.join(r) for r in readings)}")
+    print("input        kl > k and final i loss / drop r early / drop r late")
+    for word in (("klu", "ri"), ("klur",), ("klir",), ("li", "ri"),
+                 ("ta", "sur"), ("a", "kur"), ("ku",)):
+        print(f"{'.'.join(word):13}{' / '.join(needle_orders(word))}")

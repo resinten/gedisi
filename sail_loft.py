@@ -1,4 +1,4 @@
-"""Notebooks 08–09. Read one short line with a shared task already in view."""
+"""Notebooks 08–09 and 38. Read one short line with a shared task already in view."""
 from dataclasses import dataclass
 
 # Only the frames used in this lesson. Empty objects rely on shared context.
@@ -11,7 +11,7 @@ FRAMES = {
     "arul": ("can", {""}),
     "xom": ("hold", {"mimon", "polim"}),
     "xaher": ("fold", {"mimon"}),
-    "efin": ("mend", {"kamarel"}),
+    "efin": ("mend", {"kamarel", "mimon"}),
 }
 
 
@@ -22,6 +22,7 @@ class Line:
     noun: str
     question: bool
     negative: bool
+    companion: str | None = None
 
     def hearing_claim(self, actor: str, noun: str) -> bool | None:
         """True for a claimed hearing, False for a denial, None if left open."""
@@ -56,8 +57,16 @@ def hear(text: str, *, speaker: str, listener: str) -> Line:
     if verb not in FRAMES or len(words) <= size:
         raise ValueError("Expected a lesson verb followed by mi or ti.")
     action, objects = FRAMES[verb]
-    actor = {"mi": speaker, "ti": listener}.get(words[size])
-    noun = " ".join(words[size + 1:])
+    people = {"mi": speaker, "ti": listener}
+    actor = people.get(words[size])
+    rest = words[size + 1:]
+    companion = None
+    if verb == "efin" and len(rest) == 3 and rest[1] == "le":
+        companion = people.get(rest[-1])
+        if not companion or companion == actor:
+            raise ValueError("Use le with the other participant in this lesson.")
+        rest = rest[:-2]
+    noun = " ".join(rest)
     if not actor or noun not in objects:
         raise ValueError("Unexpected participant or object for this lesson.")
-    return Line(action, actor, noun, question, negative)
+    return Line(action, actor, noun, question, negative, companion)

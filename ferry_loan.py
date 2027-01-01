@@ -1,7 +1,7 @@
 """Notebook 05. A two-person loan trial, independent of the everyday grammar."""
 from dataclasses import dataclass
 
-ITEMS = {"blanket": "mimon", "cloak": "teras", "tile": "kora"}
+ITEMS = {"blanket": "mimon", "cloak": "teras", "tile": "kora", "needle": "ku"}
 
 
 @dataclass(frozen=True)

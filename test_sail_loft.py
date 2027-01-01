@@ -87,3 +87,20 @@ class CrossingTest(unittest.TestCase):
         self.assertIsNone(first.hearing_claim("guest", "xidis"))
         self.assertIsNone(hear("Ha sel ti pafin?", speaker="friend", listener="guest")
                           .hearing_claim("guest", "pafin"))
+
+
+class MendingTest(unittest.TestCase):
+    def test_name_both_participants_across_a_speaker_change(self):
+        ask = hear("Ha efin ti mimon le mi?", speaker="child", listener="baker")
+        self.assertEqual((ask.actor, ask.noun, ask.companion), ("baker", "mimon", "child"))
+        self.assertIsNone(ask.reported_worker("mend"))
+        reply = hear("Efin mi mimon le ti.", speaker="baker", listener="child")
+        self.assertEqual(reply.reported_worker("mend"), "baker")
+        self.assertEqual(reply.companion, "child")
+        self.assertIsNone(hear("Efin mi mimon.", speaker="child", listener="baker").companion)
+
+    def test_keep_company_and_loan_apart(self):
+        for line in ("Ha efin ti mimon le ku?", "Ha efin ti mimon le ti?",
+                     "Ha efin ti le mi?", "Ha kirom mi ku lo ti?", "Ha efin ti mimon lo mi?"):
+            with self.subTest(line=line), self.assertRaises(ValueError):
+                hear(line, speaker="child", listener="baker")

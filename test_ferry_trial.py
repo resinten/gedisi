@@ -2,9 +2,9 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
-                         kl_repairs, medial_i, n_before_ni, or_orders, owner_boundary, p_orders, pl_orders,
-                         r_before_t, request_boundary, route_orders, stress_index, voicing_options,
-                         voicing_trial, xer_boundary)
+                         kl_repairs, medial_i, n_before_ni, needle_orders, or_orders, owner_boundary,
+                         p_orders, pl_orders, r_before_t, request_boundary, route_orders, stress_index,
+                         voicing_options, voicing_trial, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -399,3 +399,18 @@ class FerryTrial(unittest.TestCase):
                      ("ren", "zo"), ("pa", "ma"), ("ge", "di", "si"), ("lir",)):
             self.assertEqual(voicing_options(word, quick=True, voicing_accent=True),
                              ("".join(word),))
+
+    def test_needle_stem_and_citation_have_different_chronologies(self):
+        self.assertEqual(needle_orders(("klu", "ri")), ("kur", "kur", "ku"))
+        self.assertEqual(needle_orders(("klur",)), ("kur", "ku", "ku"))
+        self.assertEqual(needle_orders(("klu", "rí")), ("kurí",) * 3)
+        self.assertEqual(needle_orders(("ku",)), ("ku",) * 3)
+
+    def test_cost_of_the_needle_rules(self):
+        self.assertEqual(needle_orders(("klir",)), ("kir",) * 3)
+        self.assertEqual(needle_orders(("li", "ri")), ("lir",) * 3)
+        self.assertEqual(needle_orders(("ta", "sur")), ("tasur", "tasu", "tasu"))
+        self.assertEqual(needle_orders(("leu", "ri")), ("leur",) * 3)
+        self.assertEqual(needle_orders(("ku", "ran")), ("kuran",) * 3)
+        with self.assertRaises(ValueError):
+            needle_orders(())

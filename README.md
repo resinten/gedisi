@@ -22,7 +22,7 @@ Try [Hold my place](learning/hold-my-place.md) between games. [The place beside 
 
 ## Start here
 
-1. Try [the two-person field card](learning/field-card.md) aloud. Swap roles and change the order. Then try [Back at camp](learning/return.md) with a borrowed blanket and [A second pair of hands](learning/second-pair.md) to fold it.
+1. Try [the two-person field card](learning/field-card.md) aloud. Swap roles and change the order. Then try [Back at camp](learning/return.md) with a borrowed blanket and [A second pair of hands](learning/second-pair.md) to fold it. In [A hand or a needle?](learning/needle.md), ask a friend to help mend it or lend you a tool.
 2. Read [the sound and grammar decisions](design.md) and [the choir](culture/choir.md).
 3. Run the number converter with Python 3.10+ and no dependencies.
 

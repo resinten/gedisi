@@ -70,3 +70,17 @@ class ReturnTest(unittest.TestCase):
     def test_no_empty_handoff(self):
         with self.assertRaises(ValueError):
             ReturnLine(handoff=True)
+
+
+class NeedleTest(unittest.TestCase):
+    def test_a_loan_has_its_own_answer(self):
+        guest = dict(speaker="child", listener="baker")
+        ask = hear("Ha kirom mi ku lo ti?", **guest)
+        self.assertIsNone(ask.expected_return)
+        reply = hear("Kirom mi ku do ti.", speaker="baker", listener="child")
+        self.assertEqual(reply.expected_return, ("child", "needle", "baker"))
+        self.assertEqual(ReturnLine("needle", True).render(), "Pas mi ku do ti.")
+        self.assertFalse(ReturnLine("blanket", True).claims_delivery(reply, **guest))
+        for line in ("Ha kirom mi ku le ti?", "Ha efin ti mimon le mi?"):
+            with self.assertRaises(ValueError):
+                hear(line, **guest)

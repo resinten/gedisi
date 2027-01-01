@@ -134,3 +134,8 @@ duty.replace,tejem,TEH-zhehm,stand in for someone,the object is the person relie
 relation.companion,le,leh,with,introduces a fellow participant without assigning a team,proposal,history/fifth-stool.md
 game.play,mobel,MOH-behl,play,take part in a game,trial,games/two-oar/calls.md
 game.lose,taxom,TAH-shohm,lose a game,says who lost the round with no object required,trial,games/two-oar/calls.md
+craft.mend,efin,EH-feen,mend cloth,repair a tear without specifying which hands sew,trial,history/short-leg.md
+tool.needle,ku,koo,sewing needle,the tool used to stitch cloth,proposal,history/short-leg.md
+transfer.loan,kirom,KEE-rom,lend or borrow,the same item must come back after agreement,proposal,history/second-blanket.md
+relation.loan_source,lo,loh,from a lender,after kirom names the person lending the item,proposal,history/second-blanket.md
+relation.loan_recipient,do,doh,to a borrower,after kirom names the person who owes the item back,proposal,history/second-blanket.md
