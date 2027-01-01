@@ -88,3 +88,10 @@ class FerryTrial(unittest.TestCase):
         for bad in ("", "pim mi"):
             with self.assertRaises(ValueError):
                 before_mi(bad)
+
+    def test_near_and_far(self):
+        # Notebook 16. A shared *-li would leave an extra l on the near call.
+        self.assertEqual(final_i(("ro", "li")), "rol")
+        self.assertEqual(final_i(("tu", "li")), "tul")
+        self.assertEqual(final_i(("tu",)), "tu")
+        self.assertEqual(final_i(("rol",)), "rol")

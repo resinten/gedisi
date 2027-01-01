@@ -50,4 +50,6 @@ Read each pair as speaker first, listener second.
 
 For solo practice run `python three_chairs.py` from the repository root. Each round gives the starting pair, the question and the answer. Enter the two final letters in the same order.
 
+At a crowded table, try [May I sit here?](one-chair.md) to find out whether a place is saved.
+
 [Why the ferry counts places](../history/one-bench.md) · [Back to camp](cold.md)

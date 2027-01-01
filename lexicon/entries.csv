@@ -6,7 +6,7 @@ clause.negate,ke,keh,negate a verb,before the verb,field,design.md
 person.speaker,mi,mee,I or me,current speaker,field,learning/field-card.md
 person.listener,ti,tee,you,person addressed,field,learning/field-card.md
 person.inclusive,ni,nee,we including you,here the two people trading seats,proposal,history/one-bench.md
-posture.sit,xin,sheen,sit,relative to a person at the bench,proposal,history/one-bench.md
+posture.sit,xin,sheen,sit,at a place or beside a person,proposal,history/one-bench.md
 home.reside,xin,sheen,make a home,household context beyond a night of sleep,proposal,history/hearth-hearing.md
 position.beside,tura,TOO-rah,beside,either side on the same bench,trial,games/two-oar/calls.md
 position.opposite,veren,VEH-ren,opposite,facing across a gap,trial,games/two-oar/calls.md
@@ -16,3 +16,10 @@ exchange.seats,xemar,SHEH-mahr,swap,with sokal each takes the other's place,prop
 exchange.trade,xemar,SHEH-mahr,trade,buyer and seller depend on context,proposal,history/oven-board.md
 number.one,aen,ayn,one,cardinal count,protected,design.md
 number.three,mir,meer,three,cardinal count,protected,design.md
+person.indefinite,mena,MEH-nah,someone or anyone,an unspecified person in a seating question,proposal,history/basket.md
+position.here,tu,too,here,the place by the current speaker,proposal,history/basket.md
+position.there,rol,rohl,there,the other indicated place away from the speaker,proposal,history/basket.md
+handling.hold,xom,shohm,hold,physical support without a claim to ownership,field,learning/second-pair.md
+seating.reserve,xom,shohm,save a seat,keep a place for someone who is absent,proposal,history/basket.md
+container.basket,pazos,PAH-zohss,basket,its presence alone cannot establish a reservation,proposal,history/basket.md
+shelter.tent,ro,roh,tent,keep distinct from rol meaning there,field,learning/field-card.md

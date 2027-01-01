@@ -1,7 +1,7 @@
 import unittest
 
 from gedisi import spell
-from three_chairs import rounds, vocabulary
+from three_chairs import basket_rounds, rounds, vocabulary
 
 
 class BenchTest(unittest.TestCase):
@@ -37,3 +37,36 @@ class BenchTest(unittest.TestCase):
         refused = [(s, q) for s, q, r, end in turns if r == "Ke." and s == end]
         self.assertEqual(len(turns), 16)
         self.assertCountEqual(refused, accepted)
+
+
+class BasketTest(unittest.TestCase):
+    def test_no_one_sitting_does_not_settle_permission(self):
+        turns = {(scene, question): (target, reply)
+                 for scene, question, target, reply in basket_rounds()}
+        scene = "A open, B saved. Guest by B."
+        self.assertEqual(turns[scene, "Ha xin mena tu?"], ("B", "Ke."))
+        self.assertEqual(turns[scene, "Ha xin mi tu?"], ("B", "Ke."))
+        self.assertEqual(turns[scene, "Ha xin mena rol?"], ("A", "Ke."))
+        self.assertEqual(turns[scene, "Ha xin mi rol?"], ("A", "Ia."))
+
+    def test_move_the_guest_keep_the_seat(self):
+        turns = list(basket_rounds())
+        answers = {(scene, question): (target, reply)
+                   for scene, question, target, reply in turns}
+        self.assertEqual(len(answers), len(turns))
+        self.assertEqual(len(answers), 24)
+        for layout in ("A open, B saved.", "A saved, B occupied.", "A occupied, B open."):
+            for who in ("mena", "mi"):
+                for place, other in (("A", "B"), ("B", "A")):
+                    here = answers[f"{layout} Guest by {place}.", f"Ha xin {who} tu?"]
+                    there = answers[f"{layout} Guest by {other}.", f"Ha xin {who} rol?"]
+                    self.assertEqual(here, there)
+                    self.assertEqual(here[0], place)
+        scene = "A occupied, B open. Guest by A."
+        self.assertEqual(answers[scene, "Ha xin mena tu?"], ("A", "Ia."))
+        self.assertEqual(answers[scene, "Ha xin mi tu?"], ("A", "Ke."))
+
+    def test_holding_and_reserving(self):
+        forms = vocabulary()
+        self.assertEqual(forms["handling.hold"], forms["seating.reserve"])
+        self.assertEqual((forms["seating.reserve"], forms["container.basket"]), ("xom", "pazos"))

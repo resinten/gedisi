@@ -118,6 +118,10 @@ Notebook 14 follows the warm brick down the bench on *Thyvél*. Try [Are you col
 
 Notebook 15 distinguishes the bench the cook takes home from the places the boatman offers. Try [Three chairs](../learning/three-chairs.md) to ask for the seat beside a friend or trade places with them.
 
+## [The basket at supper](basket.md)
+
+Notebook 16 follows the last hand ashore. Try [May I sit here?](../learning/one-chair.md) to tell an empty seat from one you can take, then change ends of the table and ask about the same seat again.
+
 ## Next open thread
 
-A basket is saving a seat for someone still ashore. Can a newcomer ask “Is anyone sitting here?” and “May I sit here?” and get different answers? Check Take 2 for here, there and permission. Add the useful senses to the dictionary and try the exchange at a crowded faire table with one empty chair.
+The cook has counted spoons. One guest has saved a seat, another wants an extra bowl. How do you ask “Who is it for?” and distinguish the person who gets the bowl from the person fetching it? Check Take 2 *ko*, the two uses of *do* and the earlier blanket handoff. Try a three-person supper exchange and add the useful senses to the dictionary.
