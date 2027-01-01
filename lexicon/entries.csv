@@ -42,3 +42,11 @@ desire.want,var,vahr,want,names a desired item and leaves the method open,field,
 condition.clean,ijar,EE-jahr,be clean,physical condition of dishes or cloth independent of washing history,proposal,history/turning-shelf.md
 condition.dry,xolor,SHOH-lohr,be dry,can still be dirty,proposal,history/turning-shelf.md
 cloth.towel,xusem,SHOO-sehm,towel,cloth for drying at the wash bench,proposal,history/turning-shelf.md
+question.which,kia,KYE-uh,which,before a named item among visible alternatives,proposal,history/three-feet.md
+choice.this,tu,too,this,before a noun for the nearer item from the speaker's position,proposal,history/three-feet.md
+choice.that,rol,rohl,that,before a noun for the farther item from the speaker's position,proposal,history/three-feet.md
+comparison.same,xus,shooss,same,compare the feature or object named after it,field,learning/return.md
+comparison.other,tir,teer,different,compare against an earlier feature or object,field,learning/return.md
+design.pattern,lohon,LOH-hohn,pattern,a design that can occur on several objects,field,learning/return.md
+vessel.rim,telul,TEH-lool,rim,edge of the bowl where the chip is,proposal,history/three-feet.md
+gear.hook,minar,MEE-nahr,hook,holds the bowl by the rim in this scene,proposal,history/three-feet.md

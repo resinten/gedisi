@@ -1,6 +1,6 @@
 import unittest
 
-from supper import rounds, shelf_rounds, wash_rounds
+from supper import choice_rounds, rounds, shelf_rounds, wash_rounds
 from vocabulary import vocabulary
 
 
@@ -78,3 +78,24 @@ class SupperTest(unittest.TestCase):
                 for word, target in (("ijar", clean), ("xolor", dry)):
                     self.assertEqual(replies[f"Var mi aen {word} penel."], target)
                     self.assertEqual(replies[f"Ha {word} penel?"], "Ia" if target == "A" else "Ke")
+
+    def test_follow_one_bowl(self):
+        answers = {(people, bowls): answer for scene, people, bowls, answer in choice_rounds()
+                   if scene == "Friend by B, you by A. You: Kia penel? Friend: Rol penel."}
+        self.assertEqual(answers, {
+            ("Stay put.", "Leave bowls."): "A Tu penel.",
+            ("Swap places.", "Leave bowls."): "A Rol penel.",
+            ("Stay put.", "Swap bowls."): "A Rol penel.",
+            ("Swap places.", "Swap bowls."): "A Tu penel.",
+        })
+
+    def test_selection_precedes_movement(self):
+        turns = list(choice_rounds())
+        self.assertEqual(len({turn[:3] for turn in turns}), 16)
+        for scene, people, bowls, answer in turns:
+            friend_by_a = scene.startswith("Friend by A")
+            this = scene.endswith("Friend: Tu penel.")
+            self.assertEqual(answer[0], "A" if friend_by_a == this else "B")
+            # Starting opposite one another reverses the call. One swap cancels that.
+            one_swap = (people == "Swap places.") != (bowls == "Swap bowls.")
+            self.assertEqual(answer[2:], "Tu penel." if this == one_swap else "Rol penel.")

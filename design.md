@@ -91,3 +91,7 @@ Point to a particular item and put its owner after it. **Penel mi.** My bowl. **
 ## Asking for a particular kind · trial
 
 Try one condition before the noun, after any count. **Ijar penel.** The bowl is clean. **Var mi aen ijar penel.** I want one clean bowl. Use **Ha kolal ti penel?** to ask a friend to wash it. The [shelf lesson](learning/turning-shelf.md) tries *ijar* (clean) and *xolor* (dry) with bowls and towels. Keep the ordinary spelling of *mi ijar* and give both vowels time. Read **j** as in *jam*, following [*Kajir!*](games/two-oar/calls.md).
+
+## Picking one out · trial
+
+When both people see the alternatives, try **Kia penel?** (Which bowl?) and replace *kia* with **tu** (this) or **rol** (that). Judge distance from the person speaking. In **Var mi rol penel** the choice comes before the noun. In **Ha xin mi rol?** the place comes last. Keep **Penel ko?** for ownership. Try [switching ends of the table](learning/which-bowl.md) before combining choice with counts or other descriptions.

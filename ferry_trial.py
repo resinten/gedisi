@@ -95,6 +95,16 @@ def request_boundary(pronoun: str, following: str) -> tuple[str, str, str]:
     return full, same, any_vowel
 
 
+def final_ul(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Notebook 20. Compare keeping l, losing it after u, or only in newly exposed ul."""
+    before = normalize("NFC", "".join(word))
+    after = final_i(word, include_longer=True)
+    # The diphthong eu is a single vowel, distinct from u. Ignore stress marks here.
+    plain = normalize("NFD", after).replace("\u0301", "")
+    shortened = after[:-1] if plain.endswith("ul") and not plain.endswith("eul") else after
+    return after, shortened, shortened if after != before else after
+
+
 if __name__ == "__main__":
     for history, result in compare().items():
         print(f"{history:16} {result}")
@@ -123,3 +133,7 @@ if __name__ == "__main__":
         for following in ("ijar", "aen", "xolor", "penel"):
             versions = request_boundary(pronoun, following)
             print(f"{pronoun + ' ' + following:11}{' / '.join(versions)}")
+    print("input      keep l / lose after u / lose only after i loss")
+    for word in (("tu", "li"), ("ro", "li"), ("sul",), ("te", "lul"),
+                 ("ko", "lu", "li"), ("ko", "lul")):
+        print(f"{'.'.join(word):11}{' / '.join(final_ul(word))}")

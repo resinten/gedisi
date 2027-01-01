@@ -1,6 +1,6 @@
 import unittest
 
-from ferry_trial import (FIRE, before_mi, compare, ending_orders, final_i, initial_kl,
+from ferry_trial import (FIRE, before_mi, compare, ending_orders, final_i, final_ul, initial_kl,
                          owner_boundary, request_boundary, stress_index)
 
 
@@ -128,3 +128,16 @@ class FerryTrial(unittest.TestCase):
         for pair in [("mi", "ia"), ("lir", "aen"), ("ti", "ijar penel")]:
             with self.assertRaises(ValueError):
                 request_boundary(*pair)
+
+    def test_final_ul_costs(self):
+        self.assertEqual(final_ul(("tu", "li")), ("tul", "tu", "tu"))
+        self.assertEqual(final_ul(("ro", "li")), ("rol",) * 3)
+        self.assertEqual(final_ul(("sul",)), ("sul", "su", "sul"))
+        self.assertEqual(final_ul(("te", "lul")), ("telul", "telu", "telul"))
+        self.assertEqual(final_ul(("ko", "lu", "li")), ("kolul", "kolu", "kolu"))
+        self.assertEqual(final_ul(("ko", "lul")), ("kolul", "kolu", "kolul"))
+
+    def test_final_ul_controls(self):
+        for word in [("tu", "lí"), ("leul",), ("lir",), ("ge", "di", "si"), ("tu",)]:
+            self.assertEqual(final_ul(word), ("".join(word),) * 3)
+        self.assertEqual(final_ul(("tu\u0301", "li")), ("túl", "tú", "tú"))

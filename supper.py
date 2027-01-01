@@ -1,4 +1,4 @@
-"""Notebooks 17–19. Practice at supper and the wash bench."""
+"""Notebooks 17–20. Practice at supper and the wash bench."""
 from argparse import ArgumentParser
 from itertools import permutations, product
 from random import shuffle
@@ -61,13 +61,37 @@ def shelf_rounds():
         yield scene, f"{ask} {wash} {you} {bowl}?", "wash"
 
 
+def choice_rounds():
+    """Remember the chosen bowl, then name it from the other speaker's new position."""
+    words = vocabulary()
+    bowl = words["table.bowl"]
+    question = f"{words['question.which'].capitalize()} {bowl}?"
+    labels = [f"{words[key].capitalize()} {bowl}" for key in ("choice.this", "choice.that")]
+    # Each pair lists the bowls in order from the friend's end to the learner's.
+    for start, choice, people_move, bowls_move in product(
+            ("AB", "BA"), (0, 1), (False, True), (False, True)):
+        chosen = start[choice]
+        after = start[::-1] if bowls_move else start
+        learner_end = 0 if people_move else 1
+        reply = labels[0] if after[learner_end] == chosen else labels[1]
+        scene = f"Friend by {start[0]}, you by {start[1]}. You: {question} Friend: {labels[choice]}."
+        people = "Swap places." if people_move else "Stay put."
+        bowls = "Swap bowls." if bowls_move else "Leave bowls."
+        yield scene, people, bowls, f"{chosen} {reply}."
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--wash", action="store_true", help="practice with borrowed bowls")
     modes.add_argument("--shelf", action="store_true", help="select, check or wash a bowl")
+    modes.add_argument("--which", action="store_true", help="follow a choice across the table")
     args = parser.parse_args()
-    if args.shelf:
+    if args.which:
+        print("A and B label bowls. Remember your friend's choice through both moves.")
+        print("Give its letter and name it from your new position, e.g. A Tu penel or B Rol penel.")
+        turns = list(choice_rounds())
+    elif args.shelf:
         print("Only the named bowl has each quality. Your friend points at A.")
         print("Choose A or B, answer Ia or Ke, or type wash if asked to do the job.")
         turns = list(shelf_rounds())

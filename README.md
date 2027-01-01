@@ -41,6 +41,7 @@ Try these with friends or use the solo practice commands.
 | [Who’s it for?](learning/pass-the-bowl.md) | `python supper.py` |
 | [Whose bowl?](learning/wash-basket.md) | `python supper.py --wash` |
 | [A clean bowl before we go](learning/turning-shelf.md) | `python supper.py --shelf` |
+| [Which bowl?](learning/which-bowl.md) | `python supper.py --which` |
 
 Both programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
 
