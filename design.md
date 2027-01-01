@@ -87,6 +87,23 @@ Use verb–subject–object order. Put ha first for a yes/no question, ke before
 
 Use light agglutination. For the first lessons allow at most one productive affix per word, favoring a suffix. The field card needs zero. If a form starts to repeat syllables like gar-ga-ra-rul, try separate words and read the whole line at normal speed. Keep poetic distinctions optional.
 
+## Optional gender · agreed
+
+Use the bare noun for anyone, even when you know their gender. Add **vir-** for masculine or **vo-** for feminine when the distinction matters. Write the result as one word. Use at most one prefix. Verbs, adjectives and possessives stay unchanged.
+
+| Bare noun | Masculine | Feminine |
+|---|---|---|
+| mena · person | virmena | vomena |
+| dil · friend | virdil | vodil |
+| pama · dog | virpama | vopama |
+| renzo · ruler | virenzo · king | vorenzo · queen |
+
+When **vir-** meets an initial **r**, write and say it once. **Vir + renzo → virenzo.** Keep the dictionary entry **renzo** and the name [Renzo](history/kept-place.md) intact. The rule applies only where the prefix meets the root.
+
+Try **Moken dil mi.** “My friend arrived.” If you want to specify a female friend, **Moken vodil mi.** Only the noun changes.
+
+Use these prefixes on people and animals. Leave personified spirits open for a story to explore. One possible history is that *vir* and *vo* were separate words that became closely attached to kin terms. That origin and a preference for bare *renzo* in official speech remain proposals.
+
 ## Joining in · trial
 
 Add **le** (leh) and a companion after the person acting. **Ha mobel mi le ti?** “Can I play with you?” leaves both of us in the game. **Ha tejem mi ti?** “Shall I take your place?” offers a substitution. Try [the same invitation at camp](learning/fifth-stool.md) with **tal** (go). Leave the use of *with* for tools open.

@@ -152,3 +152,5 @@ vessel.boat,kalen,KAH-lehn,boat,the vessel making the crossing,trial,history/ear
 motion.leave,xulen,SHOO-lehn,leave,move away from the landing,trial,history/early-boat.md
 clothing.cloak,teras,TEH-rahs,cloak,outer garment borrowed at camp,trial,history/early-boat.md
 motion.return_item,talen,TAH-lehn,bring back,return an item to a place without specifying its recipient,field,learning/return.md
+person.general,mena,MEH-nah,person,a person named as a noun rather than the indefinite seating question,trial,design.md
+person.friend,dil,deel,friend,a friend can play on either side,trial,games/two-oar/calls.md
