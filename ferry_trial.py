@@ -19,11 +19,12 @@ def stress_index(word: tuple[str, ...]) -> int:
     return marked[0] if marked else 0
 
 
-def final_i(word: tuple[str, ...]) -> str:
-    """One application of notebook 01 within one stress domain."""
+def final_i(word: tuple[str, ...], *, include_longer: bool = False) -> str:
+    """Notebook 01. Notebook 17 optionally removes the two-syllable upper bound."""
     stress = stress_index(word)
     surface = normalize("NFC", "".join(word))
-    if len(word) == 2 and stress == 0 and word[-1].endswith(("li", "ri")):
+    eligible = len(word) == 2 or (include_longer and len(word) > 2)
+    if eligible and stress == 0 and word[-1].endswith(("li", "ri")):
         return surface[:-1]
     return surface
 
@@ -85,3 +86,7 @@ if __name__ == "__main__":
     for stem in ("pim", "xom", "var", "mimos"):
         full, short = before_mi(stem)
         print(f"{stem + ' mi':10}{full} / {short}")
+    print("input     two syllables only / two or more")
+    for word in (("pe", "ne", "li"), ("ko", "lu", "li"),
+                 ("me", "wi", "ri"), ("ke", "wi", "ri")):
+        print(f"{'.'.join(word):10}{final_i(word)} / {final_i(word, include_longer=True)}")

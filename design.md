@@ -80,4 +80,6 @@ Retain the Take 2 order aen, kir, mir, mila and the place words dor, sul, bel. F
 
 ## Intended use · trial
 
-Use **do** (doh) between an item and its intended activity. *Kora do Kir Peyam* means tiles for Two Oar. This extends the earlier directional and purpose marker to nouns. Leave beneficiaries, duration and price open. The game label uses the bare noun generically.
+Use **do** (doh) between an item and its intended activity. *Kora do Kir Peyam* means tiles for Two Oar. This extends the earlier directional and purpose marker to nouns. The game label uses the bare noun generically.
+
+Try [the supper exchange](learning/pass-the-bowl.md) for a person after **do**. On its own, *Penel do Brian* labels a bowl for Brian. In *Pas mi penel do Brian*, Brian takes the bowl from me. Use two lines to name different people. In either question replace the missing person with **ko** (who) and leave off *ha*. Keep the personal reading of the label local to this trial. Duration and price remain open.

@@ -122,6 +122,10 @@ Notebook 15 distinguishes the bench the cook takes home from the places the boat
 
 Notebook 16 follows the last hand ashore. Try [May I sit here?](../learning/one-chair.md) to tell an empty seat from one you can take, then change ends of the table and ask about the same seat again.
 
+## [The name that travels](second-bowl.md)
+
+Notebook 17 follows a bowl from the supper house to the sail loft. Try [Who’s it for?](../learning/pass-the-bowl.md) to distinguish a diner from a runner. Test a wider vowel-loss rule against the bowl, spoon, bench and knife.
+
 ## Next open thread
 
-The cook has counted spoons. One guest has saved a seat, another wants an extra bowl. How do you ask “Who is it for?” and distinguish the person who gets the bowl from the person fetching it? Check Take 2 *ko*, the two uses of *do* and the earlier blanket handoff. Try a three-person supper exchange and add the useful senses to the dictionary.
+The dishes come back to the wrong camp. How do you ask “Whose bowl is this?” when the person who ate from it borrowed it? Check Take 2 possession, the game calls *miva* and *tiva* and the blanket loan. Try three friends with one named owner, a different diner and someone doing the washing. Keep ownership separate from the two supper questions.

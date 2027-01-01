@@ -1,20 +1,8 @@
 """Notebooks 15 and 16. Seating drills for one player or a reader and a friend."""
 import argparse
-import csv
-from pathlib import Path
 from random import shuffle
 
-
-def vocabulary():
-    path = Path(__file__).parent / "lexicon" / "entries.csv"
-    forms = {}
-    with path.open(encoding="utf-8", newline="") as source:
-        for row in csv.DictReader(source):
-            key = row["sense_id"]
-            if key in forms:
-                raise ValueError(f"Duplicate sense ID: {key}")
-            forms[key] = row["form"]
-    return forms
+from vocabulary import vocabulary
 
 
 def ask(words, *senses):

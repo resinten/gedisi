@@ -23,3 +23,13 @@ handling.hold,xom,shohm,hold,physical support without a claim to ownership,field
 seating.reserve,xom,shohm,save a seat,keep a place for someone who is absent,proposal,history/basket.md
 container.basket,pazos,PAH-zohss,basket,its presence alone cannot establish a reservation,proposal,history/basket.md
 shelter.tent,ro,roh,tent,keep distinct from rol meaning there,field,learning/field-card.md
+question.who,ko,koh,who,replace the unknown person in place,proposal,history/second-bowl.md
+relation.intended,do,doh,for a person,labels the intended user before any handoff,proposal,history/second-bowl.md
+relation.recipient,do,doh,to a person,after pas names the next pair of hands,field,learning/return.md
+relation.purpose,do,doh,for an activity,names the intended use of an item,trial,design.md
+transfer.hand,pas,pahs,hand over,does not establish who will use the item,field,learning/return.md
+table.bowl,penel,PEH-nehl,bowl,the vessel even when empty,proposal,history/second-bowl.md
+table.spoon,kolul,KOH-lool,spoon,the utensil even when marking a seat,proposal,history/second-bowl.md
+meal.supper,mosal,MOH-sahl,supper,the meal rather than the food in one portion,proposal,history/second-bowl.md
+food.stew,ponum,POH-noom,stew,contents of the bowl in this story,proposal,history/second-bowl.md
+courtesy.thanks,tapa,TAH-pah,thanks,gratitude alone leaves the price unchanged,field,learning/field-card.md

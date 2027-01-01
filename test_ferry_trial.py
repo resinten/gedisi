@@ -95,3 +95,13 @@ class FerryTrial(unittest.TestCase):
         self.assertEqual(final_i(("tu", "li")), "tul")
         self.assertEqual(final_i(("tu",)), "tu")
         self.assertEqual(final_i(("rol",)), "rol")
+
+    def test_supper_length_trial(self):
+        # Both rules treat the bench and knife alike despite the different targets.
+        for word, short in [(("pe", "ne", "li"), "penel"), (("ko", "lu", "li"), "kolul"),
+                            (("me", "wi", "ri"), "mewir"), (("ke", "wi", "ri"), "kewir")]:
+            self.assertEqual(final_i(word), short + "i")
+            self.assertEqual(final_i(word, include_longer=True), short)
+        for word in [("li",), ("li", "ri"), ("pe", "né", "li"), ("pe", "ne", "lí"),
+                     ("ge", "di", "si"), ("mi", "la"), ("lir",)]:
+            self.assertEqual(final_i(word, include_longer=True), final_i(word))
