@@ -1,7 +1,7 @@
 import unittest
 
 from ferry_trial import (FIRE, before_mi, compare, ending_orders, final_i, initial_kl,
-                         stress_index)
+                         owner_boundary, stress_index)
 
 
 class FerryTrial(unittest.TestCase):
@@ -105,3 +105,13 @@ class FerryTrial(unittest.TestCase):
         for word in [("li",), ("li", "ri"), ("pe", "né", "li"), ("pe", "ne", "lí"),
                      ("ge", "di", "si"), ("mi", "la"), ("lir",)]:
             self.assertEqual(final_i(word, include_longer=True), final_i(word))
+
+    def test_owner_boundary(self):
+        self.assertEqual(owner_boundary(("pe", "ne", "li"), "mi"), ("penel mi", "penelimi"))
+        self.assertEqual(owner_boundary(("ko", "lu", "li"), "ti"), ("kolul ti", "koluliti"))
+        for noun in [("mi", "mon"), ("pe", "nel"), ("ko", "lul"), ("pe", "ne", "lí")]:
+            for owner in ("mi", "ti"):
+                separate, joined = owner_boundary(noun, owner)
+                self.assertEqual(separate.replace(" ", ""), joined)
+        with self.assertRaises(ValueError):
+            owner_boundary(("pe", "nel"), "miva")

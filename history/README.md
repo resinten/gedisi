@@ -126,6 +126,10 @@ Notebook 16 follows the last hand ashore. Try [May I sit here?](../learning/one-
 
 Notebook 17 follows a bowl from the supper house to the sail loft. Try [Who’s it for?](../learning/pass-the-bowl.md) to distinguish a diner from a runner. Test a wider vowel-loss rule against the bowl, spoon, bench and knife.
 
+## [The bowl that went twice across](wash-basket.md)
+
+Notebook 18 follows a borrowed bowl into the wrong basket. Try [Whose bowl?](../learning/wash-basket.md) to name its owner, diner and washer. Compare vowel loss with and without a word boundary before *mi* and *ti*.
+
 ## Next open thread
 
-The dishes come back to the wrong camp. How do you ask “Whose bowl is this?” when the person who ate from it borrowed it? Check Take 2 possession, the game calls *miva* and *tiva* and the blanket loan. Try three friends with one named owner, a different diner and someone doing the washing. Keep ownership separate from the two supper questions.
+The tide turns before the washing is done. A crew member asks for a clean bowl. The helper starts washing a dirty one while a clean one sits on the shelf. Check Take 2 for “clean” and “wash,” then try requesting a state versus asking for an action. Give friends a way to correct the misunderstanding with a bowl and a towel.

@@ -29,6 +29,14 @@ def final_i(word: tuple[str, ...], *, include_longer: bool = False) -> str:
     return surface
 
 
+def owner_boundary(noun: tuple[str, ...], owner: str) -> tuple[str, str]:
+    """Notebook 18. Compare independent and joined stress groups under wider loss."""
+    if owner not in ("mi", "ti"):
+        raise ValueError("Use mi or ti in the owner trial.")
+    separate = final_i(noun, include_longer=True) + " " + owner
+    return separate, final_i(noun + (owner,), include_longer=True)
+
+
 def compare():
     """Keep the unchanged short-root account separate from both rule orders."""
     return {
@@ -90,3 +98,8 @@ if __name__ == "__main__":
     for word in (("pe", "ne", "li"), ("ko", "lu", "li"),
                  ("me", "wi", "ri"), ("ke", "wi", "ri")):
         print(f"{'.'.join(word):10}{final_i(word)} / {final_i(word, include_longer=True)}")
+    print("input         separate / joined before loss")
+    for noun, owner in [(("pe", "ne", "li"), "mi"), (("ko", "lu", "li"), "ti"),
+                        (("mi", "mon"), "mi")]:
+        separate, joined = owner_boundary(noun, owner)
+        print(f"{'.'.join(noun)} + {owner}  {separate} / {joined}")

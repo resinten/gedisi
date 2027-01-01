@@ -33,3 +33,8 @@ table.spoon,kolul,KOH-lool,spoon,the utensil even when marking a seat,proposal,h
 meal.supper,mosal,MOH-sahl,supper,the meal rather than the food in one portion,proposal,history/second-bowl.md
 food.stew,ponum,POH-noom,stew,contents of the bowl in this story,proposal,history/second-bowl.md
 courtesy.thanks,tapa,TAH-pah,thanks,gratitude alone leaves the price unchanged,field,learning/field-card.md
+claim.mine,miva,MEE-vah,mine,standalone claim when the item is clear,trial,games/two-oar/calls.md
+claim.yours,tiva,TEE-vah,yours,standalone reply identifying the listener's item,trial,games/two-oar/calls.md
+duty.my_turn,miva,MEE-vah,my turn,accept a task when the work is clear,proposal,history/third-bundle.md
+cleaning.wash,kolal,KOH-lahl,wash,action on dishes with no claim about the result,proposal,history/wash-basket.md
+bedding.blanket,mimon,MEE-mon,blanket,the item that comes back after a loan,field,learning/return.md

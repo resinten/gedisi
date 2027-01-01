@@ -33,7 +33,7 @@ All three inputs denote the same quantity. The converter covers whole numbers fr
 
 ## A first dictionary
 
-Try [Three chairs](learning/three-chairs.md) with a friend or run `python three_chairs.py` for solo practice. Then try [Who’s it for?](learning/pass-the-bowl.md) with three friends or run `python supper.py`. Both drills use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
+Try [Three chairs](learning/three-chairs.md) with a friend or run `python three_chairs.py` for solo practice. Then try [Who’s it for?](learning/pass-the-bowl.md) with three friends or run `python supper.py`. After supper, try [Whose bowl?](learning/wash-basket.md) or run `python supper.py --wash`. Both programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
 
 Keep the ID if a spelling changes. Add a row when a new sense needs its own example or contrast. The source column gives a path from the repository root. *Protected* marks a fixed form, *field* an existing teaching use, *trial* an audition in context and *proposal* a suggested sense. Only protected forms are locked. These labels record design decisions, with no claim of independent speaker testing.
 

@@ -1,6 +1,6 @@
 import unittest
 
-from supper import rounds
+from supper import rounds, wash_rounds
 from vocabulary import vocabulary
 
 
@@ -38,3 +38,21 @@ class SupperTest(unittest.TestCase):
         forms = vocabulary()
         self.assertEqual({forms["relation." + role] for role in
                           ("intended", "recipient", "purpose")}, {"do"})
+
+    def test_borrowed_bowl(self):
+        answers = {(scene, question): answer for scene, question, answer in wash_rounds()}
+        self.assertEqual(len(answers), 36)
+        for washer, reply in (("friend", "Kolal ti penel."), ("you", "Kolal mi penel.")):
+            scene = f"Owner = Brian, diner = you, washer = {washer}."
+            self.assertEqual(answers[scene, "Penel ko?"], "Penel Brian.")
+            self.assertEqual(answers[scene, "Penel do ko?"], "Penel do mi.")
+            self.assertEqual(answers[scene, "Kolal ko penel?"], reply)
+
+    def test_swap_owner_and_diner(self):
+        answers = {(scene, question): answer for scene, question, answer in wash_rounds()}
+        for owner, diner, mine, meal in (("you", "friend", "mi", "ti"),
+                                         ("friend", "you", "ti", "mi")):
+            scene = f"Owner = {owner}, diner = {diner}, washer = Brian."
+            self.assertEqual(answers[scene, "Penel ko?"], f"Penel {mine}.")
+            self.assertEqual(answers[scene, "Penel do ko?"], f"Penel do {meal}.")
+            self.assertEqual(answers[scene, "Kolal ko penel?"], "Kolal Brian penel.")
