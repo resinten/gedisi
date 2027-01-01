@@ -2,9 +2,9 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
-                         kl_repairs, medial_i, n_before_ni, needle_orders, or_orders, owner_boundary,
-                         p_orders, pl_orders, pl_repairs, r_before_t, request_boundary, route_orders,
-                         stress_index, voicing_options, voicing_trial, xer_boundary)
+                         kl_repairs, landing_i, medial_i, n_before_ni, needle_orders, or_orders,
+                         owner_boundary, p_orders, pl_orders, pl_repairs, r_before_t,
+                         request_boundary, route_orders, stress_index, voicing_options, voicing_trial, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -426,3 +426,19 @@ class FerryTrial(unittest.TestCase):
         for stem in ("pim", "pilim", "klim", "pl", "pleum", "plia"):
             with self.subTest(stem=stem), self.assertRaises(ValueError):
                 pl_repairs(stem)
+
+    def test_weak_syllable_and_citation_ending_can_agree(self):
+        self.assertEqual(landing_i(("ka", "le", "ni"), citation_i=True),
+                         ("kaleni", "kalen", "kalen"))
+        self.assertEqual(landing_i(("te", "ra", "si"), citation_i=True),
+                         ("terasi", "teras", "teras"))
+
+    def test_citation_is_independent_of_spelling_and_stress(self):
+        self.assertEqual(landing_i(("mu", "ni"), citation_i=True), ("muni", "muni", "mun"))
+        self.assertEqual(landing_i(("ge", "di", "si")), ("gedisi", "gedis", "gedisi"))
+        self.assertEqual(landing_i(("te", "ra", "si")), ("terasi", "teras", "terasi"))
+        self.assertEqual(landing_i(("te", "ra\u0301", "si")), ("terási",) * 3)
+        for word in (("pa", "si"), ("li", "ri"), ("lir", "ma", "li"), ("ka", "le", "ní")):
+            self.assertEqual(landing_i(word), ("".join(word),) * 3)
+        with self.assertRaises(ValueError):
+            landing_i(("ka", "len"), citation_i=True)

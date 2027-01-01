@@ -41,6 +41,7 @@ Try these with friends or use the solo practice commands.
 
 | Lesson | Practice |
 |---|---|
+| [Before the bell](learning/early-boat.md) | `python early_boat.py` |
 | [It broke](learning/broken-needle.md) | `python broken_needle.py` |
 | [What should I call you?](learning/names.md) | `python names.py` |
 | [May I take it?](learning/pickup.md) | `python gate.py --pickup` |

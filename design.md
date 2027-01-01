@@ -180,3 +180,7 @@ In [the bread stall lesson](learning/pace.md), **Uyus luma!** asks the speaker t
 ## Reporting a break · trial
 
 In [It broke](learning/broken-needle.md), **Pilim ku.** reports that the needle broke. **Pilim mi ku.** says I broke it. Try both frames with *pilim* only. For a tool, **Ha arul ku?** asks whether it works for the job at hand. After returning both pieces ask **Ha koyis mi aen ku?** separately to check whether a replacement is due.
+
+## Before, at and after · trial
+
+Put the time last, like *tu kewar* “now.” In [Before the bell](learning/early-boat.md) try **tejo** before, **in** at and **pilam** after. **Tejo levas** means before the bell. **Tejo xulen kalen** means before the boat leaves. Keep verb–subject order inside the event. **In xir** gives a place and **in memir** gives a time. Use separate short replies for the two while learning. The exchange tells us whether we’re planning a trip or reporting it.

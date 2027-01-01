@@ -45,6 +45,18 @@ def final_si(word: tuple[str, ...]) -> tuple[str, str, str]:
     return full, full[:-1], full[:-1] if rounded else full
 
 
+def landing_i(word: tuple[str, ...], *, citation_i: bool = False) -> tuple[str, str, str]:
+    """Notebook 40. Keep i, lose it after n/s in a weak third syllable,
+    or remove only an explicitly supplied citation ending.
+    """
+    stress = stress_index(word)
+    full = normalize("NFC", "".join(word))
+    if citation_i and not full.endswith("i"):
+        raise ValueError("Mark a citation i only on a word ending in plain i.")
+    weak = len(word) == 3 and stress == 0 and word[-1] in ("ni", "si")
+    return full, full[:-1] if weak else full, full[:-1] if citation_i else full
+
+
 def glide_trial(word: tuple[str, ...]) -> tuple[str, str, str]:
     """Notebook 31. Try inserting a glide at an explicit syllable break.
 
@@ -479,3 +491,9 @@ if __name__ == "__main__":
     print("input        drop l / echo vowel / insert i / insert e")
     for stem in ("plim", "plam", "plor", "plir", "plan", "plin"):
         print(f"{stem:13}{' / '.join(pl_repairs(stem))}")
+    print("input        keep / weak third ni or si / remove marked citation i")
+    for word, marked in ((("ka", "le", "ni"), True), (("te", "ra", "si"), True),
+                         (("mi", "mo", "ni"), True), (("mu", "ni"), True),
+                         (("pa", "si"), False), (("ge", "di", "si"), False)):
+        label = ".".join(word) + (" +" if marked else "")
+        print(f"{label:13}{' / '.join(landing_i(word, citation_i=marked))}")

@@ -214,6 +214,10 @@ Notebook 38 follows the baker’s needle from his hat to the blanket and back. T
 
 Notebook 39 takes a broken needle back to the loft. In [It broke](../learning/broken-needle.md) name a cause only when you know it. Compare the original, a usable spare and an agreed replacement. Check which of four changes to *plim* would make a broken needle sound cold.
 
+## [The early boat](early-boat.md)
+
+Notebook 40 tries putting errands ahead of a wooden fish or behind its tail. In [Before the bell](../learning/early-boat.md) make one promise and retell the trip against three different signals. Compare loss of a weak final vowel with leaving off a citation ending.
+
 ## Next open thread
 
-The spare is due back at dusk. The last boat is early. Can friends distinguish “before the boat leaves” from “when the boat leaves” and “after it leaves”? Start with one useful way to set a return time at camp. Try the same promise with a borrowed cloak and a meeting at the faire gate. Keep the time of the promise separate from the time somebody actually arrives.
+The daughter has the needle until her mother comes back. Can friends distinguish “wait here until the bell” from “come here at the bell”? Try *kemel* and *tes* with one stopping point. Change the ringing time, let the mother arrive early, and check whether anyone actually promised to stay. Give a friend at Sea Gate a short way to ask how long to wait.

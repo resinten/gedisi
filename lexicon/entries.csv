@@ -143,3 +143,12 @@ change.break,pilim,PEE-leem,break or snap,the thing that broke follows the verb 
 action.break,pilim,PEE-leem,break something,the person who caused the break comes before the object and intent stays open,trial,history/two-pieces.md
 ability.tool,arul,AH-rool,work for this task,judge a tool against the particular job in view,proposal,history/two-pieces.md
 condition.cold,pim,peem,be cold,physical cold in a person or object,field,learning/cold.md
+time.before,tejo,TEH-zhoh,before,earlier than the named event or time,proposal,history/early-boat.md
+time.at,in,een,at or when,within the named time or as the named event happens,proposal,history/early-boat.md
+time.after,pilam,PEE-lahm,after,later than the named event or time,proposal,history/early-boat.md
+time.dusk,memir,MEH-meer,dusk,the fading light around sunset,trial,history/early-boat.md
+time.bell,levas,LEH-vahs,bell signal,one agreed ringing as a time cue,proposal,history/early-boat.md
+vessel.boat,kalen,KAH-lehn,boat,the vessel making the crossing,trial,history/early-boat.md
+motion.leave,xulen,SHOO-lehn,leave,move away from the landing,trial,history/early-boat.md
+clothing.cloak,teras,TEH-rahs,cloak,outer garment borrowed at camp,trial,history/early-boat.md
+motion.return_item,talen,TAH-lehn,bring back,return an item to a place without specifying its recipient,field,learning/return.md
