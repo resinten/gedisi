@@ -1,7 +1,8 @@
 import unittest
 
-from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul, initial_kl,
-                         initial_kr, owner_boundary, request_boundary, stress_index)
+from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul,
+                         front_vowel_loss, initial_kl, initial_kr, owner_boundary,
+                         request_boundary, stress_index)
 
 
 class FerryTrial(unittest.TestCase):
@@ -162,3 +163,21 @@ class FerryTrial(unittest.TestCase):
         for stem in ("kr", "klis", "krael", "kemel"):
             with self.assertRaises(ValueError):
                 initial_kr(stem)
+
+    def test_gate_names_and_landing_fire(self):
+        sea = ("li", "ri")
+        self.assertEqual(front_vowel_loss(sea), "lir")
+        self.assertEqual(front_vowel_loss(FIRE), "mali")
+        self.assertEqual(front_vowel_loss(sea) + front_vowel_loss(FIRE), "lirmali")
+        self.assertEqual(front_vowel_loss(sea + FIRE), "lirimali")
+        self.assertEqual(compare()["loss first"], "lirmal")
+
+    def test_front_vowel_costs(self):
+        for word, expected in [(("me", "ri"), "mer"), (("di", "li"), "dil"),
+                               (("ta", "li"), "tali"), (("me", "li"), "mel"),
+                               (("xe", "ri"), "xer"), (("ro", "li"), "roli")]:
+            self.assertEqual(front_vowel_loss(word), expected)
+        for word in [("me", "lí"), ("mi", "la"), ("ge", "di", "si"), ("mae", "li"),
+                     ("moe", "li"), ("mie", "ri"), ("meu", "li"), ("mia", "li")]:
+            self.assertEqual(front_vowel_loss(word), "".join(word))
+        self.assertEqual(front_vowel_loss(("me\u0301", "li")), "mél")

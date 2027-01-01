@@ -44,6 +44,7 @@ Try these with friends or use the solo practice commands.
 | [Which bowl?](learning/which-bowl.md) | `python supper.py --which` |
 | [Where’s the bowl?](learning/where.md) | `python supper.py --where` |
 | [Shall we go?](learning/gate.md) | `python gate.py` |
+| [Come here!](learning/two-gates.md) | `python gate.py --meet` |
 
 These programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
 

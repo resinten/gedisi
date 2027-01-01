@@ -42,7 +42,7 @@ desire.want,var,vahr,want,names a desired item and leaves the method open,field,
 condition.clean,ijar,EE-jahr,be clean,physical condition of dishes or cloth independent of washing history,proposal,history/turning-shelf.md
 condition.dry,xolor,SHOH-lohr,be dry,can still be dirty,proposal,history/turning-shelf.md
 cloth.towel,xusem,SHOO-sehm,towel,cloth for drying at the wash bench,proposal,history/turning-shelf.md
-question.which,kia,KYE-uh,which,before a named item among visible alternatives,proposal,history/three-feet.md
+question.which,kia,KYE-uh,which,before a noun when both know the alternatives,proposal,history/three-feet.md
 choice.this,tu,too,this,before a noun for the nearer item from the speaker's position,proposal,history/three-feet.md
 choice.that,rol,rohl,that,before a noun for the farther item from the speaker's position,proposal,history/three-feet.md
 comparison.same,xus,shooss,same,compare the feature or object named after it,field,learning/return.md
@@ -64,3 +64,8 @@ time.moment,kewar,KEH-wahr,moment,a short interval of unspecified length,proposa
 time.now,tu kewar,too KEH-wahr,now,this moment relative to the speaker,proposal,history/last-hand.md
 waypoint.gate,xir,sheer,gate,opening used as a meeting place,proposal,history/last-hand.md
 perception.see,mel,mehl,see,visual perception of the named thing,field,learning/field-card.md
+motion.come,tes,tehss,come,toward the meeting place understood in this exchange,proposal,history/two-gates.md
+motion.arrive,moken,MOH-kehn,arrive,report reaching the place rather than setting out,proposal,history/two-gates.md
+water.sea,lir,leer,sea,the sea as a landmark in the gate name,protected,design.md
+hearth.fire,mali,MAH-lee,fire,a fire with no particular duty attached,field,learning/field-card.md
+navigation.landing_fire,lirmali,LEER-mah-lee,landing fire,kept visible for someone on the water,proposal,history/second-fire.md

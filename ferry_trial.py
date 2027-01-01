@@ -29,6 +29,16 @@ def final_i(word: tuple[str, ...], *, include_longer: bool = False) -> str:
     return surface
 
 
+def front_vowel_loss(word: tuple[str, ...]) -> str:
+    """Notebook 23. Restrict the original two-syllable trial to simple e or i."""
+    candidate = final_i(word)
+    first = normalize("NFD", word[0])
+    vowels = "".join(char for char in first if char in "aeiou")
+    if vowels in ("e", "i"):
+        return candidate
+    return normalize("NFC", "".join(word))
+
+
 def owner_boundary(noun: tuple[str, ...], owner: str) -> tuple[str, str]:
     """Notebook 18. Compare independent and joined stress groups under wider loss."""
     if owner not in ("mi", "ti"):
@@ -166,3 +176,8 @@ if __name__ == "__main__":
     print("stem      drop k / drop r / copy vowel")
     for stem in ("krimel", "krim", "kris", "krigum", "kril"):
         print(f"{stem:10}{' / '.join(initial_kr(stem))}")
+    print("input        original loss / only after stressed e or i")
+    for word in (SEA, ("me", "ri"), ("di", "li"), FIRE, ("ta", "li"), ("me", "li"),
+                 ("xe", "ri"), ("ro", "li"), SEA + FIRE):
+        print(f"{'.'.join(word):12} {final_i(word)} / {front_vowel_loss(word)}")
+    print("loss before joining:", front_vowel_loss(SEA) + front_vowel_loss(FIRE))

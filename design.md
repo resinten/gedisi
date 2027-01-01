@@ -103,3 +103,7 @@ When both people see the alternatives, try **Kia penel?** (Which bowl?) and repl
 ## Deciding together · trial
 
 At a decision point **Ha tal ni?** asks “Shall we go?” Compare **Ha tal ti?** “Are you going?” Use **xe** with inclusive **ni** to propose a shared action, as in **Xe kemel ni!** “Let’s wait!” Leave off *xe* for a report, **Kemel ni.** “We’re waiting.” A bare **Kemel!** tells the listener to wait. Try **tu kewar** (“this moment”) at the end for explicit “now.” See [the faire gate](learning/gate.md).
+
+## Coming to meet someone · trial
+
+**Tes tu!** “Come here!” sets a meeting place. In a direct reply **Tes mi.** “I’m coming” keeps that place even as the speaker changes. **Tal mi.** leaves the destination open. **Moken mi.** reports arrival. In [the two-gate game](learning/two-gates.md), **Kia xir?** asks which of two familiar gates even when neither is visible. Use **in** to name the meeting place. Leave directions to unfamiliar destinations open.

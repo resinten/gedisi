@@ -146,6 +146,10 @@ Notebook 21 follows the last supper bag aboard. Try [Where’s the bowl?](../lea
 
 Notebook 22 follows the supper bag’s carrier back to the firewood pegs. Try [Shall we go?](../learning/gate.md) to ask about a friend’s plans and suggest waiting together. Compare three possible histories for the opening sounds of *kemel*.
 
+## [The gate that stayed put](two-gates.md)
+
+Notebook 23 follows a call across the winter market. Try [Come here!](../learning/two-gates.md) to change speakers without changing the meeting place. Test a narrower vowel-loss rule against *lir*, *mali* and the older problem of *lirmali*.
+
 ## Next open thread
 
-Two friends at the gate agree to wait. Their missing friend is at a different gate. Give them a short way to say “Come here” and “I’m coming” that survives a change of speaker. Check Take 2 *tes* and *tal*, the seating calls *tu* and *rol* and the named meeting place *in xir*. Try the exchange from opposite ends of camp, then have the caller move before the reply.
+The friends have found one another, but the path through Sea Gate is under water. A visitor asks how to reach Fire Gate. Check Take 2 *tali* (route), *do* (to) and the left and right calls from Two Oar. Try giving directions from opposite sides of a fork. Keep the walker’s left distinct from the guide’s, and a destination distinct from a meeting place.
