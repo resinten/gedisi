@@ -166,6 +166,10 @@ Notebook 26 follows a visitor carrying scales between the gates. Try [Do you kno
 
 Notebook 27 follows a runner down to the boat and back. Try [Will you tell Brian?](../learning/relay.md) to keep the buyer’s reply separate from the sender’s message. Test whether joining *xer* to a verb before vowel loss changes the predicted forms of “tell” and “show.”
 
+## [The dry post](dry-post.md)
+
+Notebook 28 follows two loads down a beach as the tide turns. Try [Bring the bag here!](../learning/loads.md) to change the destination of one load while the other stays bound for its post. Compare losing *r* before *t* on either side of final vowel loss.
+
 ## Next open thread
 
-Meren needs the fleeces brought down from Fire Gate before the tender leaves. She sends the boy uphill and then walks along the beach to meet the receding water. Where should he bring them? Compare Take 2 *xer tes* “bring,” *xer tal* “send” and *xom* “carry” against [the meeting place](two-gates.md). Try moving a bag between two landmarks while the caller changes position. Keep the destination and the handoff separate.
+On the next crossing the visitor weighs a fleece twice, once straight off the tender and once after a day under the eaves. Meren asks how much water she bought. Compare Take 2 *pedul* “wet,” *pelu* “heavy” and *polen* “weigh” with [*xolor* “dry”](turning-shelf.md). Try a wet scrap of cloth and a dry blanket at camp. Can a friend ask for the dry one even when it’s heavier?

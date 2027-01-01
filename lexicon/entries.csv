@@ -72,7 +72,7 @@ navigation.landing_fire,lirmali,LEER-mah-lee,landing fire,kept visible for someo
 travel.route,tali,TAH-lee,route,chosen course to a destination even if more than one road would work,proposal,history/tide-road.md
 travel.road,tale,TAH-leh,road,the physical way independent of the route chosen,proposal,history/tide-road.md
 water.river,tale,TAH-leh,river,water flowing through a channel,proposal,history/tide-road.md
-relation.destination,do,doh,to a destination,after tal or tali with a place as the goal,proposal,history/tide-road.md
+relation.destination,do,doh,to a destination,marks the goal of travel or dispatch before a place,proposal,history/tide-road.md
 side.left,tibi,TEE-bee,left side,own left hand in the game,trial,games/two-oar/calls.md
 side.right,rekam,REH-kahm,right side,own right hand in the game,trial,games/two-oar/calls.md
 direction.left,tibi,TEE-bee,take the left branch,walker facing into the fork,proposal,history/tide-road.md
@@ -91,3 +91,6 @@ material.wool,kirun,KEE-roon,wool,fleece as cargo before it becomes cloth,propos
 speech.inform,xer pespa,sher PEHS-pah,tell someone,pass on a fact to a named listener without assuming a reply,proposal,history/return-word.md
 speech.ask,kugil,KOO-geel,ask,put a question to someone,proposal,history/return-word.md
 speech.reply,kugilen,KOO-gee-lehn,reply,give an answer that may still be mistaken,proposal,history/return-word.md
+motion.bring,xer tes,sher tehss,bring,move the named load toward the agreed meeting place,proposal,history/dry-post.md
+motion.send,xer tal,sher tahl,send,arrange for the load to go without specifying who carries it,proposal,history/dry-post.md
+handling.carry,xom,shohm,carry,support a load while moving without implying arrival or handoff,proposal,history/dry-post.md

@@ -1,6 +1,6 @@
 import unittest
 
-from gate import crossing_rounds, fork_rounds, meeting_rounds, rounds, spoken, witness_rounds
+from gate import crossing_rounds, fork_rounds, load_rounds, meeting_rounds, rounds, spoken, witness_rounds
 
 
 class GateTest(unittest.TestCase):
@@ -151,3 +151,40 @@ class GateTest(unittest.TestCase):
             matching = [a for q, a in answers.items() if q.startswith(f'Sea Gate: "{report}"')
                         and q.endswith("According to Sea Gate: Did the cart get through?")]
             self.assertEqual(matching, [expected])
+
+    def test_load_calls(self):
+        turns = list(load_rounds())
+        answers = dict(turns)
+        self.assertEqual(len(answers), len(turns))
+        self.assertEqual(len(turns), 32)
+        self.assertEqual(answers["Say: Bring the wool here!"], "Xer tes kirun tu!")
+        self.assertEqual(answers["Say: I'm carrying the bag."], "Xom mi mahar.")
+        self.assertEqual(answers["Say: Send the bag to Sea Gate!"], "Xer tal mahar do Lir Xir!")
+
+    def test_only_the_named_load_moves(self):
+        answers = dict(load_rounds())
+        for first, second, old, new in (("Sea", "Fire", "Lir", "Mali"),
+                                        ("Fire", "Sea", "Mali", "Lir")):
+            start = f"Meren at {first} Gate: Xer tes kirun tu! Meren walks to {second} Gate. "
+            wool = " Destination for the wool?"
+            bag = " Destination for the bag?"
+            original = f"Do {old} Xir."
+            self.assertEqual(answers[start + "No new call." + wool], original)
+            self.assertEqual(answers[start + "There: Xer tes kirun tu!" + wool], f"Do {new} Xir.")
+            unknown = "Later, from an unknown gate: "
+            self.assertEqual(answers[start + unknown + "Xer tes kirun tu!" + wool], "Kia xir?")
+            for call, expected in (("There: Xer tes mahar tu!", f"Do {new} Xir."),
+                                   (f"There: Xer tal mahar do {old} Xir!", original),
+                                   (unknown + "Xer tes mahar tu!", "Kia xir?")):
+                self.assertEqual(answers[start + call + wool], original)
+                self.assertEqual(answers[start + call + bag], expected)
+
+    def test_arrival_and_recipient(self):
+        answers = dict(load_rounds())
+        for item, noun in (("bag", "mahar"), ("wool", "kirun")):
+            start = f"You reached the post with the {item}. "
+            question = f" Meren: Ha pas ti {noun} do mi?"
+            for event in ("You still hold it.", "You handed it to Brian."):
+                self.assertEqual(answers[start + event + question], f"Ke pas mi {noun} do ti.")
+            self.assertEqual(answers[start + "You handed it to Meren." + question],
+                             f"Pas mi {noun} do ti.")

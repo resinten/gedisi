@@ -81,6 +81,18 @@ def xer_boundary(verb: tuple[str, ...]) -> tuple[str, str]:
     return "xer " + reduce(verb), reduce(("xer",) + verb)
 
 
+def r_before_t(word: tuple[str, ...], following: str) -> tuple[str, str, str]:
+    """Notebook 28. Keep final r, or drop it before plain t before/after i loss."""
+    if not following or any(char.isspace() for char in following):
+        raise ValueError("Supply one following word.")
+    kept = front_vowel_loss(word)
+    plain_t = following.startswith("t") and not following.startswith("th")
+    # An original final r excludes final i loss. An exposed r is only visible late.
+    early = kept[:-1] if plain_t and word[-1].endswith("r") else kept
+    late = kept.removesuffix("r") if plain_t else kept
+    return tuple(form + " " + following for form in (kept, early, late))
+
+
 def owner_boundary(noun: tuple[str, ...], owner: str) -> tuple[str, str]:
     """Notebook 18. Compare independent and joined stress groups under wider loss."""
     if owner not in ("mi", "ti"):
@@ -247,3 +259,9 @@ if __name__ == "__main__":
     for verb in (("pe", "si", "pa"), ("pes", "pa"), ("me", "li"), ("mel",),
                  ("tin",), ("pe", "sí", "pa")):
         print(f"{'.'.join(verb):12} {' / '.join(xer_boundary(verb))}")
+    print("phrase       keep r / drop before i loss / drop after i loss")
+    for word, following in ((("xe", "ri"), "tes"), (("xe", "ri"), "tal"), (("xer",), "tal"),
+                            (("ki", "ri"), "tel"), (("kir",), "tel"), (("ma", "har"), "ti"),
+                            (("xe", "ri"), "pespa")):
+        label = ".".join(word) + " " + following
+        print(f"{label:12} {' / '.join(r_before_t(word, following))}")

@@ -1,4 +1,4 @@
-"""Notebooks 22–26. Speak a line at the faire gate, then type it to check the words."""
+"""Notebooks 22–26 and 28. Speak a line at the faire gate, then type it to check the words."""
 from argparse import ArgumentParser
 from random import shuffle
 
@@ -170,6 +170,50 @@ def witness_rounds():
                 yield f"{scene} According to {source} Gate: {topic}", answers[fact]
 
 
+def load_rounds():
+    """One bag and one bundle of wool. A new call changes only its own load."""
+    words = vocabulary()
+    bring, send = words["motion.bring"].capitalize(), words["motion.send"].capitalize()
+    here = words["position.here"]
+    gates = {key: f"{words[sense].capitalize()} {words['waypoint.gate'].capitalize()}"
+             for key, sense in (("Sea", "water.sea"), ("Fire", "hearth.fire"))}
+    to = words["relation.destination"]
+    which = f"{words['question.which'].capitalize()} {words['waypoint.gate']}?"
+    mi, ti = words["person.speaker"], words["person.listener"]
+    hand, recipient = words["transfer.hand"], words["relation.recipient"]
+    items = {"bag": words["container.bag"], "wool": words["material.wool"]}
+    for item, noun in items.items():
+        yield f"Say: Bring the {item} here!", f"{bring} {noun} {here}!"
+        yield f"Say: I'm carrying the {item}.", f"{words['handling.carry'].capitalize()} {mi} {noun}."
+        for key, gate in gates.items():
+            yield f"Say: Send the {item} to {key} Gate!", f"{send} {noun} {to} {gate}!"
+
+        question = f"{words['question.polar'].capitalize()} {hand} {ti} {noun} {recipient} {mi}?"
+        for event, received in (("You still hold it.", False), ("You handed it to Brian.", False),
+                                ("You handed it to Meren.", True)):
+            claim = f"{hand} {mi} {noun} {recipient} {ti}."
+            answer = claim if received else f"{words['clause.negate']} {claim}"
+            yield f"You reached the post with the {item}. {event} Meren: {question}", answer.capitalize()
+
+    for first, second in (("Sea", "Fire"), ("Fire", "Sea")):
+        start = (f"Meren at {first} Gate: {bring} {items['wool']} {here}! "
+                 f"Meren walks to {second} Gate.")
+        for update, load, destination in (
+            ("No new call.", None, None),
+            (f"There: {bring} {items['bag']} {here}!", "bag", second),
+            (f"There: {bring} {items['wool']} {here}!", "wool", second),
+            (f"There: {send} {items['bag']} {to} {gates[first]}!", "bag", first),
+            (f"Later, from an unknown gate: {bring} {items['bag']} {here}!", "bag", None),
+            (f"Later, from an unknown gate: {bring} {items['wool']} {here}!", "wool", None),
+        ):
+            goals = {"wool": first}
+            if load is not None:
+                goals[load] = destination
+            for item, goal in goals.items():
+                answer = f"{to.capitalize()} {gates[goal]}." if goal else which
+                yield f"{start} {update} Destination for the {item}?", answer
+
+
 def spoken(line):
     """Compare spoken words. The learner need not type punctuation."""
     return line.strip().rstrip("?!.").casefold().split()
@@ -182,8 +226,13 @@ if __name__ == "__main__":
     modes.add_argument("--fork", action="store_true", help="guide someone at a fork")
     modes.add_argument("--cross", action="store_true", help="separate permission from ability")
     modes.add_argument("--witness", action="store_true", help="compare two accounts of a crossing")
+    modes.add_argument("--loads", action="store_true", help="track two loads to the shore")
     args = parser.parse_args()
-    if args.witness:
+    if args.loads:
+        print("Translate 'Say' prompts. For a destination use Do + gate or ask Kia xir?")
+        print("Answer Meren about a handoff in a full sentence. Each turn starts fresh.")
+        turns = list(load_rounds())
+    elif args.witness:
         print("Translate 'Say' prompts. Both witnesses were asked: Did the cart get through?")
         print("Use only the named account. Ia = yes, Ke = no, Ke pespa mi = left open.")
         turns = list(witness_rounds())

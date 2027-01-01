@@ -2,7 +2,7 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul,
                          front_vowel_loss, initial_kl, initial_kr, initial_pr, medial_i,
-                         owner_boundary, request_boundary, route_orders, stress_index,
+                         owner_boundary, r_before_t, request_boundary, route_orders, stress_index,
                          xer_boundary)
 
 
@@ -245,3 +245,21 @@ class FerryTrial(unittest.TestCase):
             self.assertEqual(joined, separate.replace(" ", ""))
         with self.assertRaises(ValueError):
             xer_boundary(())
+
+    def test_newly_exposed_r_only_drops_late(self):
+        for verb in ("tes", "tal"):
+            full, short = "xer " + verb, "xe " + verb
+            self.assertEqual(r_before_t(("xe", "ri"), verb), (full, full, short))
+            self.assertEqual(r_before_t(("xer",), verb), (full, short, short))
+        self.assertEqual(r_before_t(("ki", "ri"), "tel"), ("kir tel", "kir tel", "ki tel"))
+        self.assertEqual(r_before_t(("kir",), "tel"), ("kir tel", "ki tel", "ki tel"))
+        self.assertEqual(r_before_t(("ma", "har"), "ti"), ("mahar ti", "maha ti", "maha ti"))
+
+    def test_r_loss_requires_a_boundary_with_plain_t(self):
+        self.assertEqual(r_before_t(("xe", "ri"), "pespa"), ("xer pespa",) * 3)
+        self.assertEqual(r_before_t(("lir",), "thyvél"), ("lir thyvél",) * 3)
+        self.assertEqual(r_before_t(("xe", "ri\u0301"), "tal"), ("xerí tal",) * 3)
+        self.assertEqual(r_before_t(("me", "li"), "ti"), ("mel ti",) * 3)
+        for following in ("", "tal ni"):
+            with self.assertRaises(ValueError):
+                r_before_t(("xer",), following)

@@ -123,3 +123,7 @@ After **Ha paxul xotan xir?** “Did the cart get through the gate?” let *pesp
 ## Passing on a message · trial
 
 Treat **xer pespa** “tell” like **xer mel** “show.” Put the speaker and then the person told after the pair. In [the relay](learning/relay.md), **Ha xer pespa ti Brian?** asks “Will you tell Brian?” before the trip and “Did you tell Brian?” afterward. Give the message in a separate sentence. **Ha kugilen Brian?** asks if Brian replied. **Kia xir?** can check which gate he heard.
+
+## Bringing and sending · trial
+
+In [the two-load lesson](learning/loads.md), **Xer tes mahar tu!** “Bring the bag here!” sets a meeting place for the bag. A later call for the wool can set a different place. Try **Xer tal mahar do Lir Xir!** “Send the bag to Sea Gate!” when the gate is the goal. **Xom mi mahar.** “I’m carrying the bag” leaves the handoff open. After **pas**, *do ti* names the person receiving it.
