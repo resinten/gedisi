@@ -150,6 +150,10 @@ Notebook 22 follows the supper bag’s carrier back to the firewood pegs. Try [S
 
 Notebook 23 follows a call across the winter market. Try [Come here!](../learning/two-gates.md) to change speakers without changing the meeting place. Test a narrower vowel-loss rule against *lir*, *mali* and the older problem of *lirmali*.
 
+## [The road the fish took](tide-road.md)
+
+Notebook 24 follows a barrow round the flooded gate. Try [Which way?](../learning/fork.md) with the guide facing the walker. Compare two orders of vowel raising and loss against *tale* “road, river” and *tali* “plan, chosen route.”
+
 ## Next open thread
 
-The friends have found one another, but the path through Sea Gate is under water. A visitor asks how to reach Fire Gate. Check Take 2 *tali* (route), *do* (to) and the left and right calls from Two Oar. Try giving directions from opposite sides of a fork. Keep the walker’s left distinct from the guide’s, and a destination distinct from a meeting place.
+The tide has gone out. Children can walk through Sea Gate, but the cart wheels sink to their hubs. How does the carter ask “Can I cross?” when the keeper hears a request for permission? Check Take 2 *paxul* “cross,” *arul* “be able” and *pihes* “permit.” Try a short way to clarify what can get through on foot or on wheels.

@@ -1,4 +1,4 @@
-"""Notebooks 22 and 23. Speak a line at the faire gate, then type it to check the words."""
+"""Notebooks 22–24. Speak a line at the faire gate, then type it to check the words."""
 from argparse import ArgumentParser
 from random import shuffle
 
@@ -61,6 +61,38 @@ def meeting_rounds():
     yield f"First call from an unknown gate: {call}", which
 
 
+def fork_rounds():
+    """The guide sees the layout. The walker faces into the fork throughout."""
+    words = vocabulary()
+    gate = words["waypoint.gate"].capitalize()
+    names = {key: f"{words[sense].capitalize()} {gate}"
+             for key, sense in (("Sea", "water.sea"), ("Fire", "hearth.fire"))}
+    which = words["question.which"].capitalize()
+    route, to = words["travel.route"], words["relation.destination"]
+    go, wait = words["motion.go"].capitalize(), words["motion.wait"].capitalize()
+    me, at = words["person.speaker"], words["position.at"]
+    for key, name in names.items():
+        yield f"Say: Which way to {key} Gate?", f"{which} {route} {to} {name}?"
+        yield f"Say: I'm going to {key} Gate.", f"{go} {me} {to} {name}."
+        yield f"Say: I'm waiting at {key} Gate.", f"{wait} {me} {at} {name}."
+
+    # The practice fork is dry. Trade the signs independently of the guide's stance.
+    sides = ("left", "right")
+    for left, right in (("Sea", "Fire"), ("Fire", "Sea")):
+        for facing in (False, True):
+            stance = "Face the walker." if facing else "Stand beside the walker facing ahead."
+            layout = f"{stance} Your left: {left}. Your right: {right}."
+            for index, target in enumerate((left, right)):
+                side = sides[1 - index if facing else index]
+                call = words["direction." + side].capitalize()
+                question = f"{which} {route} {to} {names[target]}?"
+                yield f"{layout} {question}", call + "."
+                for guess in sides:
+                    check = f"{words['question.polar'].capitalize()} {words['side.' + guess]} {me}?"
+                    reply = words["answer.yes" if guess == side else "answer.no"].capitalize()
+                    yield f"{layout} {question} Walker checks: {check}", f"{reply}. {call}."
+
+
 def spoken(line):
     """Compare spoken words. The learner need not type punctuation."""
     return line.strip().rstrip("?!.").casefold().split()
@@ -68,8 +100,15 @@ def spoken(line):
 
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--meet", action="store_true", help="track a call between two gates")
-    if parser.parse_args().meet:
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--meet", action="store_true", help="track a call between two gates")
+    modes.add_argument("--fork", action="store_true", help="guide someone at a fork")
+    args = parser.parse_args()
+    if args.fork:
+        print("Translate 'Say' prompts. Otherwise guide the walker on two dry paths.")
+        print("Answer Tibi or Rekam from their side. For a check, add Ia or Ke first.")
+        turns = list(fork_rounds())
+    elif args.meet:
         print("For 'Say', translate the line. Otherwise echo the meeting place or ask which gate.")
         print("A new call can change the plan. Walking alone leaves it in place. Reset each turn.")
         turns = list(meeting_rounds())

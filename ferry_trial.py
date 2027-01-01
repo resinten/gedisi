@@ -39,6 +39,16 @@ def front_vowel_loss(word: tuple[str, ...]) -> str:
     return normalize("NFC", "".join(word))
 
 
+def route_orders(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Notebook 24. Compare restricted loss alone with raising before or after loss."""
+    loss_only = front_vowel_loss(word)
+    if len(word) != 2 or stress_index(word) != 0 or word[-1] not in ("le", "re"):
+        return (loss_only,) * 3
+    raised = (word[0], word[1][0] + "i")
+    # An original -e survives loss, so late raising gets the unchanged final syllable.
+    return loss_only, front_vowel_loss(raised), loss_only[:-1] + "i"
+
+
 def owner_boundary(noun: tuple[str, ...], owner: str) -> tuple[str, str]:
     """Notebook 18. Compare independent and joined stress groups under wider loss."""
     if owner not in ("mi", "ti"):
@@ -181,3 +191,7 @@ if __name__ == "__main__":
                  ("xe", "ri"), ("ro", "li"), SEA + FIRE):
         print(f"{'.'.join(word):12} {final_i(word)} / {front_vowel_loss(word)}")
     print("loss before joining:", front_vowel_loss(SEA) + front_vowel_loss(FIRE))
+    print("input        restricted loss alone / raise before loss / raise after loss")
+    for word in (("ta", "le"), ("ta", "li"), ("me", "le"), ("me", "li"),
+                 ("ma", "re"), ("ma", "ri")):
+        print(f"{'.'.join(word):12} {' / '.join(route_orders(word))}")

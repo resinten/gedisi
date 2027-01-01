@@ -69,3 +69,11 @@ motion.arrive,moken,MOH-kehn,arrive,report reaching the place rather than settin
 water.sea,lir,leer,sea,the sea as a landmark in the gate name,protected,design.md
 hearth.fire,mali,MAH-lee,fire,a fire with no particular duty attached,field,learning/field-card.md
 navigation.landing_fire,lirmali,LEER-mah-lee,landing fire,kept visible for someone on the water,proposal,history/second-fire.md
+travel.route,tali,TAH-lee,route,chosen course to a destination even if more than one road would work,proposal,history/tide-road.md
+travel.road,tale,TAH-leh,road,the physical way independent of the route chosen,proposal,history/tide-road.md
+water.river,tale,TAH-leh,river,water flowing through a channel,proposal,history/tide-road.md
+relation.destination,do,doh,to a destination,after tal or tali with a place as the goal,proposal,history/tide-road.md
+side.left,tibi,TEE-bee,left side,own left hand in the game,trial,games/two-oar/calls.md
+side.right,rekam,REH-kahm,right side,own right hand in the game,trial,games/two-oar/calls.md
+direction.left,tibi,TEE-bee,take the left branch,walker facing into the fork,proposal,history/tide-road.md
+direction.right,rekam,REH-kahm,take the right branch,walker facing into the fork,proposal,history/tide-road.md

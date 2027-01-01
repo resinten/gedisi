@@ -34,11 +34,11 @@ The [camp lesson](../learning/return.md) tries *pas* with a person after *do* fo
 
 The [Take 2 lexicon](https://github.com/resinten/sairlish/blob/main/spec/take2/lexicon.json) retains *tal* “go,” derives *talen* “go back” with a reversal ending and lists *xer tes* for “bring.” Here the object after *talen* supplies the thing restored to a previous place. Leave bringing something for the first time open. Teach *talen* (TAH-len) whole.
 
-Take 2 also pairs *tal* with *tali*, a route or plan. Try two relative dates for the noun ending. Apply [final i loss](README.md#reconstruction-trial-01) once to a two-syllable word stressed on the first syllable, or apply it to the short stem before adding the ending. An asterisk marks a hypothetical earlier input.
+Take 2 also pairs *tal* with *tali*, a plan. The [route sense](tide-road.md) is a proposed extension. Try two relative dates for the noun ending. Apply [final i loss](README.md#reconstruction-trial-01) once to a two-syllable word stressed on the first syllable, or apply it to the short stem before adding the ending. An asterisk marks a hypothetical earlier input.
 
 | Earlier input | Meaning in Take 2 | Ending present during loss | Ending added later |
 |---|---|---|---|
-| \*ta.li | route or plan | tal | tali |
+| \*ta.li | plan | tal | tali |
 | \*me.li | picture | mel | meli |
 | \*xe.ri | artifact | xer | xeri |
 | \*ta.len | go back | talen | talen |

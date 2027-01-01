@@ -2,7 +2,7 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul,
                          front_vowel_loss, initial_kl, initial_kr, owner_boundary,
-                         request_boundary, stress_index)
+                         request_boundary, route_orders, stress_index)
 
 
 class FerryTrial(unittest.TestCase):
@@ -181,3 +181,20 @@ class FerryTrial(unittest.TestCase):
                      ("moe", "li"), ("mie", "ri"), ("meu", "li"), ("mia", "li")]:
             self.assertEqual(front_vowel_loss(word), "".join(word))
         self.assertEqual(front_vowel_loss(("me\u0301", "li")), "mél")
+
+    def test_road_and_route(self):
+        self.assertEqual(route_orders(("ta", "le")), ("tale", "tali", "tali"))
+        self.assertEqual(route_orders(("ta", "li")), ("tali",) * 3)
+        self.assertEqual(route_orders(("ma", "re")), ("mare", "mari", "mari"))
+        self.assertEqual(route_orders(("ma", "ri")), ("mari",) * 3)
+
+    def test_only_early_raising_feeds_loss(self):
+        self.assertEqual(route_orders(("me", "le")), ("mele", "mel", "meli"))
+        self.assertEqual(route_orders(("me", "li")), ("mel",) * 3)
+        self.assertEqual(route_orders(("li", "ri")), ("lir",) * 3)
+        self.assertEqual(route_orders(("me\u0301", "re")), ("mére", "mér", "méri"))
+
+    def test_raising_controls(self):
+        for word in (("ta", "lé"), ("ma", "ré"), ("ta", "ke"), ("pe", "ne", "le"),
+                     ("lir",), ("mi", "la"), ("ge", "di", "si"), FIRE):
+            self.assertEqual(route_orders(word), ("".join(word),) * 3)

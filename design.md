@@ -106,4 +106,8 @@ At a decision point **Ha tal ni?** asks “Shall we go?” Compare **Ha tal ti?*
 
 ## Coming to meet someone · trial
 
-**Tes tu!** “Come here!” sets a meeting place. In a direct reply **Tes mi.** “I’m coming” keeps that place even as the speaker changes. **Tal mi.** leaves the destination open. **Moken mi.** reports arrival. In [the two-gate game](learning/two-gates.md), **Kia xir?** asks which of two familiar gates even when neither is visible. Use **in** to name the meeting place. Leave directions to unfamiliar destinations open.
+**Tes tu!** “Come here!” sets a meeting place. In a direct reply **Tes mi.** “I’m coming” keeps that place even as the speaker changes. **Tal mi.** leaves the destination open. **Moken mi.** reports arrival. In [the two-gate game](learning/two-gates.md), **Kia xir?** asks which of two familiar gates even when neither is visible. Use **in** to name the meeting place.
+
+## Giving directions · trial
+
+At [a fork](learning/fork.md) try **Kia tali do Mali Xir?** “Which way to Fire Gate?” Use **do** for the goal in **Tal mi do Mali Xir.** and **in** for the place in **Kemel mi in Mali Xir.** Give **Tibi.** (Left.) or **Rekam.** (Right.) from the walker’s side as they approach the fork. In **Ha tibi mi?** “My left?” the walker can check the side before setting off.

@@ -1,6 +1,6 @@
 import unittest
 
-from gate import meeting_rounds, rounds, spoken
+from gate import fork_rounds, meeting_rounds, rounds, spoken
 
 
 class GateTest(unittest.TestCase):
@@ -61,3 +61,32 @@ class GateTest(unittest.TestCase):
             self.assertEqual(answers[f"{first} You now see your friend at {name} Gate."],
                              "Kia xir?")
         self.assertEqual(answers["Two possible gates. Friend says: In xir."], "Kia xir?")
+
+    def test_destination_and_location(self):
+        answers = dict(fork_rounds())
+        self.assertEqual(answers["Say: Which way to Fire Gate?"], "Kia tali do Mali Xir?")
+        self.assertEqual(answers["Say: I'm going to Fire Gate."], "Tal mi do Mali Xir.")
+        self.assertEqual(answers["Say: I'm waiting at Fire Gate."], "Kemel mi in Mali Xir.")
+
+    def test_reverse_the_guide_only(self):
+        turns = list(fork_rounds())
+        answers = dict(turns)
+        self.assertEqual(len(turns), 30)
+        self.assertEqual(len(answers), len(turns))
+        # Keep the walker facing a left branch to Fire Gate. The guide turns around.
+        beside = "Stand beside the walker facing ahead. Your left: Fire. Your right: Sea."
+        opposite = "Face the walker. Your left: Sea. Your right: Fire."
+        for layout in (beside, opposite):
+            fire = layout + " Kia tali do Mali Xir?"
+            sea = layout + " Kia tali do Lir Xir?"
+            self.assertEqual(answers[fire], "Tibi.")
+            self.assertEqual(answers[sea], "Rekam.")
+            self.assertEqual(answers[fire + " Walker checks: Ha tibi mi?"], "Ia. Tibi.")
+            self.assertEqual(answers[fire + " Walker checks: Ha rekam mi?"], "Ke. Tibi.")
+
+    def test_switch_paths_without_switching_gates(self):
+        answers = dict(fork_rounds())
+        prompt = "Face the walker. Your left: Fire. Your right: Sea. Kia tali do Mali Xir?"
+        self.assertEqual(answers[prompt], "Rekam.")
+        self.assertEqual(answers[prompt + " Walker checks: Ha tibi mi?"], "Ke. Rekam.")
+        self.assertEqual(answers[prompt + " Walker checks: Ha rekam mi?"], "Ia. Rekam.")
