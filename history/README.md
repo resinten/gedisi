@@ -178,6 +178,10 @@ Notebook 29 follows a fleece across the scales twice. Try [One dry blanket](../l
 
 Notebook 30 follows the carrier’s wage and Meren’s breakfast loaf. Try [Was that my pay?](../learning/wages.md) to give two different accounts of the same handoff. Test final *si* against *pos*, *pasi*, *xus* and the name of the language.
 
+## [One stone, three calls](bell.md)
+
+Notebook 31 follows a blanket order through the ferry bell. Try [Say that again!](../learning/bell.md) to recover a count or an item before moving anything. Test whether the vowels on either side predict the *y* in *uyus* and the *w* in *mewir*.
+
 ## Next open thread
 
-The ferry bell covered the one word that mattered. At the next landing the boy hears the count but misses whether he should bring a bag or a blanket. Compare Take 2 *uyus* “repeat” with [*sel* “hear”](one-sail.md) and [*xer mel* “show”](both-hands.md). Try a short call for “Say that again” at a noisy faire. Can a friend ask for the words again without having the load delivered twice?
+The apprentice repeats a call louder and the visitor still misses the count. Borrow **Luma!** “Slower!” from [Two Oar](../games/two-oar/calls.md). Compare Take 2 *sel* “hear” and *mofim* “understand.” Can a friend ask a fast speaker to slow down at a stall without asking the whole table to slow the game? Try one spoken order over a steady tapping beat.

@@ -105,3 +105,7 @@ trade.owe,koyis,KOH-yeess,owe,amount outstanding with the debtor first,proposal,
 trade.pay,lanem,LAH-nehm,pay,report what settled the agreed price,proposal,history/four-coins.md
 trade.coin,kavas,KAH-vahs,coin,one counting piece without a fixed denomination,field,learning/bread-price.md
 food.bread,puror,POO-rohr,bread,count whole loaves at the stall,field,learning/field-card.md
+speech.repeat,uyus,OO-yooss,say that again,repeat the words of the call in progress without placing a fresh order,proposal,history/bell.md
+signal.bell,levas,LEH-vahs,bell,the instrument heard at the landing,proposal,history/bell.md
+teaching.show,xer mel,sher mehl,show how,demonstrate the task in view on a sample,trial,history/both-hands.md
+game.replay,revel,REH-vehl,play again,invite a new game after finishing one,trial,games/two-oar/calls.md

@@ -52,6 +52,7 @@ Try these with friends or use the solo practice commands.
 | [Bring the bag here!](learning/loads.md) | `python gate.py --loads` |
 | [One dry blanket](learning/dry-blanket.md) | `python supper.py --cloth` |
 | [Was that my pay?](learning/wages.md) | `python wages.py` |
+| [Say that again!](learning/bell.md) | `python bell.py` |
 
 These programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
 

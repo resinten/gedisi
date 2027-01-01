@@ -13,6 +13,8 @@ One of you runs a stall. Put five small objects on the table as loaves. The cust
 
 Try **aen** for one, **mila** for four and **fen** for five. Put the count before the noun. **Var** means want, **mi** is I, **ti** is you. **Ha** introduces a yes/no question. Leave the verb alone.
 
+Missed the count? Try [**Uyus!**](bell.md#at-the-faire) (OO-yooss), “Say that again!”
+
 ## Five loaves before the gates open
 
 One friend wants to take breakfast back to camp. The seller has counted out four loaves. Can the customer correct the order without pointing or holding up fingers?

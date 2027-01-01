@@ -1,8 +1,8 @@
 import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
-                         final_ul, front_vowel_loss, initial_kl, initial_kr, initial_pr, medial_i,
-                         owner_boundary, pl_orders, r_before_t, request_boundary, route_orders,
+                         final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
+                         medial_i, owner_boundary, pl_orders, r_before_t, request_boundary, route_orders,
                          stress_index, xer_boundary)
 
 
@@ -294,3 +294,19 @@ class FerryTrial(unittest.TestCase):
             self.assertEqual(final_si(word), ("".join(word),) * 3)
         with self.assertRaises(ValueError):
             final_si(("po", ""))
+
+    def test_glide_after_rounded_and_unrounded_vowels(self):
+        self.assertEqual(glide_trial(("u", "us")), ("uus", "uyus", "uwus"))
+        self.assertEqual(glide_trial(("mu", "un")), ("muun", "muyun", "muwun"))
+        self.assertEqual(glide_trial(("ko", "ar")), ("koar", "koyar", "kowar"))
+        self.assertEqual(glide_trial(("pe", "am")), ("peam", "peyam", "peyam"))
+        self.assertEqual(glide_trial(("me", "ir")), ("meir", "meyir", "meyir"))
+        self.assertEqual(glide_trial(("ko", "i\u0301s")), ("koís", "koyís", "kowís"))
+
+    def test_glide_requires_two_simple_vowels_across_a_break(self):
+        for word in (("u", "yus"), ("ko", "war"), ("thy", "vél"), ("pe", "yam"),
+                     ("aen",), ("ia",), ("eu", "an"), ("me", "aen"), ("li", "ri"),
+                     ("ge", "di", "si"), ("mi", "la"), ("lir",)):
+            self.assertEqual(glide_trial(word), ("".join(word),) * 3)
+        with self.assertRaises(ValueError):
+            glide_trial(("u", ""))

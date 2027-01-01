@@ -45,6 +45,24 @@ def final_si(word: tuple[str, ...]) -> tuple[str, str, str]:
     return full, full[:-1], full[:-1] if rounded else full
 
 
+def glide_trial(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Notebook 31. Try inserting a glide at an explicit syllable break.
+
+    Test two syllables with simple adjacent vowels. Keep existing glides,
+    vowel pairs within syllables and longer words outside the trial.
+    """
+    stress_index(word)
+    full = normalize("NFC", "".join(word))
+    plain = [normalize("NFD", part).replace("\u0301", "") for part in word]
+    consonants = "[bcdfghjklmnprstvwxz]*"
+    if (len(word) != 2 or not fullmatch(consonants + "[aeiou]", plain[0])
+            or not fullmatch("[aeiou]" + consonants, plain[1])):
+        return (full,) * 3
+    left, right = (normalize("NFC", part) for part in word)
+    glide = "w" if plain[0][-1] in "ou" else "y"
+    return full, left + "y" + right, left + glide + right
+
+
 def front_vowel_loss(word: tuple[str, ...]) -> str:
     """Notebook 23. Restrict the original two-syllable trial to simple e or i."""
     candidate = final_i(word)
@@ -303,3 +321,7 @@ if __name__ == "__main__":
     for word in (("po", "si"), ("pa", "si"), ("mu", "si"), ("xu", "si"),
                  ("ka", "va", "si"), ("pi", "le", "si"), ("ge", "di", "si")):
         print(f"{'.'.join(word):11}{' / '.join(final_si(word))}")
+    print("input      no glide / insert y / w after o or u, y elsewhere")
+    for word in (("u", "us"), ("mu", "un"), ("pe", "am"), ("ko", "is"),
+                 ("me", "ir"), ("ko", "ar"), ("u", "yus"), ("aen",)):
+        print(f"{'.'.join(word):11}{' / '.join(glide_trial(word))}")

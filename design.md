@@ -135,3 +135,7 @@ In [the two-load lesson](learning/loads.md), **Xer tes mahar tu!** “Bring the 
 ## Checking the bargain · trial
 
 Try **Aen puror. Pos?** “One loaf for the job?” before a carry. During a handoff **Pos?** checks whether this is the agreed pay. In [the breakfast lesson](learning/wages.md), **Aen puror. Pasi.** offers a gift even when the customer owes exactly one loaf. **Pas** reports what changed hands, **koyis** what remains due and **lanem** what settled the job.
+
+## Asking for a repeat · trial
+
+Immediately after speech, try **Uyus!** (OO-yooss) for “Say that again!” In [the bell lesson](learning/bell.md), the speaker repeats the call and the listener checks **Kir mimon?** “Two blankets?” The original errand stays open. A new pebble starts a new errand, even if the words match. Keep **Revel?** for inviting another game.
