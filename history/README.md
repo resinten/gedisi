@@ -170,6 +170,10 @@ Notebook 27 follows a runner down to the boat and back. Try [Will you tell Brian
 
 Notebook 28 follows two loads down a beach as the tide turns. Try [Bring the bag here!](../learning/loads.md) to change the destination of one load while the other stays bound for its post. Compare losing *r* before *t* on either side of final vowel loss.
 
+## [What the sea carried](two-weights.md)
+
+Notebook 29 follows a fleece across the scales twice. Try [One dry blanket](../learning/dry-blanket.md) to ask for a condition and handle two matches or none. Test whether early rounding can preserve the difference between *piful* and *pifal*.
+
 ## Next open thread
 
-On the next crossing the visitor weighs a fleece twice, once straight off the tender and once after a day under the eaves. Meren asks how much water she bought. Compare Take 2 *pedul* “wet,” *pelu* “heavy” and *polen* “weigh” with [*xolor* “dry”](turning-shelf.md). Try a wet scrap of cloth and a dry blanket at camp. Can a friend ask for the dry one even when it’s heavier?
+The boy asks for his share for carrying the wet fleece. The visitor offers a coin and Meren offers him breakfast. Which settles the job? Compare Take 2 *pos* “wages” with [*pasi* “gift”](last-coin.md) and [*lanem* “pay”](four-coins.md). At a faire, try offering the same loaf before and after agreeing on a price for helping. Can a friend thank you for breakfast and still ask for their pay?

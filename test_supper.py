@@ -1,6 +1,6 @@
 import unittest
 
-from supper import choice_rounds, location_rounds, rounds, shelf_rounds, wash_rounds
+from supper import choice_rounds, cloth_rounds, location_rounds, rounds, shelf_rounds, wash_rounds
 from vocabulary import vocabulary
 
 
@@ -119,3 +119,26 @@ class SupperTest(unittest.TestCase):
                     self.assertEqual(answers[job, "Kia penel?"], label)
                     self.assertEqual(answers[job, "Penel kia?"], f"In {word}.")
                     self.assertEqual(answers[job, f"{word.capitalize()} kia?"], reply)
+
+    def test_blankets_can_both_fit_or_neither(self):
+        turns = list(cloth_rounds())
+        answers = {(s, q): a for s, q, a in turns}
+        self.assertEqual(len(turns), len(answers))
+        self.assertEqual(len(turns), 28)
+        for state, opposite, word in (("dry", "wet", "xolor"), ("wet", "dry", "pedul"),
+                                       ("heavy", "light", "pelu"), ("light", "heavy", "kimul")):
+            request = f"Var mi aen {word} mimon."
+            self.assertEqual(answers[f"A is {state}. B is {opposite}.", request], "A")
+            self.assertEqual(answers[f"A is {opposite}. B is {state}.", request], "B")
+            self.assertEqual(answers[f"A is {state}. B is {state}.", request], "Kia mimon?")
+            self.assertEqual(answers[f"A is {opposite}. B is {opposite}.", request],
+                             f"Ke bi {word} mimon.")
+
+    def test_wet_heavy_and_weigh_are_distinct(self):
+        for moisture in ("dry", "wet"):
+            for weight in ("light", "heavy"):
+                scene = f"One {moisture}, {weight} blanket. Before packing."
+                answers = {q: a for s, q, a in cloth_rounds() if s == scene}
+                self.assertEqual(answers, {"Ha pedul mimon?": "Ia" if moisture == "wet" else "Ke",
+                                           "Ha pelu mimon?": "Ia" if weight == "heavy" else "Ke",
+                                           "Ha polen ti mimon?": "weigh"})

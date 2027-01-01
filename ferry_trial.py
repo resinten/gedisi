@@ -2,6 +2,7 @@
 Stress defaults to the first syllable. No modern text is rewritten.
 """
 
+from re import fullmatch
 from unicodedata import normalize
 
 SEA = ("li", "ri")
@@ -156,6 +157,21 @@ def initial_pr(stem: str) -> tuple[str, str, str]:
     return _initial_r(stem, "pr")
 
 
+def pl_orders(stem: str) -> tuple[str, str, str]:
+    """Notebook 29. Compare three treatments of unstressed -al in p(l)VCal.
+
+    Use plain, initially stressed stems with one intervening consonant.
+    Lose the l in pl throughout. Round a to u only after initial pl in
+    the early trial, or after the resulting initial p in the late trial.
+    """
+    match = fullmatch(r"pl?([aeiou][bcdfghjklmnprstvwxz])al", stem)
+    if not match:
+        raise ValueError("Use a trial stem like pledal or pifal.")
+    reduced = "p" + match[1] + "al"
+    rounded = reduced[:-2] + "ul"
+    return reduced, rounded if stem.startswith("pl") else reduced, rounded
+
+
 def _shorten_mm(left: str, right: str) -> str:
     """Shorten only the m+m that crosses this word boundary."""
     return (left.removesuffix("m") if right.startswith("m") else left) + right
@@ -265,3 +281,6 @@ if __name__ == "__main__":
                             (("xe", "ri"), "pespa")):
         label = ".".join(word) + " " + following
         print(f"{label:12} {' / '.join(r_before_t(word, following))}")
+    print("stem      lose l alone / round before loss / round after loss")
+    for stem in ("pledal", "plifal", "pifal", "plakal", "pasal", "pesal"):
+        print(f"{stem:10}{' / '.join(pl_orders(stem))}")

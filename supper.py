@@ -1,4 +1,4 @@
-"""Notebooks 17–21. Practice at supper, the wash bench and camp."""
+"""Notebooks 17–21 and 29. Practice at supper, the wash bench and camp."""
 from argparse import ArgumentParser
 from itertools import permutations, product
 from random import shuffle
@@ -61,6 +61,34 @@ def shelf_rounds():
         yield scene, f"{ask} {wash} {you} {bowl}?", "wash"
 
 
+def cloth_rounds():
+    """Select a blanket, ask which if both fit, or report none."""
+    words = vocabulary()
+    blanket = words["bedding.blanket"]
+    ask = words["question.polar"].capitalize()
+    which = f"{words['question.which'].capitalize()} {blanket}?"
+    none = f"{words['clause.negate'].capitalize()} {words['presence.exist']}"
+    pairs = (("dry", "wet"), ("heavy", "light"))
+    for first, second in pairs:
+        for state in (first, second):
+            request = Request("blanket", 1, condition=state).render()
+            for a, b in product((first, second), repeat=2):
+                if a == b:
+                    answer = which if a == state else f"{none} {words['condition.' + state]} {blanket}."
+                else:
+                    answer = "A" if a == state else "B"
+                yield f"A is {a}. B is {b}.", request, answer
+
+    yes, no = words["answer.yes"].capitalize(), words["answer.no"].capitalize()
+    weigh, you = words["measurement.weigh"], words["person.listener"]
+    for moisture, weight in product(*pairs):
+        scene = f"One {moisture}, {weight} blanket. Before packing."
+        for state in ("wet", "heavy"):
+            question = f"{ask} {words['condition.' + state]} {blanket}?"
+            yield scene, question, yes if state in (moisture, weight) else no
+        yield scene, f"{ask} {weigh} {you} {blanket}?", "weigh"
+
+
 def choice_rounds():
     """Remember the chosen bowl, then name it from the other speaker's new position."""
     words = vocabulary()
@@ -110,8 +138,13 @@ if __name__ == "__main__":
     modes.add_argument("--shelf", action="store_true", help="select, check or wash a bowl")
     modes.add_argument("--which", action="store_true", help="follow a choice across the table")
     modes.add_argument("--where", action="store_true", help="choose a bowl and trace its location")
+    modes.add_argument("--cloth", action="store_true", help="choose a blanket or check its weight")
     args = parser.parse_args()
-    if args.where:
+    if args.cloth:
+        print("For a request, choose A or B. If both fit, ask which blanket. If neither fits,")
+        print("say Ke bi + condition + mimon. For a check, answer Ia or Ke, or type weigh for the job.")
+        turns = list(cloth_rounds())
+    elif args.where:
         print("Answer which while choosing, and where after packing.")
         print("Give two words. Name the container for the bowl and the landmark for the container.")
         turns = list(location_rounds())
@@ -135,8 +168,8 @@ if __name__ == "__main__":
     score = 0
     for *prompt, answer in turns:
         guess = input(" ".join(prompt) + "  ")
-        reply = guess.strip().removesuffix(".").casefold().split()
-        if reply == answer.removesuffix(".").casefold().split():
+        reply = guess.strip().rstrip(".?").casefold().split()
+        if reply == answer.rstrip(".?").casefold().split():
             print("Right!")
             score += 1
         else:

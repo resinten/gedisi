@@ -50,6 +50,7 @@ Try these with friends or use the solo practice commands.
 | [Do you know?](learning/witness.md) | `python gate.py --witness` |
 | [Will you tell Brian?](learning/relay.md) | `python relay.py` |
 | [Bring the bag here!](learning/loads.md) | `python gate.py --loads` |
+| [One dry blanket](learning/dry-blanket.md) | `python supper.py --cloth` |
 
 These programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
 

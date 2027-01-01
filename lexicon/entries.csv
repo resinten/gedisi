@@ -94,3 +94,8 @@ speech.reply,kugilen,KOO-gee-lehn,reply,give an answer that may still be mistake
 motion.bring,xer tes,sher tehss,bring,move the named load toward the agreed meeting place,proposal,history/dry-post.md
 motion.send,xer tal,sher tahl,send,arrange for the load to go without specifying who carries it,proposal,history/dry-post.md
 handling.carry,xom,shohm,carry,support a load while moving without implying arrival or handoff,proposal,history/dry-post.md
+condition.wet,pedul,PEH-dool,be wet,moisture felt in cloth regardless of its weight,proposal,history/two-weights.md
+condition.heavy,pelu,PEH-loo,be heavy,a load that takes effort to lift,proposal,history/two-weights.md
+condition.light,kimul,KEE-mool,be light,easy to lift regardless of moisture,proposal,history/two-weights.md
+measurement.weigh,polen,POH-lehn,weigh,check a load on the balance without committing to a price,proposal,history/two-weights.md
+bargain.defer,polen xolor kirun,POH-lehn SHOH-lohr KEE-roon,wait for the full reckoning,proposed saying when a missing amount could change the settlement,proposal,history/two-weights.md

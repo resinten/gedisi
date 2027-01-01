@@ -2,8 +2,8 @@ import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul,
                          front_vowel_loss, initial_kl, initial_kr, initial_pr, medial_i,
-                         owner_boundary, r_before_t, request_boundary, route_orders, stress_index,
-                         xer_boundary)
+                         owner_boundary, pl_orders, r_before_t, request_boundary, route_orders,
+                         stress_index, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -263,3 +263,16 @@ class FerryTrial(unittest.TestCase):
         for following in ("", "tal ni"):
             with self.assertRaises(ValueError):
                 r_before_t(("xer",), following)
+
+    def test_rounding_before_cluster_loss_avoids_one_merger(self):
+        self.assertEqual(pl_orders("pledal"), ("pedal", "pedul", "pedul"))
+        self.assertEqual(pl_orders("plifal"), ("pifal", "piful", "piful"))
+        self.assertEqual(pl_orders("pifal"), ("pifal", "pifal", "piful"))
+        self.assertEqual(pl_orders("plakal"), ("pakal", "pakul", "pakul"))
+        self.assertEqual(pl_orders("pasal"), ("pasal", "pasal", "pasul"))
+
+    def test_pl_trial_scope(self):
+        for stem in ("pedul", "pledalal", "plal", "plédal", "pledál", "plaeal",
+                     "pleral mi", "pralal", "mila", "lir"):
+            with self.assertRaises(ValueError):
+                pl_orders(stem)

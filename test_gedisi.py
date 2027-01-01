@@ -37,6 +37,15 @@ class FieldTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 Request(item, condition=condition).render()
 
+    def test_blanket_offer_keeps_the_condition(self):
+        offer = Request("blanket", 2, "you", question=True, condition="dry")
+        self.assertEqual(offer.render(), "Ha var ti kir xolor mimon?")
+        self.assertEqual(camp_reply(offer, "Ia.").render(), "Var mi kir xolor mimon.")
+        self.assertEqual(Request("towel", condition="wet").render(), "Var mi pedul xusem.")
+        for condition in ("weigh", "wet heavy"):
+            with self.assertRaises(ValueError):
+                Request("blanket", condition=condition).render()
+
     def test_hearth_exchange(self):
         self.assertEqual(Lodging("sleep", "house", "you", question=True).render(),
                          "Ha karil ti in dom?")

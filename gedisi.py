@@ -64,21 +64,20 @@ class Request:
     condition: str | None = None
 
     def render(self) -> str:
-        """The wash-bench trial puts a single condition between count and item."""
-        gear = {"bowl": "table.bowl", "towel": "cloth.towel"}
+        """Put one condition between the count and the item."""
+        gear = {"bowl": "table.bowl", "towel": "cloth.towel", "blanket": "bedding.blanket"}
         modifier = ""
         if self.item in gear:
             forms = vocabulary()
             noun = forms[gear[self.item]]
             if self.condition is not None:
-                if self.condition not in ("clean", "dry"):
-                    raise ValueError("Choose clean or dry for the wash bench.")
+                if self.condition not in ("clean", "dry", "wet", "heavy", "light"):
+                    raise ValueError("Choose one known condition for the gear.")
                 modifier = forms["condition." + self.condition]
         else:
             if self.condition is not None:
-                raise ValueError("Try conditions only on bowls and towels.")
-            noun = {"loaf": "puror", "tent": "ro", "coin": "kavas", "water": "mer",
-                    "blanket": "mimon"}[self.item]
+                raise ValueError("Try conditions only on bowls, towels and blankets.")
+            noun = {"loaf": "puror", "tent": "ro", "coin": "kavas", "water": "mer"}[self.item]
         if self.item == "water" and self.count is not None:
             raise ValueError("Water needs a unit.")
         subject = {"I": "mi", "you": "ti"}[self.speaker]
