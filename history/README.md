@@ -210,6 +210,10 @@ Notebook 37 follows *le* “with” from walking together to playing against a f
 
 Notebook 38 follows the baker’s needle from his hat to the blanket and back. Try [A hand or a needle?](../learning/needle.md) with two independent answers. Test whether the old citation vowel could have protected the *r* in *kluri*.
 
+## [Both pieces](two-pieces.md)
+
+Notebook 39 takes a broken needle back to the loft. In [It broke](../learning/broken-needle.md) name a cause only when you know it. Compare the original, a usable spare and an agreed replacement. Check which of four changes to *plim* would make a broken needle sound cold.
+
 ## Next open thread
 
-What if the needle breaks, as it did on [the upriver trip](second-blanket.md)? The borrower brings back both pieces and offers another needle. Try *xus* and *tir* for identity, *arul* with a sewing task in view for usability, and *koyis* for what the two agree is still owed. Give friends a way to say “It broke” without guessing who broke it.
+The spare is due back at dusk. The last boat is early. Can friends distinguish “before the boat leaves” from “when the boat leaves” and “after it leaves”? Start with one useful way to set a return time at camp. Try the same promise with a borrowed cloak and a meeting at the faire gate. Keep the time of the promise separate from the time somebody actually arrives.

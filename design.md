@@ -176,3 +176,7 @@ Immediately after speech, try **Uyus!** (OO-yooss) for “Say that again!” In 
 ## A slower repeat · trial
 
 In [the bread stall lesson](learning/pace.md), **Uyus luma!** asks the speaker to space out one repeat. **Luma!** at Two Oar slows the shared beat. Try **Sel mi. Ke mofim mi.** “I heard you. I didn’t understand.” Check the number even after **Mofim mi** “I understand.”
+
+## Reporting a break · trial
+
+In [It broke](learning/broken-needle.md), **Pilim ku.** reports that the needle broke. **Pilim mi ku.** says I broke it. Try both frames with *pilim* only. For a tool, **Ha arul ku?** asks whether it works for the job at hand. After returning both pieces ask **Ha koyis mi aen ku?** separately to check whether a replacement is due.

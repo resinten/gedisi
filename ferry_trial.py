@@ -306,6 +306,12 @@ def initial_pr(stem: str) -> tuple[str, str, str]:
     return _initial_r(stem, "pr")
 
 
+def pl_repairs(stem: str) -> tuple[str, str, str, str]:
+    """Notebook 39. Compare losing l, echoing the vowel, or inserting i or e."""
+    echoed = _copy_vowel(stem, "pl")
+    return "p" + stem[2:], echoed, "pi" + stem[1:], "pe" + stem[1:]
+
+
 def pl_orders(stem: str) -> tuple[str, str, str]:
     """Notebook 29. Compare three treatments of unstressed -al in p(l)VCal.
 
@@ -470,3 +476,6 @@ if __name__ == "__main__":
     for word in (("klu", "ri"), ("klur",), ("klir",), ("li", "ri"),
                  ("ta", "sur"), ("a", "kur"), ("ku",)):
         print(f"{'.'.join(word):13}{' / '.join(needle_orders(word))}")
+    print("input        drop l / echo vowel / insert i / insert e")
+    for stem in ("plim", "plam", "plor", "plir", "plan", "plin"):
+        print(f"{stem:13}{' / '.join(pl_repairs(stem))}")

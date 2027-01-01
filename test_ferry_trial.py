@@ -3,8 +3,8 @@ import unittest
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
                          kl_repairs, medial_i, n_before_ni, needle_orders, or_orders, owner_boundary,
-                         p_orders, pl_orders, r_before_t, request_boundary, route_orders, stress_index,
-                         voicing_options, voicing_trial, xer_boundary)
+                         p_orders, pl_orders, pl_repairs, r_before_t, request_boundary, route_orders,
+                         stress_index, voicing_options, voicing_trial, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -414,3 +414,15 @@ class FerryTrial(unittest.TestCase):
         self.assertEqual(needle_orders(("ku", "ran")), ("kuran",) * 3)
         with self.assertRaises(ValueError):
             needle_orders(())
+
+    def test_break_and_cold(self):
+        self.assertEqual(pl_repairs("plim"), ("pim", "pilim", "pilim", "pelim"))
+        self.assertEqual(pl_repairs("plam"), ("pam", "palam", "pilam", "pelam"))
+        self.assertEqual(pl_repairs("plor"), ("por", "polor", "pilor", "pelor"))
+        self.assertEqual(pl_repairs("plir")[-1], "pelir")
+        self.assertNotIn("palin", pl_repairs("plin"))
+
+    def test_pl_trials_require_a_cluster_and_simple_vowel(self):
+        for stem in ("pim", "pilim", "klim", "pl", "pleum", "plia"):
+            with self.subTest(stem=stem), self.assertRaises(ValueError):
+                pl_repairs(stem)

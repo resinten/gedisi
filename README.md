@@ -41,6 +41,7 @@ Try these with friends or use the solo practice commands.
 
 | Lesson | Practice |
 |---|---|
+| [It broke](learning/broken-needle.md) | `python broken_needle.py` |
 | [What should I call you?](learning/names.md) | `python names.py` |
 | [May I take it?](learning/pickup.md) | `python gate.py --pickup` |
 | [Three chairs](learning/three-chairs.md) | `python three_chairs.py` |

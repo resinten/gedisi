@@ -139,3 +139,7 @@ tool.needle,ku,koo,sewing needle,the tool used to stitch cloth,proposal,history/
 transfer.loan,kirom,KEE-rom,lend or borrow,the same item must come back after agreement,proposal,history/second-blanket.md
 relation.loan_source,lo,loh,from a lender,after kirom names the person lending the item,proposal,history/second-blanket.md
 relation.loan_recipient,do,doh,to a borrower,after kirom names the person who owes the item back,proposal,history/second-blanket.md
+change.break,pilim,PEE-leem,break or snap,the thing that broke follows the verb and no cause is named,proposal,history/two-pieces.md
+action.break,pilim,PEE-leem,break something,the person who caused the break comes before the object and intent stays open,trial,history/two-pieces.md
+ability.tool,arul,AH-rool,work for this task,judge a tool against the particular job in view,proposal,history/two-pieces.md
+condition.cold,pim,peem,be cold,physical cold in a person or object,field,learning/cold.md
