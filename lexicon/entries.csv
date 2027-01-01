@@ -39,7 +39,7 @@ duty.my_turn,miva,MEE-vah,my turn,accept a task when the work is clear,proposal,
 cleaning.wash,kolal,KOH-lahl,wash,action on dishes with no claim about the result,proposal,history/wash-basket.md
 bedding.blanket,mimon,MEE-mon,blanket,the item that comes back after a loan,field,learning/return.md
 desire.want,var,vahr,want,names a desired item and leaves the method open,field,learning/field-card.md
-condition.clean,ijar,EE-jahr,be clean,physical condition of dishes or cloth independent of washing history,proposal,history/turning-shelf.md
+condition.clean,ijar,EE-zhahr,be clean,physical condition of dishes or cloth independent of washing history,proposal,history/turning-shelf.md
 condition.dry,xolor,SHOH-lohr,be dry,can still be dirty,proposal,history/turning-shelf.md
 cloth.towel,xusem,SHOO-sehm,towel,cloth for drying at the wash bench,proposal,history/turning-shelf.md
 question.which,kia,KYE-uh,which,before a noun when both know the alternatives,proposal,history/three-feet.md
@@ -126,3 +126,8 @@ readiness.people,velen,VEH-lehn,be ready,people prepared for the activity in vie
 readiness.load,velen,VEH-lehn,be ready to move,applies only to the named load,proposal,history/loose-end.md
 readiness.pending,ke velen,keh VEH-lehn,not yet,short reply while preparation is still expected with no estimate of time,proposal,history/loose-end.md
 game.almost,tilen,TEE-lehn,almost,one tile short in the game,trial,games/two-oar/calls.md
+animal.dog,pama,PAH-mah,dog,retained from Take 2,protected,history/kept-place.md
+title.ruler,renzo,REHN-zoh,ruler,gender-neutral title retained from Take 2,protected,history/kept-place.md
+time.turn,poris,POH-reess,turn,one opportunity to act or be served,proposal,history/kept-place.md
+queue.save,xom,shohm,hold a place,keep a turn open for its original holder,proposal,history/kept-place.md
+duty.replace,tejem,TEH-zhehm,stand in for someone,the object is the person relieved for the agreed task,proposal,history/kept-place.md

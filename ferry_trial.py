@@ -63,6 +63,23 @@ def glide_trial(word: tuple[str, ...]) -> tuple[str, str, str]:
     return full, left + "y" + right, left + glide + right
 
 
+def voicing_trial(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Notebook 36. Voice s/x between vowels, then try allowing n on the left."""
+    stress_index(word)
+    parts = tuple(normalize("NFC", part) for part in word)
+    full = "".join(parts)
+    if len(parts) != 2:
+        return (full,) * 3
+    left, right = parts
+    plain = normalize("NFD", right).replace("\u0301", "")
+    if not fullmatch("[sx][aeiou].*", plain):
+        return (full,) * 3
+    end = normalize("NFD", left).replace("\u0301", "")
+    voiced = left + {"s": "z", "x": "j"}[right[0]] + right[1:]
+    narrow = voiced if end.endswith(tuple("aeiou")) else full
+    return full, narrow, voiced if end.endswith("n") else narrow
+
+
 def front_vowel_loss(word: tuple[str, ...]) -> str:
     """Notebook 23. Restrict the original two-syllable trial to simple e or i."""
     candidate = final_i(word)
@@ -404,3 +421,7 @@ if __name__ == "__main__":
                           (("mo", "ken"), "ni"), (("ve", "len"), "mi")):
         label = ".".join(word) + " " + pronoun
         print(f"{label:13}{' / '.join(n_before_ni(word, pronoun))}")
+    print("input        keep / voice between vowels / also after n")
+    for word in (("ren", "so"), ("ren", "zo"), ("pa", "sos"), ("te", "xem"),
+                 ("i", "xar"), ("ka", "xir"), ("pa", "sal"), ("ta", "xom"), ("pa", "ma")):
+        print(f"{'.'.join(word):13}{' / '.join(voicing_trial(word))}")

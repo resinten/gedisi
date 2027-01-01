@@ -1,4 +1,4 @@
-"""Sound auditions only. Run python wordgen.py [seed] for a round of twelve."""
+"""Sound auditions only. Run python wordgen.py [seed] for twelve originals and four sound pairs."""
 import random
 import sys
 from unicodedata import normalize
@@ -17,7 +17,7 @@ ACCEPTED = (
 ACCEPTED += "Teumel Veuver Serach Veren Vilavel Melen Thyvél".split()
 LESS_LIKED += ["Daran", "Daron", "Silin", "Thivel"]
 PENDING = "Koron Barach Malach Saravel Calaven Taran Valan".split()
-RESERVED = ["Leu", "Leuven"]
+RESERVED = ["Leu", "Leuven", "Renzo", "Pama"]
 REVIEWED = FAVORITES + LESS_LIKED + UNRATED + ACCEPTED + PENDING + RESERVED
 
 # Hand-tuned from round two. Test the final vowel in matched pairs
@@ -68,6 +68,33 @@ def audition(seed=3):
                     raise ValueError(f"Exhausted {anchor} pattern")
 
 
+def sound_pairs(seed=3):
+    """Notebook 36. Add one r or voice one consonant at a time."""
+    rng = random.Random(seed)
+    used = {sound_key(w) for w in REVIEWED}
+    used.update(sound_key(w) for _, w, _ in audition(seed))
+    for plain, marked in (("b", "br"), ("t", "tr"), ("s", "z"), ("x", "j")):
+        if marked.endswith("r"):
+            # Keep the onset intact. Avoid the disliked ra sequence.
+            frames = ["{}" + v + "-" + tail for v, tail in product(
+                ("e", "i", "o", "eu"), ("len", "ven", "lach", "mel"))]
+        else:
+            frames = [head + "-{}" + tail for head, tail in product(
+                ("ae", "me", "vi", "oe", "en", "an"), ("el", "ir", "en", "o"))]
+        rng.shuffle(frames)
+        for frame in frames:
+            pair = [frame.format(c) for c in (plain, marked)]
+            forms = [parts.replace("-", "").capitalize() for parts in pair]
+            if not used.intersection(map(sound_key, forms)):
+                used.update(map(sound_key, forms))
+                for form, parts in zip(forms, pair):
+                    yield f"{plain}/{marked}", form, parts
+                break
+        else:
+            raise ValueError(f"Exhausted {plain}/{marked} contrast")
+
+
 if __name__ == "__main__":
-    for source, form, syllables in audition(int(sys.argv[1]) if len(sys.argv) > 1 else 3):
+    seed = int(sys.argv[1]) if len(sys.argv) > 1 else 3
+    for source, form, syllables in (*audition(seed), *sound_pairs(seed)):
         print(f"{form:12} {syllables:14} {source}")

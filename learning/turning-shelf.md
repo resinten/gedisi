@@ -10,7 +10,7 @@ Put one clean bowl on a towel. Drop a scrap of paper in the other to stand for s
 | **Var mi aen ijar penel.** | I want one clean bowl. | Pass the one on the towel. |
 | **Ha kolal ti penel?** | Will you wash the bowl? | Agree with **Ia.** and pretend to scrub the one you pointed at. |
 
-Say **ijar** EE-jahr, with the *j* of *jam*. Try **var mee ayn EE-jahr PEH-nehl**. You can leave out **aen** and say **Var mi ijar penel.** Give *mee* and *EE* a beat each. Say **kolal** KOH-lahl.
+Say **ijar** EE-zhahr, with the *zh* sound in *usual*. Try **var mee ayn EE-zhahr PEH-nehl**. You can leave out **aen** and say **Var mi ijar penel.** Give *mee* and *EE* a beat each. Say **kolal** KOH-lahl.
 
 ## Rescue the request
 

@@ -3,7 +3,7 @@ import unittest
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
                          kl_repairs, medial_i, n_before_ni, or_orders, owner_boundary, p_orders, pl_orders,
-                         r_before_t, request_boundary, route_orders, stress_index, xer_boundary)
+                         r_before_t, request_boundary, route_orders, stress_index, voicing_trial, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -373,3 +373,12 @@ class FerryTrial(unittest.TestCase):
             n_before_ni(("ve", "len"), "mi ni")
         with self.assertRaises(ValueError):
             n_before_ni(("vele", "n"), "ni")
+
+    def test_voicing_scope(self):
+        self.assertEqual(voicing_trial(("ren", "so")), ("renso", "renso", "renzo"))
+        self.assertEqual(voicing_trial(("te", "xem")), ("texem", "tejem", "tejem"))
+        self.assertEqual(voicing_trial(("pa", "sal")), ("pasal", "pazal", "pazal"))
+        self.assertEqual(voicing_trial(("ta", "xo\u0301m")), ("taxóm", "tajóm", "tajóm"))
+        for word in (("ren", "zo"), ("pa", "ma"), ("xom",), ("an", "sta"),
+                     ("al", "so"), ("ge", "di", "si"), ("li", "r")):
+            self.assertEqual(voicing_trial(word), ("".join(word),) * 3)

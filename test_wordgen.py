@@ -1,6 +1,6 @@
 import unittest
 
-from wordgen import REVIEWED, audition, sound_key
+from wordgen import REVIEWED, audition, sound_key, sound_pairs
 
 
 class AuditionTest(unittest.TestCase):
@@ -32,3 +32,21 @@ class AuditionTest(unittest.TestCase):
         self.assertIn("Thivel", REVIEWED)
         self.assertEqual(sound_key("Thyvél"), sound_key("THYVE\u0301L"))
         self.assertEqual(len({sound_key(w) for w in ("Thivel", "Thyvel", "Thyvél")}), 3)
+
+    def test_new_pairs_change_one_sound(self):
+        self.assertTrue({"Renzo", "Pama"} <= set(REVIEWED))
+        for seed in range(100):
+            pairs = list(sound_pairs(seed))
+            self.assertEqual(pairs, list(sound_pairs(seed)))
+            used = {sound_key(w) for w in REVIEWED}
+            used.update(sound_key(w) for _, w, _ in audition(seed))
+            self.assertEqual(len(pairs), 8)
+            for label, form, parts in pairs:
+                self.assertNotIn(sound_key(form), used)
+                used.add(sound_key(form))
+                self.assertEqual(form.lower(), parts.replace("-", ""))
+            for label in ("b/br", "t/tr", "s/z", "x/j"):
+                a, b = label.split("/")
+                left, right = [parts for key, _, parts in pairs if key == label]
+                self.assertEqual(left.replace(a, b, 1), right)
+                self.assertIn(b if len(b) == 2 else "-" + b, right)

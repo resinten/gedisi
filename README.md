@@ -8,6 +8,8 @@ We want to use Gedisi with friends at Renaissance faires and around a campfire. 
 
 [Two Oar Thief](games/two-oar/) is a rhythm game for four to six. Print the tiles or bring your own.
 
+Try [Hold my place](learning/hold-my-place.md) between games. [The place beside the oar](history/kept-place.md) tells the story behind the two requests.
+
 ## Play in your browser
 
 [The Third Oar](learning/third-oar.md) is a short branching story for one reader or two friends. Follow the links to choose your replies. No installation needed. Read [the Lost Ones](culture/lost-ones.md) afterward.

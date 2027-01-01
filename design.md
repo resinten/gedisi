@@ -6,6 +6,9 @@ Celtic and Gaelic sounds lead. A secondary Arabic and Hebrew influence, especial
 
 | Spelling | Reading | Status |
 |---|---|---|
+| br, tr | start a syllable together as in *bring* and *tree* | requested, keep the r light |
+| z | /z/ as in *zoo* | requested, as in *renzo* |
+| j | /ʒ/ as in *usual* | requested soft sound, shown as zh in reading guides |
 | f | /f/ as in fire | requested, already in *fen* (five) and *efin* (mend) |
 | th | /θ/ as in thin | requested spelling, proposed sound |
 | x | /ʃ/ as in ship | requested |
@@ -66,6 +69,14 @@ Brian preferred **Thyvél** (thih-VEHL, /θɪˈvɛl/) to *Thivel* (THEE-vehl, wi
 
 Keep the sound of *Thyvél* available. Its use as a ferry name in [the crossing](history/one-sail.md) is a proposal. No dictionary meaning or historical origin is assigned.
 
+## Sound audition 07 · br, tr, z and j
+
+Keep **br** and **tr** together at the start of a word. Say **Brilen** (BREE-lehn) and **Tromel** (TROH-mehl) with no extra vowel before the *r*. Other consonant pairs can have their own trials. Keep **Brian** as its speaker says it.
+
+Hold an **s** and add voice to get **z**. Do the same with **x** (sh) to get **j** (zh). Read **pazos** PAH-zohss, **ijar** EE-zhahr and **Kajir!** KAH-zheer. The letters *zh* only appear in pronunciation help.
+
+Run `python wordgen.py 3` for the usual twelve followed by four pairs. Try **Bilen / Brilen**, **Tomel / Tromel**, **Visen / Vizen** and **Aexo / Aejo**. These are sound trials. Keep **pama** (dog) and **renzo** (ruler) from [Take 2](history/kept-place.md#a-name-and-a-title).
+
 ## Everyday grammar · working proposal
 
 Use verb–subject–object order. Put ha first for a yes/no question, ke before the verb for negation. Use both in that order. Keep verbs unchanged across speakers. Put a number before a noun and leave the noun bare.
@@ -94,7 +105,7 @@ Point to a particular item and put its owner after it. **Penel mi.** My bowl. **
 
 ## Asking for a particular kind · trial
 
-Try one condition before the noun, after any count. **Ijar penel.** The bowl is clean. **Var mi aen ijar penel.** I want one clean bowl. Use **Ha kolal ti penel?** to ask a friend to wash it. The [shelf lesson](learning/turning-shelf.md) tries *ijar* (clean) and *xolor* (dry) with bowls and towels. Keep the ordinary spelling of *mi ijar* and give both vowels time. Read **j** as in *jam*, following [*Kajir!*](games/two-oar/calls.md).
+Try one condition before the noun, after any count. **Ijar penel.** The bowl is clean. **Var mi aen ijar penel.** I want one clean bowl. Use **Ha kolal ti penel?** to ask a friend to wash it. The [shelf lesson](learning/turning-shelf.md) tries *ijar* (clean) and *xolor* (dry) with bowls and towels. Keep the ordinary spelling of *mi ijar* and give both vowels time. Read **j** as in *usual*, as in [*Kajir!*](games/two-oar/calls.md).
 
 ## Picking one out · trial
 

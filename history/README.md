@@ -198,6 +198,10 @@ Notebook 34 follows Vela’s bit of sailcloth up the steps twice. In [May I take
 
 Notebook 35 follows *Ha velen?* from the game board to the oven. In [Ready now?](../learning/ready.md) check the crew, the bag and the decision to leave. Try shortening the two adjacent *n* sounds in *velen ni* before and after vowel loss.
 
+## [The place beside the oar](kept-place.md)
+
+Notebook 36 keeps *pama* and *renzo* and follows a saved seat into the bread line. Try [Hold my place](../learning/hold-my-place.md) before the next game. Test voicing between vowels and after *n*.
+
 ## Next open thread
 
-A player takes the loose end so the buyer can join a game. What did the player agree to do? Try “Hold my place” and “Take my turn” with a friend in a queue and at the table. Compare [*xom*](basket.md) “hold, save,” [*poris*](third-bundle.md) “turn” and Take 2 *tejem* “replace.” Let the buyer come back before the bread is ready in one round and after it has changed hands in another.
+A visitor offers to sit out so a friend can join the next game. The baker brings another stool. Can friends ask “Can I join you?” and distinguish adding a player from replacing one? Try [*mobel*](../games/two-oar/calls.md) “play,” *tejem* “stand in for” and Take 2 *le* “with.” Run it with four players and then with a full table. Give the visitor a way to invite someone along to the faire too.
