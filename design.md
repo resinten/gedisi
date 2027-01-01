@@ -99,3 +99,7 @@ When both people see the alternatives, try **Kia penel?** (Which bowl?) and repl
 ## Finding a known item · trial
 
 **Kia penel?** asks which bowl. **Penel kia?** asks where it is. Try the latter as a short form of **Bi penel kia?** Answer with **in** and a place, as in **In mahar.** (In the bag.) Keep **ha** for a guess like **Ha bi penel in mahar?** The [packing lesson](learning/where.md) asks for one place at a time. A landmark can leave the exact position open.
+
+## Deciding together · trial
+
+At a decision point **Ha tal ni?** asks “Shall we go?” Compare **Ha tal ti?** “Are you going?” Use **xe** with inclusive **ni** to propose a shared action, as in **Xe kemel ni!** “Let’s wait!” Leave off *xe* for a report, **Kemel ni.** “We’re waiting.” A bare **Kemel!** tells the listener to wait. Try **tu kewar** (“this moment”) at the end for explicit “now.” See [the faire gate](learning/gate.md).

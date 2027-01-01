@@ -65,12 +65,22 @@ def ending_orders():
     }
 
 
+def _copy_vowel(stem: str, cluster: str) -> str:
+    if (not stem.startswith(cluster) or len(stem) < 3 or stem[2] not in "aeiou"
+            or stem[2:4] in ("ae", "oe", "ia", "ie", "eu")):
+        raise ValueError(f"Supply a trial stem beginning with {cluster} and a simple vowel.")
+    return "k" + stem[2] + stem[1:]
+
+
 def initial_kl(stem: str) -> tuple[str, str]:
     """Notebook 12. Compare loss of k with copying a single vowel into the cluster."""
-    if (not stem.startswith("kl") or len(stem) < 3 or stem[2] not in "aeiou"
-            or stem[2:4] in ("ae", "oe", "ia", "ie", "eu")):
-        raise ValueError("Supply a trial stem beginning with kl and a simple vowel.")
-    return stem[1:], "k" + stem[2] + stem[1:]
+    return stem[1:], _copy_vowel(stem, "kl")
+
+
+def initial_kr(stem: str) -> tuple[str, str, str]:
+    """Notebook 22. Compare losing either consonant with copying the following vowel."""
+    expanded = _copy_vowel(stem, "kr")
+    return stem[1:], "k" + stem[2:], expanded
 
 
 def _shorten_mm(left: str, right: str) -> str:
@@ -153,3 +163,6 @@ if __name__ == "__main__":
     print("phrase     keep n / assimilate / assimilate then shorten m+m")
     for noun in ("mahar", "pasal", "pazos", "ro", "dom"):
         print(f"{'in ' + noun:11}{' / '.join(after_in(noun))}")
+    print("stem      drop k / drop r / copy vowel")
+    for stem in ("krimel", "krim", "kris", "krigum", "kril"):
+        print(f"{stem:10}{' / '.join(initial_kr(stem))}")

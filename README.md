@@ -43,8 +43,9 @@ Try these with friends or use the solo practice commands.
 | [A clean bowl before we go](learning/turning-shelf.md) | `python supper.py --shelf` |
 | [Which bowl?](learning/which-bowl.md) | `python supper.py --which` |
 | [Where’s the bowl?](learning/where.md) | `python supper.py --where` |
+| [Shall we go?](learning/gate.md) | `python gate.py` |
 
-Both programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
+These programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
 
 Keep the ID if a spelling changes. Add a row when a new sense needs its own example or contrast. The source column gives a path from the repository root. *Protected* marks a fixed form, *field* an existing teaching use, *trial* an audition in context and *proposal* a suggested sense. Only protected forms are locked. These labels record design decisions, with no claim of independent speaker testing.
 

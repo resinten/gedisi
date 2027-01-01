@@ -1,7 +1,7 @@
 import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_ul, initial_kl,
-                         owner_boundary, request_boundary, stress_index)
+                         initial_kr, owner_boundary, request_boundary, stress_index)
 
 
 class FerryTrial(unittest.TestCase):
@@ -151,3 +151,14 @@ class FerryTrial(unittest.TestCase):
         for bad in ("", "in mahar"):
             with self.assertRaises(ValueError):
                 after_in(bad)
+
+    def test_wait_cluster(self):
+        self.assertEqual(initial_kr("krimel"), ("rimel", "kimel", "kirimel"))
+        self.assertNotIn("kemel", initial_kr("krimel"))
+        self.assertEqual(initial_kr("krim")[0], "rim")
+        self.assertEqual(initial_kr("kris")[2], "kiris")
+        self.assertEqual(initial_kr("krigum")[1], "kigum")
+        self.assertNotIn("karil", initial_kr("kril"))
+        for stem in ("kr", "klis", "krael", "kemel"):
+            with self.assertRaises(ValueError):
+                initial_kr(stem)

@@ -142,6 +142,10 @@ Notebook 20 follows the skipper’s chipped bowl below deck. Try [Which bowl?](.
 
 Notebook 21 follows the last supper bag aboard. Try [Where’s the bowl?](../learning/where.md) to ask for an item and then its container. Compare a possible change to the last sound of *in* before *mahar* and *pasal*.
 
+## [The last hand](last-hand.md)
+
+Notebook 22 follows the supper bag’s carrier back to the firewood pegs. Try [Shall we go?](../learning/gate.md) to ask about a friend’s plans and suggest waiting together. Compare three possible histories for the opening sounds of *kemel*.
+
 ## Next open thread
 
-The bag is aboard. The last hand is still on the landing. One friend wants to leave now and another wants to wait for the person ashore. Check Take 2 for “go,” “wait,” “now” and the proposal particle *xe*. Try “Shall we go?” against “Are you going?” and give two friends a short way to suggest waiting at the faire gate. Keep an invitation distinct from a report or an order.
+Two friends at the gate agree to wait. Their missing friend is at a different gate. Give them a short way to say “Come here” and “I’m coming” that survives a change of speaker. Check Take 2 *tes* and *tal*, the seating calls *tu* and *rol* and the named meeting place *in xir*. Try the exchange from opposite ends of camp, then have the caller move before the reply.

@@ -5,7 +5,7 @@ answer.no,ke,keh,no,standalone reply,field,learning/field-card.md
 clause.negate,ke,keh,negate a verb,before the verb,field,design.md
 person.speaker,mi,mee,I or me,current speaker,field,learning/field-card.md
 person.listener,ti,tee,you,person addressed,field,learning/field-card.md
-person.inclusive,ni,nee,we including you,here the two people trading seats,proposal,history/one-bench.md
+person.inclusive,ni,nee,we including you,includes the speaker and the person addressed,proposal,history/one-bench.md
 posture.sit,xin,sheen,sit,at a place or beside a person,proposal,history/one-bench.md
 home.reside,xin,sheen,make a home,household context beyond a night of sleep,proposal,history/hearth-hearing.md
 position.beside,tura,TOO-rah,beside,either side on the same bench,trial,games/two-oar/calls.md
@@ -57,3 +57,10 @@ container.bag,mahar,MAH-hahr,bag or pouch,holds packed gear or game tiles,trial,
 furniture.table,pasal,PAH-sahl,table,serves as a meeting or search point,trial,games/two-oar/calls.md
 game.tile,kora,KOH-rah,playing tile,one piece or the pieces collectively,trial,games/two-oar/calls.md
 presence.exist,bi,bee,be present,availability for sale requires more context,field,learning/field-card.md
+motion.go,tal,tahl,go,travel onward with no destination specified,trial,history/last-hand.md
+motion.wait,kemel,KEH-mehl,wait,hold off for a time with no object required,trial,games/two-oar/calls.md
+mood.together,xe,sheh,let's,propose a shared action without claiming agreement,proposal,history/last-hand.md
+time.moment,kewar,KEH-wahr,moment,a short interval of unspecified length,proposal,history/last-hand.md
+time.now,tu kewar,too KEH-wahr,now,this moment relative to the speaker,proposal,history/last-hand.md
+waypoint.gate,xir,sheer,gate,opening used as a meeting place,proposal,history/last-hand.md
+perception.see,mel,mehl,see,visual perception of the named thing,field,learning/field-card.md
