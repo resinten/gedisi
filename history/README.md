@@ -202,6 +202,10 @@ Notebook 35 follows *Ha velen?* from the game board to the oven. In [Ready now?]
 
 Notebook 36 keeps *pama* and *renzo* and follows a saved seat into the bread line. Try [Hold my place](../learning/hold-my-place.md) before the next game. Test voicing between vowels and after *n*.
 
+## [The fifth stool](fifth-stool.md)
+
+Notebook 37 follows *le* “with” from walking together to playing against a friend. Try [Can I join you?](../learning/fifth-stool.md) at two table sizes. Compare quick and careful readings of *pasal* while keeping *tasur* and *taxom* steady.
+
 ## Next open thread
 
-A visitor offers to sit out so a friend can join the next game. The baker brings another stool. Can friends ask “Can I join you?” and distinguish adding a player from replacing one? Try [*mobel*](../games/two-oar/calls.md) “play,” *tejem* “stand in for” and Take 2 *le* “with.” Run it with four players and then with a full table. Give the visitor a way to invite someone along to the faire too.
+The baker wants to fix the short leg. The child wants it left alone for the sloping landing. Can you ask a friend to help mend something and then ask to borrow a tool instead? Try *efin* “mend” with a blanket at camp. Keep *le* for the helper while testing whether the tool needs a separate word or just a second request.

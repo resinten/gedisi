@@ -131,3 +131,6 @@ title.ruler,renzo,REHN-zoh,ruler,gender-neutral title retained from Take 2,prote
 time.turn,poris,POH-reess,turn,one opportunity to act or be served,proposal,history/kept-place.md
 queue.save,xom,shohm,hold a place,keep a turn open for its original holder,proposal,history/kept-place.md
 duty.replace,tejem,TEH-zhehm,stand in for someone,the object is the person relieved for the agreed task,proposal,history/kept-place.md
+relation.companion,le,leh,with,introduces a fellow participant without assigning a team,proposal,history/fifth-stool.md
+game.play,mobel,MOH-behl,play,take part in a game,trial,games/two-oar/calls.md
+game.lose,taxom,TAH-shohm,lose a game,says who lost the round with no object required,trial,games/two-oar/calls.md

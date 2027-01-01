@@ -3,7 +3,8 @@ import unittest
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
                          kl_repairs, medial_i, n_before_ni, or_orders, owner_boundary, p_orders, pl_orders,
-                         r_before_t, request_boundary, route_orders, stress_index, voicing_trial, xer_boundary)
+                         r_before_t, request_boundary, route_orders, stress_index, voicing_options,
+                         voicing_trial, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -382,3 +383,19 @@ class FerryTrial(unittest.TestCase):
         for word in (("ren", "zo"), ("pa", "ma"), ("xom",), ("an", "sta"),
                      ("al", "so"), ("ge", "di", "si"), ("li", "r")):
             self.assertEqual(voicing_trial(word), ("".join(word),) * 3)
+
+    def test_table_can_vary_by_pace_or_accent(self):
+        word = ("pa", "sal")
+        self.assertEqual(voicing_options(word), ("pasal",))
+        for quick, accent in ((True, False), (False, True), (True, True)):
+            self.assertEqual(voicing_options(word, quick=quick, voicing_accent=accent),
+                             ("pasal", "pazal"))
+
+    def test_recent_voicing_spreads_by_word(self):
+        # Even another intervocalic s stays put in the limited trial.
+        self.assertEqual(voicing_trial(("ta", "sur"))[1], "tazur")
+        self.assertEqual(voicing_trial(("ta", "xom"))[1], "tajom")
+        for word in (("ta", "sur"), ("ta", "xom"), ("pa", "zos"), ("te", "jem"),
+                     ("ren", "zo"), ("pa", "ma"), ("ge", "di", "si"), ("lir",)):
+            self.assertEqual(voicing_options(word, quick=True, voicing_accent=True),
+                             ("".join(word),))

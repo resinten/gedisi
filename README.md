@@ -10,6 +10,8 @@ We want to use Gedisi with friends at Renaissance faires and around a campfire. 
 
 Try [Hold my place](learning/hold-my-place.md) between games. [The place beside the oar](history/kept-place.md) tells the story behind the two requests.
 
+**Ha mobel mi le ti?** Can I play with you? Try [joining a game](learning/fifth-stool.md) with a friend and seven coins. Listen for two ways to say *pasal* in [The fifth stool](history/fifth-stool.md).
+
 ## Play in your browser
 
 [The Third Oar](learning/third-oar.md) is a short branching story for one reader or two friends. Follow the links to choose your replies. No installation needed. Read [the Lost Ones](culture/lost-ones.md) afterward.

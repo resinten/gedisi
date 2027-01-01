@@ -77,11 +77,19 @@ Hold an **s** and add voice to get **z**. Do the same with **x** (sh) to get **j
 
 Run `python wordgen.py 3` for the usual twelve followed by four pairs. Try **Bilen / Brilen**, **Tomel / Tromel**, **Visen / Vizen** and **Aexo / Aejo**. These are sound trials. Keep **pama** (dog) and **renzo** (ruler) from [Take 2](history/kept-place.md#a-name-and-a-title).
 
+## Sound audition 08 · a recent change in speech
+
+Teach **pasal** (table) as PAH-sahl. Try hearing PAH-zahl from a fast speaker or in a particular accent. Keep one spelling and let speakers keep the *s* at any speed. In [the fifth stool trial](history/fifth-stool.md), **pazos** (basket) always has *z* and **taxom** (lose a game) keeps *x*.
+
 ## Everyday grammar · working proposal
 
 Use verb–subject–object order. Put ha first for a yes/no question, ke before the verb for negation. Use both in that order. Keep verbs unchanged across speakers. Put a number before a noun and leave the noun bare.
 
 Use light agglutination. For the first lessons allow at most one productive affix per word, favoring a suffix. The field card needs zero. If a form starts to repeat syllables like gar-ga-ra-rul, try separate words and read the whole line at normal speed. Keep poetic distinctions optional.
+
+## Joining in · trial
+
+Add **le** (leh) and a companion after the person acting. **Ha mobel mi le ti?** “Can I play with you?” leaves both of us in the game. **Ha tejem mi ti?** “Shall I take your place?” offers a substitution. Try [the same invitation at camp](learning/fifth-stool.md) with **tal** (go). Leave the use of *with* for tools open.
 
 ## Translation contract
 

@@ -80,6 +80,19 @@ def voicing_trial(word: tuple[str, ...]) -> tuple[str, str, str]:
     return full, narrow, voiced if end.endswith("n") else narrow
 
 
+def voicing_options(word: tuple[str, ...], *, quick: bool = False,
+                    voicing_accent: bool = False) -> tuple[str, ...]:
+    """Notebook 37. Possible readings, with the usual form always first.
+
+    Try a recent change spreading word by word. Only the word for table has picked
+    it up so far. Either pace or accent can license the extra reading.
+    """
+    usual, between_vowels, _ = voicing_trial(word)
+    if (quick or voicing_accent) and word == ("pa", "sal"):
+        return usual, between_vowels
+    return (usual,)
+
+
 def front_vowel_loss(word: tuple[str, ...]) -> str:
     """Notebook 23. Restrict the original two-syllable trial to simple e or i."""
     candidate = final_i(word)
@@ -425,3 +438,8 @@ if __name__ == "__main__":
     for word in (("ren", "so"), ("ren", "zo"), ("pa", "sos"), ("te", "xem"),
                  ("i", "xar"), ("ka", "xir"), ("pa", "sal"), ("ta", "xom"), ("pa", "ma")):
         print(f"{'.'.join(word):13}{' / '.join(voicing_trial(word))}")
+    print("modern       careful / quick / careful in a voicing accent")
+    for word in (("pa", "sal"), ("pa", "zos"), ("ta", "sur"), ("ta", "xom")):
+        readings = (voicing_options(word), voicing_options(word, quick=True),
+                    voicing_options(word, voicing_accent=True))
+        print(f"{''.join(word):13}{' / '.join(' or '.join(r) for r in readings)}")
