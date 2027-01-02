@@ -38,13 +38,21 @@ class TimeTrial(unittest.TestCase):
         self.assertEqual(ferry_form("pespa\u0301", "eth"), "pespá eth")
         self.assertEqual(ferry_form("teu", "eth"), "teu eth")
 
-    def test_only_the_repeated_call_stays_free_after_a_consonant(self):
+    def test_future_retains_v_only_after_or(self):
         for stem in ("kulor", "pesor", "xolor"):
-            self.assertEqual(ferry_form(stem, "or"), stem + " or")
+            self.assertEqual(ferry_form(stem, "or"), stem + "vor")
             self.assertEqual(ferry_form(stem, "as"), stem + "as")
-        self.assertEqual(ferry_form("pas", "as"), "pas as")
+        self.assertEqual(ferry_form("pas", "as"), "pasas")
         self.assertEqual(ferry_form("pas", "or"), "pasor")
         self.assertEqual(ferry_form("tal", "eth"), "taleth")
+
+    def test_holding_and_guarding(self):
+        stems, _ = inventory()
+        self.assertEqual({s for s in stems if ferry_form(s, "or") == s + "vor"},
+                         {"kulor", "pesor", "xolor"})
+        self.assertEqual(ferry_form("xom", "or"), "xomor")
+        self.assertEqual(ferry_form("pesor", "eth"), "pesoreth")
+        self.assertEqual(ferry_form("pespa", "or"), "pespor")
 
     def test_bread_count_and_past_existential(self):
         stems, words = inventory()

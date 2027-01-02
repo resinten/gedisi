@@ -49,7 +49,7 @@ def ferry_form(stem, ending):
     """Proposed reading of a single verb head in the time trial.
 
     Elide a weak final simple vowel after a consonant. Keep the call
-    separate after a strong vowel, a vowel pair or the same ending.
+    separate after a strong vowel or vowel pair. Only final or takes -vor.
     """
     stem = normalize("NFC", stem)
     if not stem.isalpha() or ending not in ENDINGS:
@@ -60,8 +60,8 @@ def ferry_form(stem, ending):
                 and any(c in vowels for c in stem[:-2])):
             return drop_vowel(stem, ending)
         return stem + " " + ending
-    if stem.endswith(ending):
-        return stem + " " + ending
+    if ending == "or" and stem.endswith("or"):
+        return stem + "vor"
     return stem + ending
 
 

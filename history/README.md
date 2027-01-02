@@ -230,6 +230,10 @@ Try the time endings on the ferry crossing and listen for their echoes in the na
 
 A singer hears the end of a song from the other shore. Try *pespeth* in [Would you know?](../learning/last-note.md) and listen for the difference between a report about bread and an order for nine loaves.
 
+## [The bottom rung](bottom-rung.md)
+
+Try [a handoff at camp](../learning/take-over.md). Compare *xomor* with *kulorvor* and listen for the older word in a song for a child’s first crossing.
+
 ## Next open thread
 
-Back at [the bell rope](bell-rope.md), the mother braces the ladder while her daughter still has a foot on the bottom rung. Compare *Xom mi* “I’m holding it” with the trial *Xomor mi* “I’ll hold it.” Does either settle when the handoff counts? Try “I’ve got it” with *xom* and “You can go” with *pihes* or a fresh invitation to leave. Test the difference between two people briefly holding a tent pole and one agreeing to take over. Give the first holder a way to check before letting go.
+The helper promises to hold the pole at the bell. What if the wind turns first? Try *Tibor mi* and *Rekamor mi* at a fork where both paths reach the boat. Give a walker a short way to change an announced choice. Contrast waiting for a useful cue with leaving the choice to someone else through indecision. Keep either direction honorable.

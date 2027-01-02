@@ -50,7 +50,7 @@ The earlier [trial for the middle syllable](white-spoke.md#where-did-the-sp-come
 | pespa + or | pespa or | pespaor | pespor |
 | pespa + eth | pespa eth | pespaeth | pespeth |
 
-Try the same shortening in *pelu* “heavy” and *tibi* “turn left.” Keep the vowel when it bears stress. Where a call would repeat the end of the stem, give the call a beat of its own. **Pesor or mi.** “I'll guard.” Compare **Pespor mi.** “I'll know.” Keep both *or* sounds in the first line. Whether that helps at speed is open.
+Try the same shortening in *pelu* “heavy” and *tibi* “turn left.” Keep the vowel when it bears stress. After final *or*, keep [the old v](bottom-rung.md#where-the-v-survives). **Pesorvor mi.** “I'll guard.” Compare **Pespor mi.** “I'll know.” Listen for the extra syllable in the first line.
 
 ## The baker's objection
 

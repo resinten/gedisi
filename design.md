@@ -102,7 +102,7 @@ When **vir-** meets an initial **r**, write and say it once. **Vir + renzo → v
 
 Try **Moken dil mi.** “My friend arrived.” If you want to specify a female friend, **Moken vodil mi.** Only the noun changes.
 
-Use these prefixes on people and animals. Leave personified spirits open for a story to explore. One possible history is that *vir* and *vo* were separate words that became closely attached to kin terms. That origin and a preference for bare *renzo* in official speech remain proposals.
+Use these prefixes on people and animals. Leave personified spirits open for a story to explore. One possible history is that *vir* and *vo* were separate words that became closely attached to kin terms. That origin and a preference for bare *renzo* in official speech remain proposals. In [verse](history/bottom-rung.md#the-return-verse), *vomena* can evoke “people who bring the future.” Reserve independent *vor* for poetry and ancient texts.
 
 ## Joining in · trial
 
@@ -214,4 +214,4 @@ Keep the bare verb neutral in time. Read it as present by default and let the co
 
 ### A short answer · trial
 
-Try [*pespeth mi*](learning/last-note.md) “I would know.” When a time word joins a verb, drop an unstressed final simple vowel after a consonant. Keep the time word separate after a stressed vowel or a vowel pair, or when the same sounds would repeat at the join (*bi as*, *pesor or*). Otherwise try ordinary attachment (*talas*). The [sound trial](history/last-note.md) applies only to a verb with a time word. Keep *pespa* whole in the dictionary and leave *Leu*, *Leuor* and other nouns alone.
+Try [*pespeth mi*](learning/last-note.md) “I would know.” When a time word joins a verb, drop an unstressed final simple vowel after a consonant. Keep the time word separate after a stressed vowel or a vowel pair (*bi as*, *bi or*). Use **-vor** for the future after **-or** (*kulorvor*, *pesorvor*, *xolorvor*). Keep the stem vowel. Ordinary attachment gives *talas*, *pasas* and *xomor*. The [sound trial](history/last-note.md) applies only to a verb with a time word. Keep *pespa* whole in the dictionary and leave *Leu*, *Leuor* and other nouns alone.

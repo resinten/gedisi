@@ -12,7 +12,7 @@ By supper she had given him back the knife.
 
 ## Three calls at the post
 
-Suppose early crews used three short calls after naming a crossing. Try reconstructed \*as “gone by,” \*or “coming in” and \*eth “given the wind.” A passenger who heard the boatman call *xulen or* every morning and *xulen as* every evening could take the calls for part of the verb. Imagine the habit spreading inland when a carrier has to say which loads went, which will go and which would go if the road dries.
+Suppose early crews used three short calls after naming a crossing. Try reconstructed \*as “gone by,” \*vor “coming in” and \*eth “given the wind.” A passenger who heard the boatman call *xulen vor* every morning and *xulen as* every evening could take the calls for part of the verb. Imagine the habit spreading inland when a carrier has to say which loads went, which will go and which would go if the road dries.
 
 | At the landing | What you hear |
 |---|---|
@@ -47,12 +47,12 @@ A progressive passenger might call her **Leuor** (LOY-or), thinking of the perso
 
 ## A second reading
 
-For the difficult joins, try letting any speaker give the old call its own beat. **Pesor or mi.** “I’ll guard.” **Bi as puror.** “There was bread.” Compare with **Pesoror mi** and **Bias puror**. Have a friend say which lines sound like two words and which time they heard. If the extra beat helps, it offers a regular alternative across verbs without a list of exceptions.
+The first trial left a space in *pesor or*. Brian found the repetition awkward even with a pause. Try **Pesorvor mi.** “I’ll guard.” Keep **Bi as puror.** “There was bread.” See [the return verse](bottom-rung.md#the-return-verse) for the older free word.
 
 ## Hear the seams
 
 The audit counts distinct spellings in the starter dictionary selected for verbal or predicate use, the [Two Oar actions](../games/two-oar/calls.md#table-dictionary) and additional story and lesson trials. It counts the last verb of *xer mel* once under *mel*. It tests spelling, leaving stress, sound mergers and the placement of endings in longer phrases open.
 
-- Try *pasas* “handed over,” *kuloror* “will stop,” *pesoror* “will guard” and *xoloror* “will be dry.” Shortening a repeated ending all the way back to the stem erases the very distinction we wanted.
+- Keep *pasas* “handed over.” The literal joins *kuloror*, *pesoror* and *xoloror* remain comparison forms only. Shortening a repeated ending all the way back to the stem erases the very distinction we wanted.
 - Try *bi + as* aloud. A reader seeing *bias* may hear the familiar *ia* of **Ia**. Also listen to *tibi + as*, *pespa + as* and *pespa + eth*. The last spelling invites *ae*.
 - Keep *kavas* “coin,” *levas* “bell,” *teras* “cloak” and *puror* “bread” whole. An old rhyme alone tells us nothing about a word’s history.
