@@ -2,7 +2,7 @@ import unittest
 
 from ferry_trial import SEA
 from gedisi import spell
-from tense_trial import ENDINGS, HEADS, attachment, collisions, drop_vowel, ferry_form, inventory
+from tense_trial import ENDINGS, HEADS, attachment, collisions, drop_vowel, ferry_form, future_orders, inventory
 from vocabulary import vocabulary
 
 
@@ -65,3 +65,11 @@ class TimeTrial(unittest.TestCase):
         for stem, ending in (("", "or"), ("xer pespa", "as"), ("pespa", "aseth")):
             with self.assertRaises(ValueError):
                 ferry_form(stem, ending)
+
+    def test_future_shortening_can_feed_elision(self):
+        self.assertEqual(future_orders("tibi"), ("tibivor", "tibor", "tibior"))
+        self.assertEqual(future_orders("pespa"), ("pespavor", "pespor", "pespaor"))
+        self.assertEqual(future_orders("rekam"), ("rekamvor", "rekamor", "rekamor"))
+        self.assertEqual(future_orders("bi"), ("bi vor", "bi or", "bi or"))
+        self.assertEqual(future_orders("kulor"), ("kulorvor",) * 3)
+        self.assertEqual(future_orders("tibí"), ("tibí vor", "tibí or", "tibí or"))

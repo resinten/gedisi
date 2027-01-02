@@ -1,6 +1,6 @@
 import unittest
 
-from gate import (crossing_rounds, fork_rounds, load_rounds, meeting_rounds, pickup_rounds,
+from gate import (course_rounds, crossing_rounds, fork_rounds, load_rounds, meeting_rounds, pickup_rounds,
                   rounds, spoken, witness_rounds)
 
 
@@ -62,6 +62,25 @@ class GateTest(unittest.TestCase):
             self.assertEqual(answers[f"{first} You now see your friend at {name} Gate."],
                              "Kia xir?")
         self.assertEqual(answers["Two possible gates. Friend says: In xir."], "Kia xir?")
+
+    def test_course_owner_and_route_are_different_questions(self):
+        turns = dict(course_rounds())
+        self.assertEqual(turns["Say: Whose call is it?"], "Tali ko?")
+        self.assertEqual(turns["Say: My call. Use two words."], "Tali mi.")
+        self.assertEqual(turns["Leader: Tali mi. Kemel mi do levas. The bell rings."],
+                         "Kia tali do kalen?")
+
+    def test_wind_alone_does_not_change_the_announced_turn(self):
+        turns = dict(course_rounds())
+        for side, first, other, check in (
+            ("left", "Tibor mi.", "Rekamor mi.", "Ha tibor ti?"),
+            ("right", "Rekamor mi.", "Tibor mi.", "Ha rekamor ti?"),
+        ):
+            self.assertEqual(turns[f"Say: I'll go {side}."], first)
+            self.assertEqual(turns[f"Leader: {first} Wind turns. No further words."], check)
+            self.assertEqual(turns[f"Leader: {other} Wind turns. Leader: {first}"], check)
+            self.assertEqual(turns[f"Leader: {first} Then: Ke {first.lower()}"],
+                             "Kia tali do kalen?")
 
     def test_destination_and_location(self):
         answers = dict(fork_rounds())

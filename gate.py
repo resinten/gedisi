@@ -1,7 +1,8 @@
-"""Notebooks 22–26, 28 and 34. Speak a line at the faire gate, then type it to check the words."""
+"""Faire and landing lessons. Speak a line at the faire gate, then type it to check the words."""
 from argparse import ArgumentParser
 from random import shuffle
 
+from tense_trial import ferry_form
 from vocabulary import vocabulary
 
 
@@ -91,6 +92,32 @@ def fork_rounds():
                     check = f"{words['question.polar'].capitalize()} {words['side.' + guess]} {me}?"
                     reply = words["answer.yes" if guess == side else "answer.no"].capitalize()
                     yield f"{layout} {question} Walker checks: {check}", f"{reply}. {call}."
+
+
+def course_rounds():
+    """A crew carrying a sail. Ask about the announced plan, never infer a turn."""
+    w = vocabulary()
+    mi, ti = w["person.speaker"], w["person.listener"]
+    ha, ke = w["question.polar"].capitalize(), w["clause.negate"].capitalize()
+    call = w["duty.course"].capitalize()
+    yield "Say: Whose call is it?", f"{call} {w['question.who']}?"
+    yield "Say: My call. Use two words.", f"{call} {mi}."
+    wait = f"{w['motion.wait'].capitalize()} {mi} {w['time.until']} {w['time.bell']}."
+    yield "Say: I'll wait until the bell. Use the bare verb.", wait
+
+    ask_route = (f"{w['question.which'].capitalize()} {w['travel.route']} "
+                 f"{w['relation.destination']} {w['vessel.boat']}?")
+    for side, other in (("left", "right"), ("right", "left")):
+        verb = ferry_form(w["direction." + side], "or")
+        plan = f"{verb.capitalize()} {mi}."
+        previous = f"{ferry_form(w['direction.' + other], 'or').capitalize()} {mi}."
+        check = f"{ha} {verb} {ti}?"
+        yield f"Say: I'll go {side}.", plan
+        yield f"Say: Will you go {side}?", check
+        yield f"Leader: {plan} Wind turns. No further words.", check
+        yield f"Leader: {previous} Wind turns. Leader: {plan}", check
+        yield f"Leader: {plan} Then: {ke} {verb} {mi}.", ask_route
+    yield f"Leader: {call} {mi}. {wait} The bell rings.", ask_route
 
 
 def crossing_rounds():
@@ -252,6 +279,7 @@ if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--meet", action="store_true", help="track a call between two gates")
+    modes.add_argument("--course", action="store_true", help="check a changed plan")
     modes.add_argument("--fork", action="store_true", help="guide someone at a fork")
     modes.add_argument("--cross", action="store_true", help="separate permission from ability")
     modes.add_argument("--witness", action="store_true", help="compare two accounts of a crossing")
@@ -274,6 +302,12 @@ if __name__ == "__main__":
         print("Translate 'Say' prompts. Otherwise answer as keeper in a full sentence.")
         print("Check permission and ground separately. Use ke before the verb to deny.")
         turns = list(crossing_rounds())
+    elif args.course:
+        print("Both lanes reach the boat. Start fresh each turn.")
+        print("Translate 'Say' prompts. Use future endings for turns.")
+        print("Otherwise check the latest announced turn with Ha ... ti?")
+        print("If no turn stands, ask Which way to the boat?")
+        turns = list(course_rounds())
     elif args.fork:
         print("Translate 'Say' prompts. Otherwise guide the walker on two dry paths.")
         print("Answer Tibi or Rekam from their side. For a check, add Ia or Ke first.")

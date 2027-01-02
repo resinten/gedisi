@@ -73,6 +73,7 @@ travel.route,tali,TAH-lee,route,chosen course to a destination even if more than
 travel.road,tale,TAH-leh,road,the physical way independent of the route chosen,proposal,history/tide-road.md
 water.river,tale,TAH-leh,river,water flowing through a channel,proposal,history/tide-road.md
 relation.destination,do,doh,to a destination,marks the goal of travel or dispatch before a place,proposal,history/tide-road.md
+duty.course,tali,TAH-lee,call on the route,responsibility for choosing a shared course while both ways remain open,proposal,history/two-lanes.md
 side.left,tibi,TEE-bee,left side,own left hand in the game,trial,games/two-oar/calls.md
 side.right,rekam,REH-kahm,right side,own right hand in the game,trial,games/two-oar/calls.md
 direction.left,tibi,TEE-bee,take the left branch,walker facing into the fork,proposal,history/tide-road.md

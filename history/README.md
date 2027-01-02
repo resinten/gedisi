@@ -234,6 +234,10 @@ A singer hears the end of a song from the other shore. Try *pespeth* in [Would y
 
 Try [a handoff at camp](../learning/take-over.md). Compare *xomor* with *kulorvor* and listen for the older word in a song for a child’s first crossing.
 
+## [The two lanes](two-lanes.md)
+
+Two porters carry a sail past a smokehouse. Ask [whose call it is](../learning/two-lanes.md) before either knows which way to turn. Compare shortening *vor* before and after vowel loss in *tibor*.
+
 ## Next open thread
 
-The helper promises to hold the pole at the bell. What if the wind turns first? Try *Tibor mi* and *Rekamor mi* at a fork where both paths reach the boat. Give a walker a short way to change an announced choice. Contrast waiting for a useful cue with leaving the choice to someone else through indecision. Keep either direction honorable.
+The carriers take shelter in the sail loft. Can you choose a patch together? Ask who gets to choose the pattern, then separate “you choose” from “I like that one.” Try *Tali ko?* away from a road. Compare *var* “want” with *belach* when a friend likes one patch but thinks the other fits the sail better. Let a customer decline both.

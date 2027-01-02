@@ -57,6 +57,7 @@ Try these with friends or use the solo practice commands.
 | [Ready now?](learning/ready.md) | `python ready.py` |
 | [Shall we go?](learning/gate.md) | `python gate.py` |
 | [Come here!](learning/two-gates.md) | `python gate.py --meet` |
+| [Whose call is it?](learning/two-lanes.md) | `python gate.py --course` |
 | [Which way?](learning/fork.md) | `python gate.py --fork` |
 | [Can I get through?](learning/crossing.md) | `python gate.py --cross` |
 | [Do you know?](learning/witness.md) | `python gate.py --witness` |

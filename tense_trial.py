@@ -54,15 +54,33 @@ def ferry_form(stem, ending):
     stem = normalize("NFC", stem)
     if not stem.isalpha() or ending not in ENDINGS:
         raise ValueError("Supply one head and one of as, or, eth.")
-    vowels = "aeiouáéíóú"
-    if stem[-1] in vowels:
-        if (stem[-1] in "aeiou" and len(stem) >= 3 and stem[-2] not in vowels
-                and any(c in vowels for c in stem[:-2])):
-            return drop_vowel(stem, ending)
-        return stem + " " + ending
     if ending == "or" and stem.endswith("or"):
         return stem + "vor"
-    return stem + ending
+    return _join_call(stem, ending)
+
+
+def _join_call(stem, call):
+    """One pass at the boundary. Only adjacent vowels invite elision."""
+    vowels = "aeiouáéíóú"
+    if stem[-1] not in vowels:
+        return stem + call
+    weak = (stem[-1] in "aeiou" and len(stem) >= 3 and stem[-2] not in vowels
+            and any(c in vowels for c in stem[:-2]))
+    if not weak:
+        return stem + " " + call
+    return drop_vowel(stem, call) if call[0] in vowels else stem + call
+
+
+def future_orders(stem):
+    """Two lanes. Compare shortening *vor before or after the vowel rule.
+
+    Both paths keep v after or. A late change never retries the vowel rule.
+    """
+    early = ferry_form(stem, "or")
+    stem = normalize("NFC", stem)
+    full = _join_call(stem, "vor")
+    late = full if stem.endswith("or") else full.removesuffix("vor") + "or"
+    return full, early, late
 
 
 def collisions(stems, words, endings=ENDINGS, *, join=add):
@@ -82,6 +100,9 @@ def attachment(word, ending):
 
 def report():
     print("Early / late attachment", *attachment(SEA, "as"))
+    print("Stem     Full call / shorten first / shorten last")
+    for stem in ("tibi", "rekam", "pespa", "bi", "kulor"):
+        print(f"{stem:8}", " / ".join(future_orders(stem)))
     stems, words = inventory()
     print(f"{len(stems)} trial heads, {len(stems) * len(ENDINGS)} joins")
     print("Head     Literal / landing trial (past, future, would)")
