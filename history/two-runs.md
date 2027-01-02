@@ -6,13 +6,13 @@ By the time the [girl with the fiddle](turned-bowl.md) had played both endings, 
 
 The keeper pointed across the water to the gap in the reeds.
 
-“**Tal kia kalen do rol?**” Which boat goes there?
+“**Ha tal kia kalen do rol?**” Which boat goes there?
 
 “**Rol kalen.**” That boat. The girl pointed back at the keeper.
 
 The keeper looked down. The crew had tied a forked twig to the bow. In the morning she’d seen that very fork on the other boat. She put a hand on the gunwale.
 
-“**Tal tu kalen do kia?**” Where does this boat go?
+“**Ha tal tu kalen do kia?**” Where does this boat go?
 
 “**Do tale xir.**” To the river mouth.
 
@@ -32,7 +32,7 @@ Try **tale xir** for the opening a crew sees at the end of the river. Imagine is
 
 The [two gates](two-gates.md) give the pattern *Lir Xir*, *Mali Xir*. [Take 2](https://github.com/resinten/sairlish/blob/71ccc9f6a2e46c2f533adbc10deb180d3f7d3277/spec/take2/lexicon.json) already gives *xir* the senses “mouth” and “gate.” The compound is a proposal here. Keep it lowercase. Since [*tale*](tide-road.md) can also mean “road,” a traveler inland might picture a gate across a road. Point out the opening or name the landing if there’s doubt.
 
-In [the boat lesson](../learning/two-runs.md), try **Tal kia kalen do kilom?** A passenger knows the island and needs a boat. Once they’ve picked a boat, move the unknown to the end of the journey, **Tal tu kalen do kia?** The short question **Do kia?** can now ask “Where to?” after *Tal mi.* or [“Until when?”](bell-rope.md) after *Kemel mi.* Give the whole question if both trips and waits are being discussed.
+In [the boat lesson](../learning/two-runs.md), try **Ha tal kia kalen do kilom?** A passenger knows the island and needs a boat. Once they’ve picked a boat, move the unknown to the end of the journey, **Ha tal tu kalen do kia?** The short question **Do kia?** can now ask “Where to?” after *Tal mi.* or [“Until when?”](bell-rope.md) after *Kemel mi.* Give the whole question if both trips and waits are being discussed.
 
 ## Could the island have started as *klim*?
 

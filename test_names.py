@@ -15,7 +15,7 @@ class NameTest(unittest.TestCase):
 
     def test_familiar_name_is_not_a_handoff(self):
         pair = (Visitor("Aelir", "Aelir", "red"), Visitor("Oelir", "Vela", "blue"))
-        questions = ["Mun ti?", "Kelus mi kia mun?"] * 2
+        questions = ["Mun ti?", "Ha kelus mi kia mun?"] * 2
         for order, side, wrong in ((pair, "right", "left"), (pair[::-1], "left", "right")):
             result = self.play(order, "blue", "Mun ko?", *questions, wrong, side, "Oelir", "vela!")
             self.assertIn("Is mi McKay Lee.", result)
@@ -27,7 +27,7 @@ class NameTest(unittest.TestCase):
 
     def test_identical_names_and_calls_still_need_the_matching_cloth(self):
         pair = (Visitor("Brian", "Brian", "red"), Visitor("Brian", "Brian", "blue"))
-        questions = ["mun ti", "kelus mi kia mun"] * 2
+        questions = ["mun ti", "ha kelus mi kia mun"] * 2
         result = self.play(pair, "red", *questions, "right", "quit")
         self.assertIn("Keep the bread", result)
         self.assertNotIn("takes the bread", result)

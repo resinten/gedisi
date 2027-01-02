@@ -4,11 +4,11 @@
 
 By the time the pupil got the [basket of early apples](two-banks.md) across, the teacher had put away his fiddle. He took the apple off the string.
 
-“**Xer tal ko pazos?**” Who sent the basket?
+“**Ha xer tal ko pazos?**” Who sent the basket?
 
 “The keeper up at the grove.”
 
-“**Xom ko pazos?**” Who carried the basket?
+“**Ha xom ko pazos?**” Who carried the basket?
 
 “**Xom mi pazos.**” I carried it.
 

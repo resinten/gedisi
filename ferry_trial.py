@@ -403,6 +403,15 @@ def initial_kr(stem: str) -> tuple[str, str, str]:
     return _initial_r(stem, "kr")
 
 
+def ha_trial(verb: str) -> tuple[str, str, str, str]:
+    """Compare h loss and contraction across ha + verb, ignoring pitch."""
+    if verb not in ("arul", "ijar", "var"):
+        raise ValueError("Use arul, ijar or var for the marker trial.")
+    joined = "ha" + verb
+    merged = "ha" + verb.removeprefix("a")
+    return joined, joined[1:], merged, merged[1:]
+
+
 def seed_orders(left: str, seed: str) -> tuple[str, str, str]:
     """Compare no r shortening with shortening before or after initial k loss.
 
@@ -679,3 +688,6 @@ if __name__ == "__main__":
     for left, seed in (("kir", "krim"), ("kir", "rim"), ("mir", "krim"),
                        ("mi", "krim"), ("aen", "krim")):
         print(f"{left + ' ' + seed:13}{' / '.join(seed_orders(left, seed))}")
+    print("question     keep / lose h / merge aa / both")
+    for verb in ("arul", "ijar", "var"):
+        print(f"{'ha ' + verb:13}{' / '.join(ha_trial(verb))}")

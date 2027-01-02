@@ -7,17 +7,17 @@ from tense_trial import ENDINGS, HEADS, singer_orders
 class BogSongTest(unittest.TestCase):
     def test_speaker_swap_and_reversed_teaching(self):
         self.assertEqual(exchanges("Meren", "Vela", "Brian"), (
-            ("Xer tin ko ti?", "Xer tin Meren mi."),
-            ("Kal ti le ko?", "Kal mi le Vela."),
-            ("Xer tin ti ko?", "Xer tin mi Brian."),
+            ("Ha xer tin ko ti?", "Xer tin Meren mi."),
+            ("Ha kal ti le ko?", "Kal mi le Vela."),
+            ("Ha xer tin ti ko?", "Xer tin mi Brian."),
         ))
 
     def test_singing_together_leaves_the_teacher_open(self):
         turns = exchanges(None, "Vela", "Meren", past=True)
         self.assertEqual(turns, (
-            ("Xer tinas ko ti?", "Ke pespa mi."),
-            ("Kalas ti le ko?", "Kalas mi le Vela."),
-            ("Xer tinas ti ko?", "Xer tinas mi Meren."),
+            ("Ha xer tinas ko ti?", "Ke pespa mi."),
+            ("Ha kalas ti le ko?", "Kalas mi le Vela."),
+            ("Ha xer tinas ti ko?", "Xer tinas mi Meren."),
         ))
         known = exchanges("Vela", "Vela", "Meren", past=True)
         self.assertEqual(known[0][1], "Xer tinas Vela mi.")

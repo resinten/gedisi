@@ -282,6 +282,10 @@ The pickers carry a bench down to supper. Ask [which table the bag was under](..
 
 Two households want two seeds each. Try [two for me, or two left?](../learning/shared-gate.md) to follow the original batch after fresh bread arrives. Test whether losing *k* in proposed *krim* brings two *r* sounds together in time to shorten.
 
+## [The first beat](first-beat.md)
+
+The baker’s daughter gets a yes when she needs a name. Try [three questions at the stall](../learning/field-card.md#a-name-a-number-or-yes). Test when *ha arul* could sound like *arul* at Sea Gate.
+
 ## Next open thread
 
-The miller and his sister need to keep goats away from three planting spots. Try “one each” against “one between us” with stakes for the yards and the shared gate. Check Take 2 *mis* against *rufa* in the bakery's price lesson. At camp can a listener lay out the right number of spoons for two people sharing a bowl?
+The miller and his sister need to keep goats away from three planting spots. Try “one each” against “one between us” with stakes for the yards and the shared gate. Check Take 2 *mis* against *rufa* in the bakery's price lesson. Start the full question with **Ha**. At camp can a listener lay out the right number of spoons for two people sharing a bowl?

@@ -39,11 +39,11 @@ One morning the bag changes hands halfway down the steps. The first answer still
 
 The [Take 2 renderer](https://github.com/resinten/sairlish/blob/main/sairlish/take2_realizer.py) provisionally puts *kia* in the missing location’s place and skips its preposition. The [older lexicon](https://github.com/resinten/sairlish/blob/main/spec/take2/lexicon.json) gives *bi* for being present and *in* for “in, at.” Try a full exchange first.
 
-- **Bi penel kia?** Where’s the bowl?
+- **Ha bi penel kia?** Where’s the bowl?
 - **Bi penel in mahar.** The bowl is in the bag.
 - **Ha bi penel in mahar?** Is the bowl in the bag?
 
-Suppose the crew drops *bi* when everyone knows they’re looking for something, and answers with just the place. The item comes first so a hand already listening for *mahar* can join the exchange. With the two words reversed, [**Kia penel?**](three-feet.md) still asks for a choice. Use **ha** when checking a guess.
+Suppose the crew drops *ha bi* when everyone knows they’re looking for something, and answers with just the place. The item comes first so a hand already listening for *mahar* can join the exchange. With the two words reversed, [**Kia penel?**](three-feet.md) still asks for a choice. Both full questions begin with **Ha bi**.
 
 At the [benches](basket.md), *tu* and *rol* work when the listener can tell where the speaker is. The [hearth lesson](hearth-hearing.md) offers a place by name, *in dom*. Bring the bag and table from [Two Oar](../games/two-oar/calls.md) into that pattern. During packing, **in mahar** points inside the bag. **In pasal** gives the table as a landmark. Look beside it as well as on top. A visitor asking for a tile at camp can use the [same two questions](../learning/where.md).
 

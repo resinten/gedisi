@@ -6,7 +6,7 @@ By the time Meren’s pupils had grey hair, the [islanders’ song](fish-song.md
 
 One autumn a woman from the boats sat down beside the keeper on the last dry stretch of the [old walk](../culture/four-traditions.md#where-the-old-walk-goes). They sang the high note together. The keeper came down on the third beat. The woman came down on the fourth.
 
-“**Xer tinas ko ti?**” the keeper asked. Who taught you?
+“**Ha xer tinas ko ti?**” the keeper asked. Who taught you?
 
 “**Xer tinas Meren mi.**” Meren taught me.
 
@@ -16,7 +16,7 @@ The woman shook her head. Meren had made her sing the ending alone a dozen times
 
 “She put her finger on my mouth too,” said the keeper. “After the low one.”
 
-“**Kalas ti le ko?**” Who did you sing with?
+“**Ha kalas ti le ko?**” Who did you sing with?
 
 “**Kalas mi le Vela.**” I sang with Vela.
 

@@ -10,6 +10,12 @@ LIMIT = 12**4
 SYMBOLS = "0123456789AB"
 
 
+def full_question(forms, verb: str, *parts: str) -> str:
+    """Mark a full clause once. Preserve names and the position of any unknown."""
+    # Keep the original dictionary ID for ha across both kinds of question.
+    return " ".join((forms["question.polar"].capitalize(), verb.lower(), *parts)) + "?"
+
+
 def spell(n: int) -> str:
     if type(n) is not int or not 0 <= n < LIMIT:
         raise ValueError("Use a whole number from 0 to 20735.")

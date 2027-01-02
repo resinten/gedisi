@@ -4,7 +4,7 @@
 
 Two days upriver and a day on foot brought the boatwoman to a pair of houses with their backs to the wind. She untied the [scrap of sailcloth](bench-feet.md) from her bag at the first kitchen table.
 
-“**Var ti kos rim?**” How many seeds do you want?
+“**Ha var ti kos rim?**” How many seeds do you want?
 
 “**Var mi kir rim.**” I want two seeds.
 
@@ -12,7 +12,7 @@ The miller lifted a pip on the tip of a wet finger. “One in the yard where I c
 
 The boatwoman folded the cloth shut. While the miller went looking, his sister came through from next door. She had a little pot of earth in each hand.
 
-“**Xin kos rim?**” How many seeds are left?
+“**Ha xin kos rim?**” How many seeds are left?
 
 “**Xin kir rim.**” Two seeds are left.
 

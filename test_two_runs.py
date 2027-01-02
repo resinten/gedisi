@@ -9,13 +9,13 @@ class TwoRunsTest(unittest.TestCase):
     def test_switching_speakers_keeps_the_boat(self):
         (_, first), (_, swapped), *_ = rounds()
         self.assertEqual(dict(first), {
-            "Tal kia kalen do kilom?": "Tu kalen.",
-            "Tal rol kalen do kia?": "Do kilom.",
-            "Tal kia kalen do tale xir?": "Rol kalen.",
-            "Tal tu kalen do kia?": "Do tale xir.",
+            "Ha tal kia kalen do kilom?": "Tu kalen.",
+            "Ha tal rol kalen do kia?": "Do kilom.",
+            "Ha tal kia kalen do tale xir?": "Rol kalen.",
+            "Ha tal tu kalen do kia?": "Do tale xir.",
         })
-        self.assertEqual(dict(swapped)["Tal kia kalen do kilom?"], "Rol kalen.")
-        self.assertEqual(dict(swapped)["Tal tu kalen do kia?"], "Do kilom.")
+        self.assertEqual(dict(swapped)["Ha tal kia kalen do kilom?"], "Rol kalen.")
+        self.assertEqual(dict(swapped)["Ha tal tu kalen do kia?"], "Do kilom.")
 
     def test_moving_the_queue_does_not_change_the_runs(self):
         carts = [dict(turns) for _, turns in list(rounds())[2:]]
@@ -25,8 +25,8 @@ class TwoRunsTest(unittest.TestCase):
             self.assertEqual(fire.pop("Xotan kia?"), "In Mali Xir.")
             self.assertEqual(sea, fire)
             self.assertEqual(len(sea), 4)
-        self.assertEqual(carts[0]["Tal tu xotan do kia?"], "Do Mali Xir.")
-        self.assertEqual(carts[1]["Tal tu xotan do kia?"], "Do Lir Xir.")
+        self.assertEqual(carts[0]["Ha tal tu xotan do kia?"], "Do Mali Xir.")
+        self.assertEqual(carts[1]["Ha tal tu xotan do kia?"], "Do Lir Xir.")
 
     def test_rounding_early_merges_island_and_burn(self):
         self.assertEqual(island_orders("klim"), ("kilim", "kolom", "kilom"))

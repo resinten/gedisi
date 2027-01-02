@@ -13,7 +13,21 @@ One of you runs a stall. Put five small objects on the table as loaves. The cust
 | Ke. Var mi kir puror. | No. I want two loaves. |
 | Tapa! | Thanks! |
 
-Try **aen** for one, **mila** for four and **fen** for five. Put the count before the noun. **Var** means want, **mi** is I, **ti** is you. **Ha** introduces a yes/no question. Leave the verb alone.
+Try **aen** for one, **mila** for four and **fen** for five. Put the count before the noun. **Var** means want, **mi** is I, **ti** is you. **Ha** (hah) starts a full question. Leave the verb alone.
+
+Try [**Ha var ti kos puror?**](shared-gate.md) “How many loaves do you want?” Replace the count with **kos** (kohss). This time give the number instead of saying yes or no.
+
+## A name, a number or yes
+
+Try the [baker’s three calls](../history/first-beat.md). Pick one without pointing. Your friend wants two loaves. Listen for the shortest answer that gives you what you asked for.
+
+| Ask | Listen for |
+|---|---|
+| **Ha var ti puror?** Do you want bread? | **Ia.** Yes. |
+| **Ha var ko puror?** Who wants bread? | **Mi.** Me. |
+| **Ha var ti kos puror?** How many loaves do you want? | **Kir.** Two. |
+
+Swap roles. This time answer in full. For “who” try **Var mi puror.** For “how many” try **Var mi kir puror.** If you hear only *Ha var*, wait for the rest.
 
 Missed the count? Try [**Uyus!**](bell.md#at-the-faire) (OO-yooss), “Say that again!” Still too fast? [**Uyus luma!**](pace.md) (OO-yooss LOO-mah) asks for a slower repeat.
 

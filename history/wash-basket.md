@@ -24,8 +24,8 @@ The [Take 2 noun renderer](https://github.com/resinten/sairlish/blob/main/sairli
 |---|---|
 | **Penel ko?** | Whose bowl this is |
 | **Penel do ko?** | Who the portion is for |
-| **Kolal ko penel?** | Who washes the bowl |
-| **Pas mi penel do ko?** | Who takes it from me next |
+| **Ha kolal ko penel?** | Who washes the bowl |
+| **Ha pas mi penel do ko?** | Who takes it from me next |
 
 **Kolal** comes from [Take 2 WASH](https://github.com/resinten/sairlish/blob/main/spec/take2/lexicon.json). Try it here for washing dishes. Moving **ko** into the subject position lets the same question pattern pick out the worker. Keep the [blanket loan](second-blanket.md) separate. A borrower can ask a friend to wash the bowl and still owe it back.
 

@@ -9,14 +9,14 @@ class SupperTest(unittest.TestCase):
         answers = {question: answer for label, handoff, question, answer in rounds()
                    if label == "Penel do Brian." and handoff == "Pas mi penel do ti."}
         self.assertEqual(answers, {"Penel do ko?": "Do Brian.",
-                                   "Pas mi penel do ko?": "Do mi."})
+                                   "Ha pas mi penel do ko?": "Do mi."})
 
     def test_cook_gets_a_spoon_via_brian(self):
         turns = list(rounds())
         self.assertIn(("Kolul do mi.", "Pas mi kolul do Brian.",
                        "Kolul do ko?", "Do ti."), turns)
         self.assertIn(("Kolul do mi.", "Pas mi kolul do Brian.",
-                       "Pas mi kolul do ko?", "Do Brian."), turns)
+                       "Ha pas mi kolul do ko?", "Do Brian."), turns)
 
     def test_roles_vary_independently(self):
         turns = list(rounds())
@@ -31,7 +31,7 @@ class SupperTest(unittest.TestCase):
                 self.assertEqual(users, [reply] * 2)
                 recipients = [a for _, handoff, q, a in turns
                               if handoff == f"Pas mi {item} do {person}."
-                              and q == f"Pas mi {item} do ko?"]
+                              and q == f"Ha pas mi {item} do ko?"]
                 self.assertEqual(recipients, [] if person == "mi" else [reply] * 3)
 
     def test_shared_marker(self):
@@ -46,7 +46,7 @@ class SupperTest(unittest.TestCase):
             scene = f"Owner = Brian, diner = you, washer = {washer}."
             self.assertEqual(answers[scene, "Penel ko?"], "Penel Brian.")
             self.assertEqual(answers[scene, "Penel do ko?"], "Penel do mi.")
-            self.assertEqual(answers[scene, "Kolal ko penel?"], reply)
+            self.assertEqual(answers[scene, "Ha kolal ko penel?"], reply)
 
     def test_swap_owner_and_diner(self):
         answers = {(scene, question): answer for scene, question, answer in wash_rounds()}
@@ -55,7 +55,7 @@ class SupperTest(unittest.TestCase):
             scene = f"Owner = {owner}, diner = {diner}, washer = Brian."
             self.assertEqual(answers[scene, "Penel ko?"], f"Penel {mine}.")
             self.assertEqual(answers[scene, "Penel do ko?"], f"Penel do {meal}.")
-            self.assertEqual(answers[scene, "Kolal ko penel?"], "Kolal Brian penel.")
+            self.assertEqual(answers[scene, "Ha kolal ko penel?"], "Kolal Brian penel.")
 
     def test_wet_clean_bowl_and_dry_dirty_bowl(self):
         responses = {prompt: answer for scene, prompt, answer in shelf_rounds()

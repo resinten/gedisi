@@ -3,7 +3,7 @@ from argparse import ArgumentParser
 from itertools import permutations, product
 from random import shuffle
 
-from gedisi import Request
+from gedisi import Request, full_question
 from tense_trial import ferry_form
 from vocabulary import vocabulary
 
@@ -22,7 +22,7 @@ def rounds():
         handoff = f"{give.capitalize()} {me} {item} {to} {receiver}."
         yield (label, handoff, f"{item.capitalize()} {intended} {who}?",
                f"{intended.capitalize()} {reply_as_listener[user]}.")
-        yield (label, handoff, f"{give.capitalize()} {me} {item} {to} {who}?",
+        yield (label, handoff, full_question(words, give, me, item, to, who),
                f"{to.capitalize()} {reply_as_listener[receiver]}.")
 
 
@@ -47,7 +47,7 @@ def basket_rounds():
                  f"Tied apple for {share or 'unknown'}.")
         for action, person in (("motion.send", sender), ("handling.carry", carrier)):
             verb = w[action].capitalize()
-            yield scene, f"{verb} {who} {basket}?", f"{verb} {people[person]} {basket}."
+            yield scene, full_question(w, verb, who, basket), f"{verb} {people[person]} {basket}."
         for item, person in ((basket, load), (w["meal.set_aside"], share)):
             question = f"{item.capitalize()} {intended} {who}?"
             if person is None:
@@ -72,7 +72,7 @@ def wash_rounds():
                    f"{bowl.capitalize()} {people[owner]}.")
             yield (scene, f"{bowl.capitalize()} {intended} {who}?",
                    f"{bowl.capitalize()} {intended} {people[diner]}.")
-            yield (scene, f"{wash.capitalize()} {who} {bowl}?",
+            yield (scene, full_question(words, wash, who, bowl),
                    f"{wash.capitalize()} {people[washer]} {bowl}.")
 
 
@@ -246,7 +246,7 @@ if __name__ == "__main__":
         turns = list(beside_rounds())
     elif args.basket:
         print("Your friend asks about the crossing. You = mi, friend = ti.")
-        print("For actions, give the whole line with a person in place of ko. For labels, use Do + person.")
+        print("For actions, drop Ha and replace ko with a person. For labels, use Do + person.")
         print("Use Ke pespa mi when the name is unknown.")
         turns = list(basket_rounds())
     elif args.cloth:
@@ -267,7 +267,7 @@ if __name__ == "__main__":
         turns = list(shelf_rounds())
     elif args.wash:
         print("Your friend asks. You = mi, friend = ti, Brian = Brian.")
-        print("Answer in full, replacing ko with the right person.")
+        print("Answer in full. Drop Ha if present and replace ko with the right person.")
         turns = list(wash_rounds())
     else:
         print("The cook speaks to you. Brian is the third person.")

@@ -14,16 +14,16 @@ class SecondKnotTest(unittest.TestCase):
         self.assertEqual(len(scenes), 6)
         first, *rest = scenes.values()
         self.assertEqual(first, {
-            "Xer tal ko pazos?": "Xer tal Brian pazos.",
-            "Xom ko pazos?": "Xom mi pazos.",
+            "Ha xer tal ko pazos?": "Xer tal Brian pazos.",
+            "Ha xom ko pazos?": "Xom mi pazos.",
             "Pazos do ko?": "Do ti.",
             "Xemali do ko?": "Do ti.",
         })
         expected = first.copy()
         changes = [
             ("Xemali do ko?", "Do Vela."),
-            ("Xom ko pazos?", "Xom ti pazos."),
-            ("Xer tal ko pazos?", "Xer tal mi pazos."),
+            ("Ha xom ko pazos?", "Xom ti pazos."),
+            ("Ha xer tal ko pazos?", "Xer tal mi pazos."),
             ("Pazos do ko?", "Do Brian."),
             ("Xemali do ko?", "Ke pespa mi."),
         ]

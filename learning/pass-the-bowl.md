@@ -11,7 +11,7 @@ The cook keeps hold of the bowl until both questions have an answer.
 | Cook | Person collecting |
 |---|---|
 | **Penel do ko?** Who’s the bowl for? | **Do Brian.** For Brian. |
-| **Pas mi penel do ko?** Who do I hand the bowl to? | **Do mi.** To me. |
+| **Ha pas mi penel do ko?** Who do I hand the bowl to? | **Do mi.** To me. |
 
 Now the cook hands the bowl to the runner. The runner crosses to the table and says **Penel do Brian.** Brian takes it and says **Tapa!** Thanks!
 
@@ -25,7 +25,7 @@ Brian collects a spoon for the cook, whose hands are full. Hold the spoon and as
 
 You ask **Kolul do ko?** Brian says **Do** followed by the cook’s name.
 
-You ask **Pas mi kolul do ko?** Brian says **Do mi.** Hand it to Brian. Brian carries it to the cook.
+You ask **Ha pas mi kolul do ko?** Brian says **Do mi.** Hand it to Brian. Brian carries it to the cook.
 
 </details>
 

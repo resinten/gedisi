@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from random import choice, sample
 
 from gate import spoken
+from gedisi import full_question
 from vocabulary import vocabulary
 
 
@@ -20,7 +21,7 @@ def practice(name, visitors, parcel):
     intro = words["identity.introduce"].capitalize()
     mun = words["person.name"]
     ask = f"{mun.capitalize()} {ti}?"
-    call = f"{words['speech.call_name'].capitalize()} {mi} {words['question.which']} {mun}?"
+    call = full_question(words, words["speech.call_name"], mi, words["question.which"], mun)
 
     def prompt(hint, line):
         while True:

@@ -14,10 +14,10 @@ Speak as if you’re both beside the keeper. Put a thumb on the circle at the bo
 
 | Visitor | Keeper |
 |---|---|
-| **Kinilas tale kia?** Where did the road end? | **Kinilas tale rol.** The road ended there. |
-| **Kinil tale kia?** Where does the road end? | **Kinil tale tu.** The road ends here. |
+| **Ha kinilas tale kia?** Where did the road end? | **Kinilas tale rol.** The road ended there. |
+| **Ha kinil tale kia?** Where does the road end? | **Kinil tale tu.** The road ends here. |
 
-Say **KEE-nee-lahs TAH-leh KYE-uh** for the first question. Drop *-as* for the second, **KEE-neel TAH-leh KYE-uh**. Try answering with just **Rol.** or **Tu.** Let the visitor ask in either order.
+Say **hah KEE-nee-lahs TAH-leh KYE-uh** for the first question. Drop *-as* for the second, **hah KEE-neel TAH-leh KYE-uh**. Try answering with just **Rol.** or **Tu.** Let the visitor ask in either order.
 
 ## Give directions
 

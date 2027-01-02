@@ -14,7 +14,7 @@ She walked round the boats. “Your sister sent me.”
 
 He grinned at the basket. The keeper gave him an apple.
 
-“**Xer kal ko kafil?**” Who’s playing the fiddle? She pointed across the water.
+“**Ha xer kal ko kafil?**” Who’s playing the fiddle? She pointed across the water.
 
 “My teacher. We have a lesson here most evenings.”
 

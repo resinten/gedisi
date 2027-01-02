@@ -3,6 +3,7 @@ from random import shuffle
 
 from gate import spoken
 from tense_trial import ferry_form
+from gedisi import full_question
 from vocabulary import vocabulary
 
 
@@ -19,11 +20,11 @@ def exchanges(teacher, companion, pupil, *, past=False):
     teach = f"{marker.capitalize()} {learn}"
     unknown = f'{w["clause.negate"].capitalize()} {w["knowledge.answer"]} {me}.'
     return (
-        (f"{teach} {who} {you}?",
+        (full_question(w, teach, who, you),
          unknown if teacher is None else f"{teach} {teacher} {me}."),
-        (f"{sing.capitalize()} {you} {with_word} {who}?",
+        (full_question(w, sing, you, with_word, who),
          f"{sing.capitalize()} {me} {with_word} {companion}."),
-        (f"{teach} {you} {who}?", f"{teach} {me} {pupil}."),
+        (full_question(w, teach, you, who), f"{teach} {me} {pupil}."),
     )
 
 

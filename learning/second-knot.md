@@ -12,10 +12,10 @@ Call the bag a basket for this round. Put bread inside and tie the apple to the 
 |---|---|
 | **Pazos do ko?** Who’s the basket for? | **Do ti.** For you. |
 | **Xemali do ko?** Who gets the portion set aside? | **Do Vela.** For Vela. |
-| **Xer tal ko pazos?** Who sent the basket? | **Xer tal Brian pazos.** Brian sent it. |
-| **Xom ko pazos?** Who carried it? | **Xom mi pazos.** I carried it. |
+| **Ha xer tal ko pazos?** Who sent the basket? | **Xer tal Brian pazos.** Brian sent it. |
+| **Ha xom ko pazos?** Who carried it? | **Xom mi pazos.** I carried it. |
 
-Say *PAH-zohss*, *SHEH-mah-lee*, *sher tahl* and *shohm*. In the last two lines, replace **ko** with the person who did the work. The finished crossing supplies the past. To say it explicitly, try **Xer talas Brian pazos. Xomas mi pazos.**
+Say *PAH-zohss*, *SHEH-mah-lee*, *sher tahl* and *shohm*. In the last two lines, drop **Ha** to answer and replace **ko** with the person who did the work. The finished crossing supplies the past. To say it explicitly, try **Xer talas Brian pazos. Xomas mi pazos.**
 
 ## Trade jobs
 

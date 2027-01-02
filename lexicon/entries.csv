@@ -1,5 +1,5 @@
 sense_id,form,reading,gloss,boundary,status,source
-question.polar,ha,hah,starts a yes or no question,asks without assuming agreement,field,design.md
+question.polar,ha,hah,starts a full direct question,also used with ko and kia and kos,field,design.md
 answer.yes,ia,EYE-uh,yes,answers the question just asked,field,learning/cold.md
 answer.no,ke,keh,no,standalone reply,field,learning/field-card.md
 clause.negate,ke,keh,negate a verb,before the verb,field,design.md

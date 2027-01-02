@@ -83,7 +83,11 @@ Teach **pasal** (table) as PAH-sahl. Try hearing PAH-zahl from a fast speaker or
 
 ## Everyday grammar · working proposal
 
-Use verb–subject–object order. Put ha first for a yes/no question, ke before the verb for negation. Use both in that order. Keep verbs unchanged across speakers. Put a number before a noun and leave the noun bare.
+Use verb–subject–object order. Start every full direct question with **Ha** (hah). Put **ke** before the verb for negation. Together they give **Ha ke var ti mer?** “Don’t you want water?” Keep verbs unchanged across speakers. Put a number before a noun and leave the noun bare.
+
+A question word tells the listener what to supply. Keep **Ha** and put **ko** (who), **kia** (which or where) or **kos** (how many) where the answer goes. Compare [three calls across the slip](history/first-beat.md). Leave **Ha** out of the answer.
+
+A short follow-up can rely on a rise in the voice. **Mun ti?** “Your name?” and **Le ko?** “With whom?” are fragments. Keep familiar game calls like **Revel?** “Again?” too. For a full question, listen for the verb even when the line is short, as in **Ha velen?** “Ready?”
 
 Use light agglutination. For the first lessons allow at most one productive affix per word, favoring a suffix. The field card needs zero. If a form starts to repeat syllables like gar-ga-ra-rul, try separate words and read the whole line at normal speed. Keep poetic distinctions optional.
 
@@ -118,17 +122,17 @@ Retain the Take 2 order aen, kir, mir, mila and the place words dor, sul, bel. F
 
 ## Asking for a count · trial
 
-Replace the whole numeral before the noun with **kos** and leave off *ha*. **Var ti kos puror?** asks how many loaves you want. **Xin kos puror?** asks how many are left from a batch both speakers have in mind. In [the second batch lesson](learning/shared-gate.md), a new loaf changes the answer to **Ha bi puror?** while the count from the first batch stays the same. Use *do xemare* to ask about bread for sale.
+Replace the whole numeral before the noun with **kos** and keep *ha*. **Ha var ti kos puror?** asks how many loaves you want. **Ha xin kos puror?** asks how many are left from a batch both speakers have in mind. In [the second batch lesson](learning/shared-gate.md), a new loaf changes the answer to **Ha bi puror?** while the count from the first batch stays the same. Use *do xemare* to ask about bread for sale.
 
 ## Introductions · trial
 
-Try **Is mi Brian. Mun ti?** “I’m Brian. Your name?” Use *is* for identity here and a rising voice for the short question. **Kelus mi kia mun?** “What should I call you?” extends *kia* before a noun to choices the listener can supply. In [the name lesson](learning/names.md) two people answer the same call. Follow each person’s pronunciation and use the name they offer.
+Try **Is mi Brian. Mun ti?** “I’m Brian. Your name?” Use *is* for identity here and a rising voice for the short question. **Ha kelus mi kia mun?** “What should I call you?” extends *kia* before a noun to choices the listener can supply. In [the name lesson](learning/names.md) two people answer the same call. Follow each person’s pronunciation and use the name they offer.
 
 ## Intended use · trial
 
 Use **do** (doh) between an item and its intended activity. *Kora do Kir Peyam* means tiles for Two Oar. This extends the earlier directional and purpose marker to nouns. The game label uses the bare noun generically.
 
-Try [the supper exchange](learning/pass-the-bowl.md) for a person after **do**. On its own, *Penel do Brian* labels a bowl for Brian. In *Pas mi penel do Brian*, Brian takes the bowl from me. Use two lines to name different people. In either question replace the missing person with **ko** (who) and leave off *ha*. Keep the personal reading of the label local to this trial. Duration and price remain open.
+Try [the supper exchange](learning/pass-the-bowl.md) for a person after **do**. On its own, *Penel do Brian* labels a bowl for Brian. In *Pas mi penel do Brian*, Brian takes the bowl from me. Use two lines to name different people. Use **ko** for the missing person in both. Compare the label **Penel do ko?** with the full question **Ha pas mi penel do ko?** Keep the personal reading of the label local to this trial. Duration and price remain open.
 
 ## Personal gear · trial
 
@@ -148,7 +152,7 @@ At [the stall](learning/two-scraps.md), try **Tali ti.** “Your call.” Use **
 
 ## Finding a known item · trial
 
-**Kia penel?** asks which bowl. **Penel kia?** asks where it is. Try the latter as a short form of **Bi penel kia?** Answer with **in** and a place, as in **In mahar.** (In the bag.) Keep **ha** for a guess like **Ha bi penel in mahar?** The [packing lesson](learning/where.md) asks for one place at a time. A landmark can leave the exact position open.
+**Kia penel?** asks which bowl. **Penel kia?** asks where it is. Try the latter as a short form of **Ha bi penel kia?** Answer with **in** and a place, as in **In mahar.** (In the bag.) A guess also takes **ha**, as in **Ha bi penel in mahar?** The [packing lesson](learning/where.md) asks for one place at a time. A landmark can leave the exact position open.
 
 Try **Tura miji.** “Beside the tree.” after **Mahar kia?** “Where’s the bag?” or **Kia mahar?** “Which bag?” The second use works when just one bag is beside the tree. In [Which bag?](learning/water-line.md), trade places first, then move a landmark. A change of speaker can change *tu* and *rol*. A change in the scene can change which bag fits *tura miji*.
 
@@ -172,13 +176,13 @@ At [a fork](learning/fork.md) try **Kia tali do Mali Xir?** “Which way to Fire
 
 At [the two lanes](learning/two-lanes.md) try **Tali ko?** “Whose call is it?” and **Tali mi.** “My call.” A carrier can accept responsibility for the choice before naming either branch. Use **Tibor mi.** “I’ll go left” or **Rekamor mi.** “I’ll go right.” To change the plan, announce the new one. **Ke tibor mi.** withdraws the left turn and leaves the next move open.
 
-On [the grove map](learning/old-walk.md) try **Kinil tale kia?** “Where does the road end?” and **Kinilas tale kia?** “Where did the road end?” The road takes the subject slot. A listener can point to either endpoint without choosing a route. Ask **Kia tali do kalen?** separately for the way to the boat.
+On [the grove map](learning/old-walk.md) try **Ha kinil tale kia?** “Where does the road end?” and **Ha kinilas tale kia?** “Where did the road end?” The road takes the subject slot. A listener can point to either endpoint without choosing a route. Ask **Kia tali do kalen?** separately for the way to the boat.
 
 ## At a landing · trial
 
 Point to one boat. **Ha kulor kalen tu?** asks whether it stops here. **Ha kemel kalen tu?** asks whether it waits here. **Ha mokenas kalen?** checks whether it has arrived at the agreed landing. For the [last stop](learning/last-stop.md), change the subject to the trip itself. **Ha kinil pelel tu?** “Does the trip end here?” The same boat might go straight back.
 
-With [two runs](learning/two-runs.md) leaving together, **Tal kia kalen do kilom?** asks which boat goes to the island. **Tal tu kalen do kia?** asks where this boat goes. Keep **Kalen kia?** for the boat’s present location. Answer with **do** for the destination and **in** for a landmark where the boat waits.
+With [two runs](learning/two-runs.md) leaving together, **Ha tal kia kalen do kilom?** asks which boat goes to the island. **Ha tal tu kalen do kia?** asks where this boat goes. Keep **Kalen kia?** for the boat’s present location. Answer with **do** for the destination and **in** for a landmark where the boat waits.
 
 ## Asking to pass · trial
 
@@ -200,7 +204,7 @@ Treat **xer pespa** “tell” like **xer mel** “show.” Put the speaker and 
 
 In [the two-load lesson](learning/loads.md), **Xer tes mahar tu!** “Bring the bag here!” sets a meeting place for the bag. A later call for the wool can set a different place. Try **Xer tal mahar do Lir Xir!** “Send the bag to Sea Gate!” when the gate is the goal. **Xom mi mahar.** “I’m carrying the bag” leaves the handoff open. After **pas**, *do ti* names the person receiving it.
 
-In [the basket exchange](learning/second-knot.md), **Xer tal ko pazos?** asks who sent the basket and **Xom ko pazos?** asks who carried it. Try the supper label separately on the whole basket and one portion. **Pazos do ko?** and **Xemali do ko?** can have different answers. With the past marked, try **Xer talas ko pazos?** Keep *xer* unchanged.
+In [the basket exchange](learning/second-knot.md), **Ha xer tal ko pazos?** asks who sent the basket and **Ha xom ko pazos?** asks who carried it. Try the supper label separately on the whole basket and one portion. **Pazos do ko?** and **Xemali do ko?** can have different answers. With the past marked, try **Ha xer talas ko pazos?** Keep *xer* unchanged.
 
 ## When two things fit · trial
 
@@ -224,9 +228,9 @@ With the tune in earshot, ask **Ha xer tin ti?** “Will you teach me?” Leave 
 
 Try **Xer tin ni.** “We teach.” Keep the *r* so a friend can distinguish **Xe tin ni!** “Let’s learn!” Both include the person addressed.
 
-In [Who taught you?](learning/bog-song.md) try naming both participants after *xer tin*, teacher first. Compare **Xer tin ko ti?** “Who taught you?” with **Xer tin ti ko?** “Who did you teach?” With explicit past time try **Xer tinas ko ti?** Put the ending on *tin* alone. **Kal ti le ko?** asks who sang with you. Leave the teacher open until someone names them.
+In [Who taught you?](learning/bog-song.md) try naming both participants after *xer tin*, teacher first. Compare **Ha xer tin ko ti?** “Who taught you?” with **Ha xer tin ti ko?** “Who did you teach?” With explicit past time try **Ha xer tinas ko ti?** Put the ending on *tin* alone. **Ha kal ti le ko?** asks who sang with you. Leave the teacher open until someone names them.
 
-At [the river mouth](learning/two-banks.md), try **Xer kal ko kafil?** “Who’s playing the fiddle?” Literally, who makes the fiddle sing? Keep *kal* for singing and *mobel* for playing a game. **Xer kalas Vela kafil.** “Vela played the fiddle.” Only *kal* takes the past ending. A listener who can answer **Kia talo?** “Which bank?” may still be unable to name the player.
+At [the river mouth](learning/two-banks.md), try **Ha xer kal ko kafil?** “Who’s playing the fiddle?” Literally, who makes the fiddle sing? Keep *kal* for singing and *mobel* for playing a game. **Xer kalas Vela kafil.** “Vela played the fiddle.” Only *kal* takes the past ending. A listener who can answer **Kia talo?** “Which bank?” may still be unable to name the player.
 
 ## Reporting a break · trial
 

@@ -37,7 +37,7 @@ You need a playing tile, **kora** (KOH-rah). You know which tile you want. Your 
 **Kora kia?** — **In pazos.**  
 **Pazos kia?** — **In pasal.**
 
-If your friend shows you two tiles instead, try the longer **Bi kora kia?** (bee KOH-rah KYE-uh). You’re asking where the tile is.
+If your friend shows you two tiles instead, try the longer **Ha bi kora kia?** (hah bee KOH-rah KYE-uh). You’re asking where the tile is.
 
 </details>
 

@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 import wave
 
 from gate import spoken
+from gedisi import full_question
 from vocabulary import vocabulary
 
 
@@ -54,7 +55,7 @@ def exchange(near_low, target, near_name, far_name):
               f"{w['clause.negate'].capitalize()} {w['knowledge.answer']} {w['person.speaker']}.")
     return (
         (f"{w['question.which'].capitalize()} {bank}?", f"{side.capitalize()} {bank}."),
-        (f"{play} {w['question.who']} {fiddle}?", player),
+        (full_question(w, play, w["question.who"], fiddle), player),
     )
 
 

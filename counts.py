@@ -1,7 +1,7 @@
 """Proposed counting lesson. Each question stands on its own."""
 from random import shuffle
 
-from gedisi import BreadStall, spell
+from gedisi import BreadStall, full_question, spell
 from vocabulary import vocabulary
 
 
@@ -12,13 +12,13 @@ def count_rounds():
     me, you = w["person.speaker"], w["person.listener"]
 
     def order(noun, number):
-        return (f"{want.capitalize()} {you} {kos} {noun}?",
+        return (full_question(w, want, you, kos, noun),
                 f"{want.capitalize()} {me} {spell(number)} {noun}.")
 
     def left(noun, number):
         answer = (f"{stay.capitalize()} {spell(number)} {noun}." if number
                   else f"{w['clause.negate'].capitalize()} {stay} {noun}.")
-        return f"{stay.capitalize()} {kos} {noun}?", answer
+        return full_question(w, stay, kos, noun), answer
 
     seed = w["plant.seed"]
     for sent in (0, 1, 3):
@@ -47,7 +47,7 @@ def count_rounds():
 
 
 if __name__ == "__main__":
-    print("Each turn starts fresh. Give a full line as buyer for Var, seller otherwise.")
+    print("Each turn starts fresh. Give a full line as buyer for Ha var, seller otherwise.")
     print("Xin counts the original batch. Bi counts the board now. Include do xemare if asked.")
     print("For an empty count, use Ke and leave out the number.")
     turns = list(count_rounds())

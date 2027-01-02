@@ -8,10 +8,10 @@ Brian lends you a bowl. You eat. A friend with a towel asks the questions below.
 |---|---|
 | **Penel ko?** Whose bowl is this? | **Penel Brian.** Brian’s bowl. |
 | **Penel do ko?** Who was it for? | **Penel do mi.** For me. |
-| **Kolal ko penel?** Who’s washing the bowl? | **Kolal ti penel.** You are. |
-| **Pas mi penel do ko?** Who do I hand it to? | **Do Brian.** To Brian. |
+| **Ha kolal ko penel?** Who’s washing the bowl? | **Kolal ti penel.** You are. |
+| **Ha pas mi penel do ko?** Who do I hand it to? | **Do Brian.** To Brian. |
 
-Say **penel** PEH-nehl, **ko** koh, **do** doh and **kolal** KOH-lahl. In **Kolal ko penel?**, think “Wash, who, bowl?” Answer by changing just the **ko**. The washer dries the bowl and hands it to Brian.
+Say **penel** PEH-nehl, **ko** koh, **do** doh and **kolal** KOH-lahl. To answer **Ha kolal ko penel?**, drop **Ha** and replace **ko** with the washer. The washer dries the bowl and hands it to Brian.
 
 ## When you miss a beat
 
@@ -23,7 +23,7 @@ Replay the scene. You still eat from Brian’s bowl. This time you take the towe
 
 <details><summary>Check before handing it back</summary>
 
-Only the third. **Kolal mi penel.** I’ll wash the bowl. Now you ask **Pas mi penel do ko?** Your friend can still say **Do Brian.**
+Only the third. **Kolal mi penel.** I’ll wash the bowl. Now you ask **Ha pas mi penel do ko?** Your friend can still say **Do Brian.**
 
 </details>
 

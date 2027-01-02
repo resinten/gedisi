@@ -45,7 +45,7 @@ Try the rest between rounds or while demonstrating the rules. Keep touch and pul
 | Finish together | Vilavel! | Shared win! |
 | Ask for another | Ha mobel ti? | Will you play? |
 
-These are trial lines. Commands omit the listener. Suit names can stand for tiles. Short calls such as *Revel?* use rising intonation. Full yes/no questions take *ha*. Time comes from context here. Pronounce *ia* EYE-uh. Try *velen* (VEH-len) for ready alongside *vel* (start). The tempo calls use fast and slow as instructions. Call *Kajir!* (KAH-zheer) or *Luma!* (LOO-mah) over the taps. Their first syllables distinguish the directions. Keep the reach silent.
+These are trial lines. Commands omit the listener. Suit names can stand for tiles. Short calls such as *Revel?* use rising intonation. Full questions start with *ha*. Time comes from context here. Pronounce *ia* EYE-uh. Try *velen* (VEH-len) for ready alongside *vel* (start). The tempo calls use fast and slow as instructions. Call *Kajir!* (KAH-zheer) or *Luma!* (LOO-mah) over the taps. Their first syllables distinguish the directions. Keep the reach silent.
 
 **Kora do Kir Peyam** means “tiles for Two Oar” in the proposed intended-use construction. The full set label is *Kora do Kir Peyam Xepala*.
 

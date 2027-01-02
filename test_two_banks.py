@@ -12,11 +12,11 @@ class TwoBanksTest(unittest.TestCase):
     def test_move_the_music_and_keep_the_players(self):
         self.assertEqual(exchange(3, 4, "Vela", "Meren"), (
             ("Kia talo?", "Rol talo."),
-            ("Xer kal ko kafil?", "Xer kal Meren kafil."),
+            ("Ha xer kal ko kafil?", "Xer kal Meren kafil."),
         ))
         self.assertEqual(exchange(4, 4, "Vela", "Meren"), (
             ("Kia talo?", "Tu talo."),
-            ("Xer kal ko kafil?", "Xer kal Vela kafil."),
+            ("Ha xer kal ko kafil?", "Xer kal Vela kafil."),
         ))
 
     def test_identifying_the_bank_leaves_the_player_open(self):

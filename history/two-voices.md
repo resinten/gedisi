@@ -16,7 +16,7 @@ The women turned out their pockets. One had a scrap of red-striped sailcloth wra
 
 The cousin tried the names again. **Aelir. Oelir.** Each woman said hers into the cousin’s good ear. She was delighted. She could do them both at once.
 
-“**Kelus mi kia mun?**” she asked the woman with the box. What name shall I call?
+“**Ha kelus mi kia mun?**” she asked the woman with the box. What name shall I call?
 
 “**Vela.**”
 
@@ -30,7 +30,7 @@ Over the winter the cousin learned to do that boy so well that Vela once came al
 
 Suppose the sail loft gives the baker strips from worn sails. When somebody pays before sailing, the baker tears a strip across a painted stripe. One half goes to sea and the other stays with the order. At collection the stripes and the two ragged edges should meet. The baker keeps the pairs for the loft to work into a mat when the season ends.
 
-At first **Kelus mi kia mun?** is a practical question at payment. The baker will shout from the oven door when the loaves come out. A crew member may want the name everybody aboard knows. The cousin starts asking again when she sets places at supper. By the time two strangers ask it beside a quiet fire, nobody expects to raise their voice.
+At first **Ha kelus mi kia mun?** is a practical question at payment. The baker will shout from the oven door when the loaves come out. A crew member may want the name everybody aboard knows. The cousin starts asking again when she sets places at supper. By the time two strangers ask it beside a quiet fire, nobody expects to raise their voice.
 
 Try it as a courtesy. The person can give the very same name twice. In this telling both visitors say **AY-leer**. Ask them how to say it even if you’ve seen it written. A child who knows two grandmothers by one name could still listen for each [voice in the choir](../culture/choir.md).
 
@@ -40,11 +40,11 @@ Try it as a courtesy. The person can give the very same name twice. In this tell
 |---|---|---|
 | **Is mi Brian.** | I’m Brian. | Put the speaker after *is* and give the name last. |
 | **Mun ti?** | Your name? | Like [*penel ti*](wash-basket.md), “your bowl,” with a questioning rise. *Mun ko?* would ask whose name it is. |
-| **Kelus mi kia mun?** | What should I call you? | Literally “I call out which name?” Substitute **Kelus mi Vela.** “I’ll call out Vela.” |
+| **Ha kelus mi kia mun?** | What should I call you? | Literally “I call out which name?” Substitute **Kelus mi Vela.** “I’ll call out Vela.” |
 
 The [Take 2 lexicon](https://github.com/resinten/sairlish/blob/71ccc9f6a2e46c2f533adbc10deb180d3f7d3277/spec/take2/lexicon.json) lists *is* for identity, *mun* for name and *kelus* for calling, naming or summoning. Try *is* first in introductions. Keep *bi* for presence, as in **Bi puror.** “There’s bread.” Use *kelus* here for saying a name aloud. Leave granting a name and summoning someone for separate trials.
 
-The new stretch from [*kia penel*](three-feet.md) is that the visitor knows the choices even when the baker doesn’t. Keep *kia mun* together where the answer goes, with no *ha*. The person being asked supplies the “you” in the English courtesy. A caller looking at a crew list could ask those same words about the next passenger.
+The new stretch from [*kia penel*](three-feet.md) is that the visitor knows the choices even when the baker doesn’t. Keep *kia mun* together where the answer goes. Start the full question with *ha*. The person being asked supplies the “you” in the English courtesy. A caller looking at a crew list could ask those same words about the next passenger.
 
 In [the stall exercise](../learning/names.md) the buyer comes in person. Match the halves, use the requested call and let the buyer take the bread. A nickname can change at supper without changing who paid. A new puzzle comes up if the buyer sends someone else with the cloth.
 

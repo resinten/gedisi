@@ -29,13 +29,13 @@ At the [faire table](../learning/pass-the-bowl.md), let the cook ask two questio
 | Cook asks | Runner replies | What that settles |
 |---|---|---|
 | **Penel do ko?** | **Do Brian.** | The supper is meant for Brian. |
-| **Pas mi penel do ko?** | **Do mi.** | The cook should pass it to the runner. |
+| **Ha pas mi penel do ko?** | **Do mi.** | The cook should pass it to the runner. |
 
 A name on a bowl records an intention. To find out whether Brian got it, ask the last person on the stairs.
 
 ## A question that fits in the gap
 
-The [Take 2 lexicon](https://github.com/resinten/sairlish/blob/main/spec/take2/lexicon.json) supplies *ko* “who,” *do* “to,” *pas* “hand over” and *penel* “bowl.” Try leaving *ko* where the answer belongs. A question with *ko* asks for a person. Keep *ha* for yes or no.
+The [Take 2 lexicon](https://github.com/resinten/sairlish/blob/main/spec/take2/lexicon.json) supplies *ko* “who,” *do* “to,” *pas* “hand over” and *penel* “bowl.” Try leaving *ko* where the answer belongs. A question with *ko* asks for a person. Start with *ha* when asking a full question about the handoff. The label alone can take a rising voice.
 
 - **Kora do Kir Peyam** names the [activity](../games/two-oar/calls.md) the tiles are for.
 - **Penel do Brian** names the intended user, as on a label.

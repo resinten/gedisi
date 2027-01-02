@@ -2,12 +2,13 @@
 from random import shuffle
 
 from gate import spoken
+from gedisi import full_question
 from vocabulary import vocabulary
 
 
 def rounds():
     w = vocabulary()
-    go = w["motion.go"].capitalize()
+    go = w["motion.go"]
     which, where_to = w["question.which"], w["question.destination"]
     near, far = w["choice.this"], w["choice.that"]
     to, at = w["relation.destination"], w["position.at"]
@@ -30,9 +31,9 @@ def rounds():
                 for goal, question_side, answer_side in (
                     (mine, far, near), (theirs, near, far)
                 ):
-                    turns.append((f"{go} {which} {vehicle} {to} {goal}?",
+                    turns.append((full_question(w, go, which, vehicle, to, goal),
                                   f"{answer_side.capitalize()} {vehicle}."))
-                    turns.append((f"{go} {question_side} {vehicle} {where_to}?",
+                    turns.append((full_question(w, go, question_side, vehicle, where_to),
                                   f"{to.capitalize()} {goal}."))
                 if meeting:
                     turns.append((f"{vehicle.capitalize()} {w['question.where']}?",
