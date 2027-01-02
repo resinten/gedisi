@@ -26,4 +26,6 @@ At the next settlement they sing these scraps for anyone who wishes to listen. S
 
 Whether the monks have found the right tribe remains a matter of judgment. One can hear a voice very clearly and still misunderstand what it asks.
 
+Some Leu feel an urge to dive above a [drowned grove](four-traditions.md#where-the-old-walk-goes). In one proposed telling the place they recognize has been underwater for generations. The Leuven can help them investigate. The choice of where to live remains theirs.
+
 [Play The Third Oar](../learning/third-oar.md)

@@ -18,6 +18,8 @@ Each soul remains individual. The choir is the sound of many distinct voices sin
 
 The people understand land and sea as partners. A crew might keep a beam from an old vessel in a new one. Someone repairing a campsite might understand the work as returning hospitality to the earth. These customs are proposals, open to disagreement among speakers.
 
+[The four traditions](four-traditions.md) follow the memory of a grove into the timbers of a fleet and the moss of a bog.
+
 ## Candidate links for the atlas
 
 | Concrete experience | Cultural extension | Preserve this distinction |

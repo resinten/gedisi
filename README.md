@@ -20,6 +20,8 @@ Try [Have you got it?](learning/take-over.md) with a friend and a pencil before 
 
 ## Proto-Gedisi and world history
 
+Explore [the four traditions and the drowned forests](culture/four-traditions.md) for a guide to drawing the homeland. [Class paths](culture/class-paths.md) turns the same landscape into four proposed apprenticeships and a shared MUD quest.
+
 [The ferry settlements](history/README.md) opens the historical notebook. Reconstructions are proposals. The field cards remain usable as written.
 
 ## Start here
