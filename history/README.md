@@ -262,6 +262,10 @@ A boat waits for a passenger after its trip ends. Ask about [the last stop](../l
 
 A fork of willow changes boats with the run. Ask [which boat goes there](../learning/two-runs.md) and where this cart goes. Try rounding before and after vowel copying in *kilom* “island” and check the cost to *pilim* “break.”
 
+## [The apple on the string](two-banks.md)
+
+Two fiddlers trade endings across the water. Try [finding a player by ear](../learning/two-banks.md). Test which tap goes first in proposed *xer kral* and what that costs an invitation to sing.
+
 ## Next open thread
 
-The keeper reaches the river mouth. Two fiddlers are playing the same tune on opposite banks. Ask “Which bank?” and “Who’s playing?” Can the keeper pick out the brother by the ending he plays? Try the same exchange finding a friend by ear at a noisy faire. Check the older words for a riverbank and a shore before choosing a new one.
+The pupil takes the keeper’s basket across. His teacher asks who sent it and who carried it. Try *Xer tal ko pazos?* beside *Xom ko pazos?* Check how the family marks an apple for someone when the whole basket already has a recipient. Can friends at camp pass a bag along and still tell which snack is for whom?

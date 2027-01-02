@@ -13,7 +13,7 @@ from vocabulary import vocabulary
 ENDINGS = ("as", "or", "eth")
 
 # One spelling per head, including predicates like xus and xolor.
-# Count xer mel and xer tin under mel and tin, ke velen under velen,
+# Count xer mel, xer tin and xer kal under mel, tin and kal, ke velen under velen,
 # and requests for slower or partial repeats under uyus.
 HEADS = set("""
 xin xemar xom pas kolal var xabar ijar xolor xus tir bi tal kemel mel tes moken
@@ -85,13 +85,26 @@ def future_orders(stem):
     return full, early, late
 
 
+def _reduce_singer(word):
+    return "k" + word[2:] if fullmatch("kr[aeiou]l", word) else word
+
+
 def singer_orders(stem, ending):
     """Try losing r in a whole krVl word before or after a time call joins."""
-    def reduce(word):
-        return "k" + word[2:] if fullmatch("kr[aeiou]l", word) else word
+    bare = _reduce_singer(stem)
+    return bare, ferry_form(bare, ending), _reduce_singer(ferry_form(stem, ending))
 
-    bare = reduce(stem)
-    return bare, ferry_form(bare, ending), reduce(ferry_form(stem, ending))
+
+def fiddle_orders(marker, stem):
+    """Try losing the first r in r#kr before or after the singer reduction."""
+    if marker not in ("xer", "xe") or not fullmatch("kr?[aeiou][ln]", stem):
+        raise ValueError("Use xe or xer with a short k(r)Vl or k(r)Vn stem.")
+
+    def before(word):
+        return marker.removesuffix("r") if word.startswith("kr") else marker
+
+    reduced = _reduce_singer(stem)
+    return f"{before(stem)} {reduced}", f"{before(reduced)} {reduced}"
 
 
 def collisions(stems, words, endings=ENDINGS, *, join=add):
@@ -122,6 +135,9 @@ def report():
     print("Stem     Bare / lose r before past / lose r after past")
     for stem in ("kral", "kril", "krul", "kran", "kal"):
         print(f"{stem:8}", " / ".join(singer_orders(stem, "as")))
+    print("Phrase    Boundary first / stem first")
+    for phrase in ("xer kral", "xe kral", "xer kal", "xer kril", "xer kran"):
+        print(f"{phrase:10}", " / ".join(fiddle_orders(*phrase.split())))
     print("*xa.ba.ri     Bare / past / future / would")
     for label, row in zip(("Short only", "Longer too"), stem_trial(("xa", "ba", "ri"))):
         print(label, " / ".join(row))

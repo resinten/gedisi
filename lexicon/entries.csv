@@ -172,3 +172,6 @@ travel.end,kinil,KEE-neel,finish a trip,the trip is the subject and a new trip c
 land.island,kilom,KEE-lohm,island,a particular island understood by the travelers,trial,history/two-runs.md
 water.river_mouth,tale xir,TAH-leh sheer,river mouth,where a river opens into the sea in this coastal exchange,proposal,history/two-runs.md
 question.destination,do kia,doh KYE-uh,to where,asks the goal after tal while a wait calls for a time,proposal,history/two-runs.md
+land.bank,talo,TAH-loh,bank or shore,the strip of land beside the water whether or not a boat can land,trial,history/two-banks.md
+music.fiddle,kafil,KAH-feel,fiddle,a bowed instrument heard on either bank,trial,history/two-banks.md
+music.play,xer kal,sher kahl,play an instrument,the player makes the named instrument sing,proposal,history/two-banks.md
