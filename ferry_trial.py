@@ -108,6 +108,32 @@ def voicing_trial(word: tuple[str, ...]) -> tuple[str, str, str]:
     return full, narrow, voiced if end.endswith("n") else narrow
 
 
+def tree_orders(word: tuple[str, str], *, collective: bool = False) -> tuple[str, str, str]:
+    """Trial x > j between two i vowels before or after replacing i with as.
+
+    Compare with voicing between any vowels. Joining is explicit and confined
+    to this comparison. Never parse a final as as an ending.
+    """
+    consonant = "[bcdfghjklmnprstvwxz]"
+    if (len(word) != 2 or not fullmatch(consonant + "?[aeiou]", word[0])
+            or not fullmatch("[xj][aeiou]" + consonant + "?", word[1])):
+        raise ValueError("Use two plain syllables like mi.xi or i.xin.")
+    left, right = word
+    if collective and right not in ("xi", "ji"):
+        raise ValueError("Try the collective only after final xi or ji.")
+
+    def voice(syllable):
+        if left.endswith("i") and syllable.startswith("xi"):
+            return "j" + syllable[1:]
+        return syllable
+
+    def join(syllable):
+        return syllable[0] + "as" if collective else syllable
+
+    broad = voicing_trial((left, join(right)))[1]
+    return left + join(voice(right)), left + voice(join(right)), broad
+
+
 def voicing_options(word: tuple[str, ...], *, quick: bool = False,
                     voicing_accent: bool = False) -> tuple[str, ...]:
     """Notebook 37. Possible readings, with the usual form always first.
@@ -586,6 +612,11 @@ if __name__ == "__main__":
     for word in (("ren", "so"), ("ren", "zo"), ("pa", "sos"), ("te", "xem"),
                  ("i", "xar"), ("ka", "xir"), ("pa", "sal"), ("ta", "xom"), ("pa", "ma")):
         print(f"{'.'.join(word):13}{' / '.join(voicing_trial(word))}")
+    print("input         voice i-x-i early / late / any vowels late")
+    for form, group in (("mi.xi", False), ("mi.xi", True), ("mi.ji", True),
+                        ("mi.xas", False), ("i.xin", False), ("ta.xom", False)):
+        label = form + ("+as" if group else "")
+        print(f"{label:13}{' / '.join(tree_orders(tuple(form.split('.')), collective=group))}")
     print("modern       careful / quick / careful in a voicing accent")
     for word in (("pa", "sal"), ("pa", "zos"), ("ta", "sur"), ("ta", "xom")):
         readings = (voicing_options(word), voicing_options(word, quick=True),

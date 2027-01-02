@@ -51,6 +51,7 @@ Try these with friends or use the solo practice commands.
 
 | Lesson | Practice |
 |---|---|
+| [Which bag?](learning/water-line.md) | `python supper.py --beside` |
 | [Who gets the apple?](learning/second-knot.md) | `python supper.py --basket` |
 | [Who’s playing?](learning/two-banks.md) | `python two_banks.py --listen` |
 | [Who taught you?](learning/bog-song.md) | `python bog_song.py` |

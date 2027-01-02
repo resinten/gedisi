@@ -162,9 +162,34 @@ def location_rounds():
         yield scene, f"{packed_in.capitalize()} {where}?", location
 
 
+def beside_rounds():
+    """Follow a clue or give a unique one. A landmark may be shared."""
+    w = vocabulary()
+    beside = w["position.landmark"].capitalize()
+    for item, landmarks in (
+        ("plant.tree", {"water": "water.general", "bench": "furniture.bench"}),
+        ("container.bag", {"tree": "plant.tree", "table": "furniture.table"}),
+    ):
+        question = f"{w['question.which'].capitalize()} {w[item]}?"
+        first, second = landmarks
+        # The bench or table stays beside one item. The other landmark
+        # starts by the opposite item and may come to mark both.
+        for fixed, shared in product(("A", "B"), (False, True)):
+            other = "B" if fixed == "A" else "A"
+            places = {first: "AB" if shared else other, second: fixed}
+            clue = {key: f"{beside} {w[sense]}." for key, sense in landmarks.items()}
+            scene = " ".join(f"{key.capitalize()} beside {labels}." for key, labels in places.items())
+            for key, labels in places.items():
+                answer = labels if len(labels) == 1 else question
+                yield scene, f"{question} {clue[key]}", answer
+                if len(labels) == 1:
+                    yield scene, f"Point out {labels}. {question}", clue[key]
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--beside", action="store_true", help="choose by a landmark")
     modes.add_argument("--basket", action="store_true", help="trace a basket and a tied apple")
     modes.add_argument("--wash", action="store_true", help="practice with borrowed bowls")
     modes.add_argument("--shelf", action="store_true", help="select, check or wash a bowl")
@@ -172,7 +197,12 @@ if __name__ == "__main__":
     modes.add_argument("--where", action="store_true", help="choose a bowl and trace its location")
     modes.add_argument("--cloth", action="store_true", help="choose a blanket or check its weight")
     args = parser.parse_args()
-    if args.basket:
+    if args.beside:
+        print("miji = tree, mer = water, mewir = bench, mahar = bag, pasal = table.")
+        print("AB means both. Answer A or B. If both fit, ask Kia + noun again.")
+        print("For 'Point out', give Tura + the landmark that picks out just that one.")
+        turns = list(beside_rounds())
+    elif args.basket:
         print("Your friend asks about the crossing. You = mi, friend = ti.")
         print("For actions, give the whole line with a person in place of ko. For labels, use Do + person.")
         print("Use Ke pespa mi when the name is unknown.")

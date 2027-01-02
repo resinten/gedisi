@@ -270,6 +270,10 @@ Two fiddlers trade endings across the water. Try [finding a player by ear](../le
 
 An apple crosses the river on a string. Try [passing the basket](../learning/second-knot.md) with a separate name for one share. Compare two explanations for the last vowel of *xemali* against the knife, the bench and the fire.
 
+## [A seat for the water](water-line.md)
+
+The tide reaches both trees. Try [Which bag?](../learning/water-line.md) and ask again when a landmark fits both. Test whether voicing *x* before forming a collective keeps *mijas* “forest” separate from *mixas* “topic.”
+
 ## Next open thread
 
-The boatwoman knows the tree by its fruit. Can she tell the pupil which tree it is when the tide has shifted the path? Try “Which tree?” and “The one beside the water.” Check the earlier words for tree, seed and fruit. At camp, have a friend find one of two bags by naming what it sits beside. Can *tura* do both jobs?
+The boatwoman wants to carry the pips inland. A child has packed them in a bowl and tucked it under the movable bench. Ask “Where are the seeds?” and “Under which bench?” Check the older words for under and below. At camp, try finding a bag under a table after someone moves the table and leaves the bag behind.
