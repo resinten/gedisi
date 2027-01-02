@@ -222,6 +222,10 @@ Notebook 40 tries putting errands ahead of a wooden fish or behind its tail. In 
 
 Notebook 41 follows *do* from the last post on a landing to the end of a wait. In [Until when?](../learning/bell-rope.md) switch the order of a bell and a friend’s return. Try lowering the first vowel of *krimel* before and after losing *r*.
 
+## [The tide marks](tide-marks.md)
+
+Try the time endings on the ferry crossing and listen for their echoes in the names of things on shore. Run `python tense_trial.py` before settling on sounds. Next compare *pesoror* with a separate future word and check whether a listener hears *bi* in *bias*.
+
 ## Next open thread
 
 The mother braces the ladder while her daughter still has a foot on the bottom rung. When does the handoff count? Try “I’ve got it” with *xom* and “You can go” with *pihes* or a fresh invitation to leave. Test the difference between two people briefly holding a tent pole and one agreeing to take over. Give the first holder a way to check before letting go.

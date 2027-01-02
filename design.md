@@ -205,3 +205,9 @@ Put the time last, like *tu kewar* “now.” In [Before the bell](learning/earl
 ## The end of a wait · trial
 
 After *kemel*, try **do** for the point a wait reaches. **Kemel tu do levas!** “Wait here until the bell!” keeps the listener here if they agree. **Tes tu in levas!** “Come here at the bell!” lets them go elsewhere first. With waiting already in view, ask **Do kia?** “Until when?” In [the Sea Gate lesson](learning/bell-rope.md), **Do moken ti** means “until you arrive.” Leave measured durations open.
+
+## Time on the verb
+
+Keep the bare verb neutral in time. Read it as present by default and let the conversation supply a different time. Use at most one ending, the same for every person and number. Use separate words for finer distinctions such as ongoing action or completion. Keep *vel* for “start.”
+
+[The tide marks](history/tide-marks.md) tries *-as* for past, *-or* for future and *-eth* for “would.” The sounds are open. Look up a whole stem before trying to split it. A noun may echo one of these endings and still name the same thing yesterday and tomorrow.
