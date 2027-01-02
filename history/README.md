@@ -238,6 +238,10 @@ Try [a handoff at camp](../learning/take-over.md). Compare *xomor* with *kulorvo
 
 Two porters carry a sail past a smokehouse. Ask [whose call it is](../learning/two-lanes.md) before either knows which way to turn. Compare shortening *vor* before and after vowel loss in *tibor*.
 
+## [The stitch she took out](empty-stitch.md)
+
+A family carries a gap in a ring of trees out to sea. Try [Two scraps](../learning/two-scraps.md) to distinguish *xabar* from *var*. Compare two routes to *xabaras* that disagree on the bare verb.
+
 ## Next open thread
 
-The carriers take shelter in the sail loft. Can you choose a patch together? Ask who gets to choose the pattern, then separate “you choose” from “I like that one.” Try *Tali ko?* away from a road. Compare *var* “want” with *belach* when a friend likes one patch but thinks the other fits the sail better. Let a customer decline both.
+The apprentice hears the islanders sing and wants to join in. How do you ask someone to teach you a song? Start with *tin* “learn,” *sel* “hear” and *xer mel* “show.” Try teaching a short rhythm by ear at camp. Can a learner ask to hear just the last part again without asking everyone to start over?

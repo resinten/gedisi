@@ -2,7 +2,10 @@ import unittest
 
 from ferry_trial import SEA
 from gedisi import spell
-from tense_trial import ENDINGS, HEADS, attachment, collisions, drop_vowel, ferry_form, future_orders, inventory
+from tense_trial import (
+    ENDINGS, HEADS, attachment, collisions, drop_vowel, ferry_form,
+    future_orders, inventory, stem_trial,
+)
 from vocabulary import vocabulary
 
 
@@ -26,6 +29,23 @@ class TimeTrial(unittest.TestCase):
         self.assertEqual(attachment(SEA, "as"), ("lirias", "liras"))
         self.assertEqual(attachment(("lir",), "as"), ("liras", "liras"))
         self.assertEqual(attachment(("a", "xom"), "or"), ("axomor", "axomor"))
+
+    def test_liking_and_wanting_stay_distinct(self):
+        w = vocabulary()
+        self.assertEqual(w["attitude.like"], "xabar")
+        self.assertEqual(w["desire.want"], "var")
+        self.assertIn(w["attitude.like"], HEADS)
+        self.assertEqual(w["duty.choice"], w["duty.course"])
+
+    def test_weak_final_i_can_hide_the_difference_in_every_tense(self):
+        short, wide = stem_trial(("xa", "ba", "ri"))
+        self.assertEqual(short, ("xabari", "xabaras", "xabaror", "xabareth"))
+        self.assertEqual(wide, ("xabar", *short[1:]))
+        self.assertEqual(stem_trial(("xa", "bar")), [wide, wide])
+
+    def test_final_stress_keeps_the_vowel_in_both_trials(self):
+        stressed = ("xabarí", "xabarí as", "xabarí or", "xabarí eth")
+        self.assertEqual(stem_trial(("xa", "ba", "rí")), [stressed, stressed])
 
     def test_contracted_heads_and_stress(self):
         for stem, forms in (("pespa", ["pespas", "pespor", "pespeth"]),

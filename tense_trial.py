@@ -14,7 +14,7 @@ ENDINGS = ("as", "or", "eth")
 # One spelling per head, including predicates like xus and xolor.
 # Count xer mel under mel, uyus luma under uyus, and ke velen under velen.
 HEADS = set("""
-xin xemar xom pas kolal var ijar xolor xus tir bi tal kemel mel tes moken
+xin xemar xom pas kolal var xabar ijar xolor xus tir bi tal kemel mel tes moken
 tibi rekam paxul pihes arul pespa sel kugil kugilen pedul pelu kimul polen
 koyis lanem uyus revel mofim is kelus tasur kuran vel velen tejem mobel
 taxom efin kirom pilim pim xulen talen
@@ -98,7 +98,19 @@ def attachment(word, ending):
     return final_i((*word, ending)), final_i(word) + ending
 
 
+def stem_trial(word):
+    """Compare both scopes of final i loss before adding the time calls."""
+    rows = []
+    for wider in (False, True):
+        stem = final_i(word, include_longer=wider)
+        rows.append((stem, *(ferry_form(stem, e) for e in ENDINGS)))
+    return rows
+
+
 def report():
+    print("*xa.ba.ri     Bare / past / future / would")
+    for label, row in zip(("Short only", "Longer too"), stem_trial(("xa", "ba", "ri"))):
+        print(label, " / ".join(row))
     print("Early / late attachment", *attachment(SEA, "as"))
     print("Stem     Full call / shorten first / shorten last")
     for stem in ("tibi", "rekam", "pespa", "bi", "kulor"):
