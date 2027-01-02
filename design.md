@@ -140,6 +140,10 @@ In [the second helping lesson](learning/seconds.md), **Ha var ti xetal ponum?** 
 
 Try **Is mi Brian. Mun ti?** “I’m Brian. Your name?” Use *is* for identity here and a rising voice for the short question. **Ha kelus mi kia mun?** “What should I call you?” extends *kia* before a noun to choices the listener can supply. In [the name lesson](learning/names.md) two people answer the same call. Follow each person’s pronunciation and use the name they offer.
 
+## Saying what you meant to do · trial
+
+Try **var** with an action the subject meant to perform. Compare **Var mi puror.** “I want bread” with **Varas mi kelus ti.** “I meant to call you over.” Put the person between the verbs. Only *var* takes the past ending. **Ha varas ti kelus mi?** “Did you mean to call me?” At [the next stall](learning/sorry.md), **Lufe. Ke varas mi kelus ti.** apologizes and denies the intention. **Lufe.** works by itself too.
+
 ## Intended use · trial
 
 Use **do** (doh) between an item and its intended activity. *Kora do Kir Peyam* means tiles for Two Oar. This extends the earlier directional and purpose marker to nouns. The game label uses the bare noun generically.

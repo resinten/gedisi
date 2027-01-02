@@ -51,6 +51,7 @@ Try these with friends or use the solo practice commands.
 
 | Lesson | Practice |
 |---|---|
+| [Sorry, I meant the next stall](learning/sorry.md) | `python intent.py` |
 | [Let me try](learning/let-me-try.md) | `python try_it.py` |
 | [Who answered?](learning/voices.md) | `python voices.py` |
 | [Do you want more stew?](learning/seconds.md) | `python shares.py --seconds` |

@@ -453,6 +453,26 @@ def share_orders(stem: str) -> tuple[str, str, str]:
     return raised, raise_e(lose_s(stem)), lose_s(raised)
 
 
+def negative_orders(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Keep ke, or merge ke#ke before or after inserting e into initial kl.
+
+    Supply the syllables of the following word. Ignore pauses and pitch.
+    """
+    stress_index(word)
+    if any(not part.isalpha() for part in word):
+        raise ValueError("Supply a single word divided into syllables.")
+    repaired = word
+    if word[0].startswith("kl"):
+        expanded = kl_repairs(word[0])[2]
+        repaired = (expanded[:2], expanded[2:], *word[1:])
+
+    form = "".join(repaired)
+    kept = "ke" + form
+    early = form if word[0] == "ke" else kept
+    late = form if repaired[0] == "ke" else kept
+    return kept, early, late
+
+
 def ha_trial(verb: str) -> tuple[str, str, str, str]:
     """Compare h loss and contraction across ha + verb, ignoring pitch."""
     if verb not in ("arul", "ijar", "var"):
@@ -774,3 +794,7 @@ if __name__ == "__main__":
     for stem in ("pulum", "pulun", "kugilen", "mun", "mum", "sel"):
         for pronoun in ("mi", "ti"):
             print(f"{stem + ' ' + pronoun:13}{' / '.join(reply_orders(stem, pronoun))}")
+
+    print("negative     keep / merge before e insertion / merge after")
+    for word in ("klus", "ke.lus", "ke.lu.sas", "ke.len", "ke.mel", "ku.gi.len", "va.ras"):
+        print(f"{'ke ' + word:13}{' / '.join(negative_orders(tuple(word.split('.'))))}")

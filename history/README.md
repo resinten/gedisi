@@ -306,6 +306,10 @@ The girl recognizes her aunt in the singing but someone else has the pip. Try [W
 
 A turn at the wash bench counts even when the pip makes no sound. Try [Let me try](../learning/let-me-try.md) with a knot. Test which vowel survives if speakers shorten two successive *l* + vowel sequences in proposed \*klelon.
 
+## [The extra steps](extra-steps.md)
+
+A boy takes one handle of a basket he called back by mistake. Try [an apology at the next stall](../learning/sorry.md) and vary whose name you said, whom you meant to call and who answered. Test when merging two *ke* syllables would swallow a negative.
+
 ## Next open thread
 
-The basket carrier has walked back up the steps for a whistle meant for nobody. How does the boy say “Sorry, I didn’t mean to call you”? Check Take 2 apology and intention senses against *kelus* for calling a name, *kugilen* for replying and *ke* for negation. Try a short repair at a noisy faire where someone actually wants the next stallholder.
+Back at the [sailmaker’s saucer](two-pieces.md), the borrower apologizes and offers a good needle. How can the lender accept the apology while still asking for a replacement? Check Take 2 senses for pardon and release from debt against *lufe*, *tapa* and *koyis*. Play the same exchange twice with the striped paper needle and change only whether a replacement is due.
