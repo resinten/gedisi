@@ -128,6 +128,10 @@ Replace the whole numeral before the noun with **kos** and keep *ha*. **Ha var t
 
 With the group agreed, put **mis** after a counted noun to repeat the count for each person, or **rufa** to count a common supply once. **Ha var ni aen kolul mis?** “Do we want one spoon each?” **Var ni aen kolul rufa.** “We want one spoon between us.” In [the table lesson](learning/third-peg.md), *ni* includes the listener. A bare count leaves the distribution open. Keep [unit and lot prices](learning/bread-price.md) independent of how the buyers divide the goods.
 
+## Enough for the table · trial
+
+Try **merir** with a diner for “have eaten one’s fill” and with a supply for “be enough for the agreed plan.” **Ha merir ti?** “Are you full?” **Ha merir kolul?** “Do we have enough spoons?” For a particular spoon ask **Ha arul tu kolul?** “Will this spoon do?” At [the three places](learning/last-spoon.md), change the task from serving to eating and ask again.
+
 ## Introductions · trial
 
 Try **Is mi Brian. Mun ti?** “I’m Brian. Your name?” Use *is* for identity here and a rising voice for the short question. **Ha kelus mi kia mun?** “What should I call you?” extends *kia* before a noun to choices the listener can supply. In [the name lesson](learning/names.md) two people answer the same call. Follow each person’s pronunciation and use the name they offer.

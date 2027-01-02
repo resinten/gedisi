@@ -403,6 +403,18 @@ def initial_kr(stem: str) -> tuple[str, str, str]:
     return _initial_r(stem, "kr")
 
 
+def supper_orders(word: tuple[str, ...]) -> tuple[str, str, str]:
+    """Compare loss of r in a weak second syllable ending in simple -ir
+    before or after the original two-syllable final-i rule.
+    """
+    kept = final_i(word)
+    if (len(word) != 2 or stress_index(word) != 0
+            or not fullmatch("[bcdfghjklmnprstvwxz]*ir", word[-1])):
+        return (kept,) * 3
+    early = final_i((word[0], word[1][:-1]))
+    return kept, early, kept[:-1]
+
+
 def share_orders(stem: str) -> tuple[str, str, str]:
     """Try raising final -es to -is and losing s after i in either order.
 
@@ -712,3 +724,8 @@ if __name__ == "__main__":
     print("peg          raise alone / lose s first / raise first")
     for stem in ("mes", "mis", "tes", "pihes", "is", "kos", "gedisi"):
         print(f"{stem:13}{' / '.join(share_orders(stem))}")
+
+    print("supper       keep r / lose r before i / lose r after i")
+    for word in (("me", "rir"), ("me", "ri"), ("me", "mir"), ("me", "wir"),
+                 ("mir",), SEA):
+        print(f"{'.'.join(word):13}{' / '.join(supper_orders(word))}")

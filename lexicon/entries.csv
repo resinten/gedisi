@@ -190,3 +190,6 @@ stock.remain,xin,sheen,remain,count what stays from a known lot even if already 
 distribution.each,mis,meess,each,after a counted item repeat that count for every agreed recipient,proposal,history/third-peg.md
 distribution.pool,rufa,ROO-fah,together,after a counted item in a group request take that count once for common use,proposal,history/third-peg.md
 gear.peg,kivan,KEE-vahn,peg,a short stake driven into the ground to secure a line or mark a spot,trial,history/third-peg.md
+appetite.full,merir,MEH-reer,have eaten one's fill,with a diner as subject at a meal,proposal,history/last-spoon.md
+supply.enough,merir,MEH-reer,be enough,with a supply as subject for the agreed task or group,proposal,history/last-spoon.md
+table.ladle,kolul,KOH-lool,ladle,a deep serving spoon for scooping stew,proposal,history/last-spoon.md

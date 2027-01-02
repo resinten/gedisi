@@ -1,4 +1,5 @@
-"""Practice the proposed distinction between one each and one to share."""
+"""Practice sharing, counting and checking supplies at supper."""
+from argparse import ArgumentParser
 from dataclasses import dataclass
 from random import shuffle
 
@@ -57,9 +58,52 @@ def rounds():
                 yield scene, guess.request(item, question=True), answer
 
 
+def enough_rounds():
+    """Ask about the available supply, one tool or one diner."""
+    w = vocabulary()
+
+    def reply(fits, verb, subject):
+        parts = [verb, subject]
+        if not fits:
+            parts.insert(0, w["clause.negate"])
+        return " ".join(parts).capitalize() + "."
+
+    enough, works = w["supply.enough"], w["ability.tool"]
+    for shorts, ladles in ((2, 1), (3, 1), (3, 0)):
+        tools = {"table.spoon": shorts, "table.ladle": ladles}
+        for job, needed, basis in (("Serve", "table.ladle", "pool"),
+                                   ("Eat", "table.spoon", "each")):
+            scene = f"{job}. 3 diners, {shorts} short spoons, {ladles} ladle{'' if ladles else 's'}."
+            fits = tools[needed] >= Setting(3, 1, basis).total
+            noun = w[needed]
+            yield scene, full_question(w, enough, noun), reply(fits, enough, noun)
+            for tool, count in tools.items():
+                if count:
+                    point = "short spoon" if tool == "table.spoon" else "ladle"
+                    this = w["choice.this"] + " " + w[tool]
+                    yield (f"{scene} Point to the {point}.", full_question(w, works, this),
+                           reply(tool == needed, works, this))
+
+    full = w["appetite.full"]
+    for satisfied in (True, False):
+        state = "full" if satisfied else "still hungry"
+        for portions in (1, 2):
+            scene = f"You are {state}. For two other diners you have {portions} of the 2 helpings needed."
+            stew = w["food.stew"]
+            yield scene, full_question(w, enough, stew), reply(portions >= 2, enough, stew)
+            yield scene, full_question(w, full, w["person.listener"]), reply(satisfied, full, w["person.speaker"])
+
+
 if __name__ == "__main__":
-    print("If the plan fits, answer Ia. Otherwise say Ke and give the corrected Var ni line.")
-    turns = list(rounds())
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--enough", action="store_true", help="Practice merir and arul at supper.")
+    if parser.parse_args().enough:
+        print("Serve with one deep ladle. Eat with one short spoon each.")
+        print("Answer in a full sentence without Ha. Start a negative with Ke. Answer ti with mi.")
+        turns = list(enough_rounds())
+    else:
+        print("If the plan fits, answer Ia. Otherwise say Ke and give the corrected Var ni line.")
+        turns = list(rounds())
     shuffle(turns)
     score = 0
     for scene, question, answer in turns:

@@ -290,6 +290,10 @@ The baker’s daughter gets a yes when she needs a name. Try [three questions at
 
 The miller and his sister take a peg each and share one at the gate. Try [setting the table](../learning/third-peg.md) with the same two spoons in different places. Test whether raising *e* before losing *s* makes *mis* sound like *mi*.
 
+## [The last spoon](last-spoon.md)
+
+The miller serves three people with one ladle and then tries to eat with it. Try [Do we have enough?](../learning/last-spoon.md) to separate a full diner, enough spoons and a spoon that works. Test whether early loss of final *r* makes *merir* coincide with *mer* “water.”
+
 ## Next open thread
 
-A third diner arrives. Two spoons are laid out and a ladle sits in the pot. Ask “Do we have enough?” for serving the stew and for eating it. Check Take 2 *merir* and the scope of *kolul* against the existing *arul* tool lesson. Try a full **Ha** question at camp and let a friend solve the shortage without changing the number of diners.
+The outer boat arrives as the cook offers seconds. Ask “Do you want more stew?” Distinguish declining another helping from reporting that none remains. Check Take 2 “more” and “again” against *var* for wanting and *xin* for remaining. Try a full **Ha** question with a friend who changes their mind after the pot goes by.
