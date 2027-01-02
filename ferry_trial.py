@@ -30,6 +30,22 @@ def final_i(word: tuple[str, ...], *, include_longer: bool = False) -> str:
     return surface
 
 
+def knot_trial(word: tuple[str, ...], *, base: str | None = None) -> tuple[str, str, str]:
+    """Compare wide loss, retention after a + liquid, and later noun formation.
+
+    Supply a base only to try a newly formed noun. Never guess from spelling.
+    Only a simple a in the preceding syllable shelters the vowel in column two.
+    """
+    wide = final_i(word, include_longer=True)
+    full = normalize("NFC", "".join(word))
+    if base is not None and (not base or normalize("NFC", base) + "i" != full):
+        raise ValueError("Supply the base of this noun before final i.")
+    previous = normalize("NFD", word[-2]).replace("\u0301", "") if len(word) > 1 else ""
+    after_a = full if fullmatch("[bcdfghjklmnprstvwxz]*a", previous) else wide
+    late = full if base is not None else wide
+    return wide, after_a, late
+
+
 def final_si(word: tuple[str, ...]) -> tuple[str, str, str]:
     """Notebook 30. Keep i, drop it in final si, or only after plain o/u.
 
@@ -487,6 +503,11 @@ if __name__ == "__main__":
     for word in (("pe", "ne", "li"), ("ko", "lu", "li"),
                  ("me", "wi", "ri"), ("ke", "wi", "ri")):
         print(f"{'.'.join(word):10}{final_i(word)} / {final_i(word, include_longer=True)}")
+    print("input      wide loss / keep after a + liquid / form nouns late")
+    for form, base in (("xe.ma.li", "xemal"), ("xe.ma.ri", "xemar"),
+                       ("ke.wi.ri", "kewir"), ("me.wi.ri", None),
+                       ("ka.fi.li", None), ("ma.li", None), ("li.ri", None)):
+        print(f"{form:10}{' / '.join(knot_trial(tuple(form.split('.')), base=base))}")
     print("input         separate / joined before loss")
     for noun, owner in [(("pe", "ne", "li"), "mi"), (("ko", "lu", "li"), "ti"),
                         (("mi", "mon"), "mi")]:

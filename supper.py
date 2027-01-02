@@ -1,4 +1,4 @@
-"""Notebooks 17–21 and 29. Practice at supper, the wash bench and camp."""
+"""Practice at supper, the wash bench and camp."""
 from argparse import ArgumentParser
 from itertools import permutations, product
 from random import shuffle
@@ -23,6 +23,37 @@ def rounds():
                f"{intended.capitalize()} {reply_as_listener[user]}.")
         yield (label, handoff, f"{give.capitalize()} {me} {item} {to} {who}?",
                f"{to.capitalize()} {reply_as_listener[receiver]}.")
+
+
+def basket_rounds():
+    """A cord picks out one apple. Track its label separately from the basket."""
+    w = vocabulary()
+    who, intended = w["question.who"], w["relation.intended"]
+    people = {"you": w["person.speaker"], "friend": w["person.listener"],
+              "Brian": "Brian", "Vela": "Vela"}
+    basket = w["container.basket"]
+    # One change per crossing. The tied fruit can go to the same person,
+    # a different one, or someone the carrier cannot name.
+    for sender, carrier, load, share in (
+        ("Brian", "you", "friend", "friend"),
+        ("Brian", "you", "friend", "Vela"),
+        ("Brian", "friend", "friend", "Vela"),
+        ("you", "friend", "friend", "Vela"),
+        ("you", "friend", "Brian", "Vela"),
+        ("you", "friend", "Brian", None),
+    ):
+        scene = (f"Sent by {sender}. Carried by {carrier}. Basket for {load}. "
+                 f"Tied apple for {share or 'unknown'}.")
+        for action, person in (("motion.send", sender), ("handling.carry", carrier)):
+            verb = w[action].capitalize()
+            yield scene, f"{verb} {who} {basket}?", f"{verb} {people[person]} {basket}."
+        for item, person in ((basket, load), (w["meal.set_aside"], share)):
+            question = f"{item.capitalize()} {intended} {who}?"
+            if person is None:
+                answer = f"{w['clause.negate'].capitalize()} {w['knowledge.answer']} {people['you']}."
+            else:
+                answer = f"{intended.capitalize()} {people[person]}."
+            yield scene, question, answer
 
 
 def wash_rounds():
@@ -134,13 +165,19 @@ def location_rounds():
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--basket", action="store_true", help="trace a basket and a tied apple")
     modes.add_argument("--wash", action="store_true", help="practice with borrowed bowls")
     modes.add_argument("--shelf", action="store_true", help="select, check or wash a bowl")
     modes.add_argument("--which", action="store_true", help="follow a choice across the table")
     modes.add_argument("--where", action="store_true", help="choose a bowl and trace its location")
     modes.add_argument("--cloth", action="store_true", help="choose a blanket or check its weight")
     args = parser.parse_args()
-    if args.cloth:
+    if args.basket:
+        print("Your friend asks about the crossing. You = mi, friend = ti.")
+        print("For actions, give the whole line with a person in place of ko. For labels, use Do + person.")
+        print("Use Ke pespa mi when the name is unknown.")
+        turns = list(basket_rounds())
+    elif args.cloth:
         print("For a request, choose A or B. If both fit, ask which blanket. If neither fits,")
         print("say Ke bi + condition + mimon. For a check, answer Ia or Ke, or type weigh for the job.")
         turns = list(cloth_rounds())

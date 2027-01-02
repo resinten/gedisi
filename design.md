@@ -192,6 +192,8 @@ Treat **xer pespa** “tell” like **xer mel** “show.” Put the speaker and 
 
 In [the two-load lesson](learning/loads.md), **Xer tes mahar tu!** “Bring the bag here!” sets a meeting place for the bag. A later call for the wool can set a different place. Try **Xer tal mahar do Lir Xir!** “Send the bag to Sea Gate!” when the gate is the goal. **Xom mi mahar.** “I’m carrying the bag” leaves the handoff open. After **pas**, *do ti* names the person receiving it.
 
+In [the basket exchange](learning/second-knot.md), **Xer tal ko pazos?** asks who sent the basket and **Xom ko pazos?** asks who carried it. Try the supper label separately on the whole basket and one portion. **Pazos do ko?** and **Xemali do ko?** can have different answers. With the past marked, try **Xer talas ko pazos?** Keep *xer* unchanged.
+
 ## When two things fit · trial
 
 **Var mi aen xolor mimon.** “I want one dry blanket.” If both fit, ask **Kia mimon?** If neither fits, try **Ke bi xolor mimon.** “There’s no dry blanket.” In [the packing lesson](learning/dry-blanket.md), check moisture (*pedul*, wet or *xolor*, dry) separately from weight (*pelu*, heavy or *kimul*, light). Use **Ha polen ti mimon?** before packing to ask someone to weigh it.

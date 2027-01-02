@@ -266,6 +266,10 @@ A fork of willow changes boats with the run. Ask [which boat goes there](../lear
 
 Two fiddlers trade endings across the water. Try [finding a player by ear](../learning/two-banks.md). Test which tap goes first in proposed *xer kral* and what that costs an invitation to sing.
 
+## [The second knot](second-knot.md)
+
+An apple crosses the river on a string. Try [passing the basket](../learning/second-knot.md) with a separate name for one share. Compare two explanations for the last vowel of *xemali* against the knife, the bench and the fire.
+
 ## Next open thread
 
-The pupil takes the keeper’s basket across. His teacher asks who sent it and who carried it. Try *Xer tal ko pazos?* beside *Xom ko pazos?* Check how the family marks an apple for someone when the whole basket already has a recipient. Can friends at camp pass a bag along and still tell which snack is for whom?
+The boatwoman knows the tree by its fruit. Can she tell the pupil which tree it is when the tide has shifted the path? Try “Which tree?” and “The one beside the water.” Check the earlier words for tree, seed and fruit. At camp, have a friend find one of two bags by naming what it sits beside. Can *tura* do both jobs?

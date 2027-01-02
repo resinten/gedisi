@@ -16,7 +16,7 @@ ENDINGS = ("as", "or", "eth")
 # Count xer mel, xer tin and xer kal under mel, tin and kal, ke velen under velen,
 # and requests for slower or partial repeats under uyus.
 HEADS = set("""
-xin xemar xom pas kolal var xabar ijar xolor xus tir bi tal kemel mel tes moken
+xin xemar xemal xom pas kolal var xabar ijar xolor xus tir bi tal kemel mel tes moken
 tibi rekam paxul pihes arul pespa sel kugil kugilen pedul pelu kimul polen
 koyis lanem uyus revel mofim is kelus tasur kuran vel velen tejem mobel
 taxom efin kirom pilim pim xulen talen tin kal kinil
