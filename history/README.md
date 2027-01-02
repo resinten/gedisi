@@ -274,6 +274,10 @@ An apple crosses the river on a string. Try [passing the basket](../learning/sec
 
 The tide reaches both trees. Try [Which bag?](../learning/water-line.md) and ask again when a landmark fits both. Test whether voicing *x* before forming a collective keeps *mijas* “forest” separate from *mixas* “topic.”
 
+## [Between the four feet](bench-feet.md)
+
+The pickers carry a bench down to supper. Ask [which table the bag was under](../learning/bench-feet.md) and check where it is now. Test whether losing a weak vowel in proposed *in mivu* also hides *in* before *miji*.
+
 ## Next open thread
 
-The boatwoman wants to carry the pips inland. A child has packed them in a bowl and tucked it under the movable bench. Ask “Where are the seeds?” and “Under which bench?” Check the older words for under and below. At camp, try finding a bag under a table after someone moves the table and leaves the bag behind.
+At the first inland stop the boatwoman has three pips and two households asking for seed. Ask “How many do you want?” and “How many are left?” Check the earlier quantity questions and the word for remaining. At a faire, count what stays on the stall after a handoff. Can a friend tell an order for two from a report that only two remain?

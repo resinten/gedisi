@@ -4,6 +4,7 @@ from itertools import permutations, product
 from random import shuffle
 
 from gedisi import Request
+from tense_trial import ferry_form
 from vocabulary import vocabulary
 
 
@@ -186,9 +187,44 @@ def beside_rounds():
                     yield scene, f"Point out {labels}. {question}", clue[key]
 
 
+def under_rounds():
+    """The container may stay when the landmark moves. It keeps its contents."""
+    w = vocabulary()
+    under = w["position.under"]
+    this, that = w["choice.this"], w["choice.that"]
+    be = w["presence.exist"]
+    past = ferry_form(be, "as")
+    yes, no = (w["answer." + key].capitalize() + "." for key in ("yes", "no"))
+    for name, item, furniture, container, contents in (
+        ("Bench", "bowl", "furniture.bench", "table.bowl", "plant.seed"),
+        ("Table", "bag", "furniture.table", "container.bag", "food.bread"),
+    ):
+        cover, box, load = w[furniture], w[container], w[contents]
+        for near in "AB":
+            friend = "B" if near == "A" else "A"
+            # A starts over the container. Both speakers stay by their own landmark.
+            side = this if near == "A" else that
+            by_a = f"{under.capitalize()} {side} {cover}."
+            by_tree = f"{w['position.landmark'].capitalize()} {w['plant.tree']}."
+            start = f"{name} A by the tree, B by the tent. You by {near}, friend by {friend}."
+            yield start, f"{under.capitalize()} {w['question.which']} {cover}?", by_a
+
+            for follows in (False, True):
+                move = f"Put the {item} back under A." if follows else f"Leave the {item} by the tree."
+                scene = f"{start} Move A to the gate. {move}"
+                inside = f"{w['position.in'].capitalize()} {box}."
+                yield scene, f"{load.capitalize()} {w['question.where']}?", inside
+                yield scene, f"{box.capitalize()} {w['question.where']}?", by_a if follows else by_tree
+                for verb, still_under in ((past, True), (be, follows)):
+                    # In the friend's question, tu points to the friend's landmark.
+                    question = f"{w['question.polar'].capitalize()} {verb} {box} {under} {this} {cover}?"
+                    yield scene, question, yes if friend == "A" and still_under else no
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--under", action="store_true", help="track a load under a moving landmark")
     modes.add_argument("--beside", action="store_true", help="choose by a landmark")
     modes.add_argument("--basket", action="store_true", help="trace a basket and a tied apple")
     modes.add_argument("--wash", action="store_true", help="practice with borrowed bowls")
@@ -197,7 +233,13 @@ if __name__ == "__main__":
     modes.add_argument("--where", action="store_true", help="choose a bowl and trace its location")
     modes.add_argument("--cloth", action="store_true", help="choose a blanket or check its weight")
     args = parser.parse_args()
-    if args.beside:
+    if args.under:
+        print("Start each turn with seeds in a bowl under bench A or bread in a bag under table A.")
+        print("You and your friend stay by your own furniture. Your friend asks.")
+        print("Use In + container, Mivu + tu/rol + furniture, Tura miji, Ia or Ke.")
+        print("Bi as asks about the start. Bi asks about now.")
+        turns = list(under_rounds())
+    elif args.beside:
         print("miji = tree, mer = water, mewir = bench, mahar = bag, pasal = table.")
         print("AB means both. Answer A or B. If both fit, ask Kia + noun again.")
         print("For 'Point out', give Tura + the landmark that picks out just that one.")

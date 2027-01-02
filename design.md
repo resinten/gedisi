@@ -148,6 +148,8 @@ At [the stall](learning/two-scraps.md), try **Tali ti.** “Your call.” Use **
 
 Try **Tura miji.** “Beside the tree.” after **Mahar kia?** “Where’s the bag?” or **Kia mahar?** “Which bag?” The second use works when just one bag is beside the tree. In [Which bag?](learning/water-line.md), trade places first, then move a landmark. A change of speaker can change *tu* and *rol*. A change in the scene can change which bag fits *tura miji*.
 
+In [Under which table?](learning/bench-feet.md) try **Mivu kia pasal?** when you already know the bag is under a table. Keep *mivu* and replace *kia* with *tu* or *rol*. For the open question **Mahar kia?**, leave the whole location to the answer. When the table moves, try **Bi as mahar mivu tu pasal.** “The bag was under this table.” Ask separately where it is now.
+
 ## Deciding together · trial
 
 At a decision point **Ha tal ni?** asks “Shall we go?” Compare **Ha tal ti?** “Are you going?” Use **xe** with inclusive **ni** to propose a shared action, as in **Xe kemel ni!** “Let’s wait!” Leave off *xe* for a report, **Kemel ni.** “We’re waiting.” A bare **Kemel!** tells the listener to wait. Try **tu kewar** (“this moment”) at the end for explicit “now.” See [the faire gate](learning/gate.md).

@@ -478,6 +478,21 @@ def after_in(noun: str) -> tuple[str, str, str]:
     return "in" + noun, marker + noun, _shorten_mm(marker, noun)
 
 
+def under_trial(noun: str) -> tuple[str, str, str]:
+    """After the in + noun trial, try losing initial i before mi or any mV.
+
+    Test one unstressed in before a two-syllable noun with a plain first
+    vowel. Only the shortened boundary can expose a single m in i-m-V.
+    """
+    c = "[bcdfghjklmnprstvwxz]"
+    if not fullmatch(f"{c}[aeiou]{c}[aeiou]{c}?", noun):
+        raise ValueError("Use a plain two-syllable noun like mewir.")
+    joined = after_in(noun)[2]
+    narrow = joined[1:] if joined.startswith("imi") else joined
+    broad = joined[1:] if joined.startswith("im") and joined[2] in "aeiou" else joined
+    return joined, narrow, broad
+
+
 def request_boundary(pronoun: str, following: str) -> tuple[str, str, str]:
     """Notebook 19. Compare two reductions at a pronoun boundary in the shelf trial.
 
@@ -544,6 +559,9 @@ if __name__ == "__main__":
         for following in ("ijar", "aen", "xolor", "penel"):
             versions = request_boundary(pronoun, following)
             print(f"{pronoun + ' ' + following:11}{' / '.join(versions)}")
+    print("input         joined / lose i before mi / lose i before mV")
+    for noun in ("mivu", "miji", "mewir", "mahar", "penel"):
+        print(f"{'in ' + noun:13}{' / '.join(under_trial(noun))}")
     print("input      keep l / lose after u / lose only after i loss")
     for word in (("tu", "li"), ("ro", "li"), ("sul",), ("te", "lul"),
                  ("ko", "lu", "li"), ("ko", "lul")):
