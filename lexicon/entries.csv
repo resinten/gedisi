@@ -166,3 +166,6 @@ music.ending,pilam,PEE-lahm,closing phrase,the last part within a tune or call,p
 speech.repeat_end,uyus pilam,OO-yooss PEE-lahm,repeat just the ending,keep the pace and repeat the final shared phrase,proposal,history/fish-song.md
 music.sing,kal,kahl,sing,give voice to a tune alone or with others,trial,history/bog-song.md
 path.end,kinil,KEE-neel,end at a point,the road itself reaches its limit even if the traveler continues another way,proposal,history/old-walk.md
+motion.halt,kulor,KOO-lohr,come to a stop,the vehicle stops here with the rest of its trip still open,proposal,history/turned-bowl.md
+travel.trip,pelel,PEH-lehl,trip,one run that may call at several places even if the same vehicle goes on to make another run,trial,history/turned-bowl.md
+travel.end,kinil,KEE-neel,finish a trip,the trip is the subject and a new trip can start in the same boat,proposal,history/turned-bowl.md

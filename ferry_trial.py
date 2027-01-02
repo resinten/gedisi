@@ -319,6 +319,13 @@ def kl_repairs(stem: str) -> tuple[str, str, str]:
     return reduced, copied, "ke" + stem[1:]
 
 
+def _separate_liquids(word: str, *, any_onset: bool = False) -> str:
+    onset = "[bcdfghjklmnprstvwxz]" if any_onset else "k"
+    if fullmatch(onset + r"[aeiou]l[aeiou]l", word):
+        return word[:2] + "n" + word[3:]
+    return word
+
+
 def grove_orders(stem: str) -> tuple[str, str]:
     """Try l > n between vowels before a final l, on either side of copying.
 
@@ -331,12 +338,17 @@ def grove_orders(stem: str) -> tuple[str, str]:
     def expand(word):
         return initial_kl(word)[1] if word.startswith("kl") else word
 
-    def dissimilate(word):
-        if fullmatch(r"k[aeiou]l[aeiou]l", word):
-            return word[:2] + "n" + word[3:]
-        return word
+    return expand(_separate_liquids(stem)), _separate_liquids(expand(stem))
 
-    return expand(dissimilate(stem)), dissimilate(expand(stem))
+
+def bowl_trial(stem: str) -> tuple[str, str, str]:
+    """Compare changing l only after copying, in k-initial words, or after any onset."""
+    if not fullmatch(r"kl[aeiou]l|[bcdfghjklmnprstvwxz][aeiou][ln][aeiou]l", stem):
+        raise ValueError("Use klVl, CVlVl or CVnVl with simple vowels.")
+    copied = stem.startswith("kl")
+    word = initial_kl(stem)[1] if copied else stem
+    narrow = _separate_liquids(word)
+    return narrow if copied else word, narrow, _separate_liquids(word, any_onset=True)
 
 
 def _initial_r(stem: str, cluster: str) -> tuple[str, str, str]:
@@ -446,6 +458,9 @@ if __name__ == "__main__":
     print("stem      change l first / copy vowel first")
     for stem in ("klil", "kilil", "klir", "klel", "klal"):
         print(f"{stem:10}{' / '.join(grove_orders(stem))}")
+    print("stem      copied only / k-initial / any onset")
+    for stem in ("klil", "kilil", "kolul", "pelel", "penel", "telul"):
+        print(f"{stem:10}{' / '.join(bowl_trial(stem))}")
     print("phrase    keep both / shorten m+m")
     for stem in ("pim", "xom", "var", "mimos"):
         full, short = before_mi(stem)

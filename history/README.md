@@ -254,6 +254,10 @@ Two singers at the bog grove name the same teacher and leave different beats qui
 
 Keep the lost road on [a sketch of the three groves](../learning/old-walk.md). Try *kinilas* and *kinil* at the bog edge. Compare two orders of vowel copying and dissimilation in proposed *klil*.
 
+## [The bowl on the post](turned-bowl.md)
+
+A boat waits for a passenger after its trip ends. Ask about [the last stop](../learning/last-stop.md) on a boat or a cart. Test which version of the grove sound change would merge *pelel* “trip” with *penel* “bowl.”
+
 ## Next open thread
 
-The keeper reaches the landing and asks the crew to wait for a passenger. A second boat goes past without stopping. How do you ask “Does this boat stop here?” and “Is this the end of the crossing?” Contrast a pause, an arrival and a final stop using *kemel*, *moken* and *kinil*. Try the same exchange for a cart at a faire.
+The keeper needs another boat. Two runs leave from the same steps, one for the islands and one for the river mouth. Ask “Which boat goes there?” and “Where does this boat go?” Try *kia* before the noun and after *do*. Can a friend at a faire send you to the right cart without confusing a destination with a place to wait?

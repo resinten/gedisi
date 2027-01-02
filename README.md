@@ -52,6 +52,7 @@ Try these with friends or use the solo practice commands.
 | Lesson | Practice |
 |---|---|
 | [Who taught you?](learning/bog-song.md) | `python bog_song.py` |
+| [Is this the last stop?](learning/last-stop.md) | `python last_stop.py` |
 | [Until when?](learning/bell-rope.md) | `python bell_rope.py` |
 | [Before the bell](learning/early-boat.md) | `python early_boat.py` |
 | [It broke](learning/broken-needle.md) | `python broken_needle.py` |
