@@ -211,3 +211,7 @@ After *kemel*, try **do** for the point a wait reaches. **Kemel tu do levas!** �
 Keep the bare verb neutral in time. Read it as present by default and let the conversation supply a different time. Use at most one ending, the same for every person and number. Use separate words for finer distinctions such as ongoing action or completion. Keep *vel* for “start.”
 
 [The tide marks](history/tide-marks.md) tries *-as* for past, *-or* for future and *-eth* for “would.” The sounds are open. Look up a whole stem before trying to split it. A noun may echo one of these endings and still name the same thing yesterday and tomorrow.
+
+### A short answer · trial
+
+Try [*pespeth mi*](learning/last-note.md) “I would know.” When a time word joins a verb, drop an unstressed final simple vowel after a consonant. Keep the time word separate after a stressed vowel or a vowel pair, or when the same sounds would repeat at the join (*bi as*, *pesor or*). Otherwise try ordinary attachment (*talas*). The [sound trial](history/last-note.md) applies only to a verb with a time word. Keep *pespa* whole in the dictionary and leave *Leu*, *Leuor* and other nouns alone.

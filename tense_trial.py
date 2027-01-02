@@ -1,8 +1,11 @@
 """Audition time endings. Never strip a suffix to recover a verb."""
 from collections import defaultdict
+from operator import add
 from pathlib import Path
+from unicodedata import normalize
 
 from ferry_trial import SEA, final_i
+from gedisi import DIGITS, PLACES
 from vocabulary import vocabulary
 
 
@@ -23,6 +26,8 @@ EXTRAS = set("karil tin kajol mar xaher mimos belach".split())
 
 def inventory():
     words = set(vocabulary().values())
+    words.update(DIGITS)
+    words.update(name for _, name in PLACES)
     actions = set()
     calls = Path(__file__).parent / "games/two-oar/calls.md"
     for line in calls.read_text(encoding="utf-8").splitlines():
@@ -35,12 +40,37 @@ def inventory():
     return HEADS | EXTRAS | actions, words | EXTRAS
 
 
-def collisions(stems, words, endings=ENDINGS):
+def drop_vowel(stem, ending):
+    """Deliberately broad comparison. Even bi loses its only vowel."""
+    return (stem[:-1] if stem[-1] in "aeiou" else stem) + ending
+
+
+def ferry_form(stem, ending):
+    """Proposed reading of a single verb head in the time trial.
+
+    Elide a weak final simple vowel after a consonant. Keep the call
+    separate after a strong vowel, a vowel pair or the same ending.
+    """
+    stem = normalize("NFC", stem)
+    if not stem.isalpha() or ending not in ENDINGS:
+        raise ValueError("Supply one head and one of as, or, eth.")
+    vowels = "aeiouáéíóú"
+    if stem[-1] in vowels:
+        if (stem[-1] in "aeiou" and len(stem) >= 3 and stem[-2] not in vowels
+                and any(c in vowels for c in stem[:-2])):
+            return drop_vowel(stem, ending)
+        return stem + " " + ending
+    if stem.endswith(ending):
+        return stem + " " + ending
+    return stem + ending
+
+
+def collisions(stems, words, endings=ENDINGS, *, join=add):
     """Keep every analysis, including an existing word with no ending."""
     readings = defaultdict(list)
     for stem in sorted(stems):
         for ending in endings:
-            readings[stem + ending].append(f"{stem}+{ending}")
+            readings[join(stem, ending)].append(f"{stem}+{ending}")
     return {word: parses for word, parses in readings.items()
             if word in words or len(parses) > 1}
 
@@ -54,10 +84,14 @@ def report():
     print("Early / late attachment", *attachment(SEA, "as"))
     stems, words = inventory()
     print(f"{len(stems)} trial heads, {len(stems) * len(ENDINGS)} joins")
+    print("Head     Literal / landing trial (past, future, would)")
     for stem in sorted(stems):
         if stem.endswith(ENDINGS) or stem.endswith(tuple("aeiou")):
-            print(stem, *(stem + ending for ending in ENDINGS))
-    print("Exact collisions", collisions(stems, words))
+            print(f"{stem:8}", " | ".join(
+                f"{stem + e} / {ferry_form(stem, e)}" for e in ENDINGS))
+    for label, join in (("Literal", add), ("Drop any vowel", drop_vowel),
+                        ("Landing", ferry_form)):
+        print(label, "exact collisions", collisions(stems, words, join=join))
     print("Other existing lookalikes", *sorted(
         w for w in words - stems if w.isalpha() and w.endswith(ENDINGS)))
 

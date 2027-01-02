@@ -224,8 +224,12 @@ Notebook 41 follows *do* from the last post on a landing to the end of a wait. I
 
 ## [The tide marks](tide-marks.md)
 
-Try the time endings on the ferry crossing and listen for their echoes in the names of things on shore. Run `python tense_trial.py` before settling on sounds. Next compare *pesoror* with a separate future word and check whether a listener hears *bi* in *bias*.
+Try the time endings on the ferry crossing and listen for their echoes in the names of things on shore. Run `python tense_trial.py` before settling on sounds. Compare intact endings with a separate call.
+
+## [The last note](last-note.md)
+
+A singer hears the end of a song from the other shore. Try *pespeth* in [Would you know?](../learning/last-note.md) and listen for the difference between a report about bread and an order for nine loaves.
 
 ## Next open thread
 
-The mother braces the ladder while her daughter still has a foot on the bottom rung. When does the handoff count? Try “I’ve got it” with *xom* and “You can go” with *pihes* or a fresh invitation to leave. Test the difference between two people briefly holding a tent pole and one agreeing to take over. Give the first holder a way to check before letting go.
+Back at [the bell rope](bell-rope.md), the mother braces the ladder while her daughter still has a foot on the bottom rung. Compare *Xom mi* “I’m holding it” with the trial *Xomor mi* “I’ll hold it.” Does either settle when the handoff counts? Try “I’ve got it” with *xom* and “You can go” with *pihes* or a fresh invitation to leave. Test the difference between two people briefly holding a tent pole and one agreeing to take over. Give the first holder a way to check before letting go.

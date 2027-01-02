@@ -43,7 +43,7 @@ When the monks finish she keeps looking down the path.
 
 “The woman who taught you that song.”
 
-Try **Leuor** (LOY-or) for a [Leu](../culture/lost-ones.md) looking out for someone still to come. A storyteller might call the same singer **Leueth** (LOY-eth) when imagining the life she would have lived on the other bank. Her voice is equally real in both tellings. What hangs on a condition is which household would have heard her grow up. Keep *Leu* available to someone quite content to stay. Leave the order’s name *Leuven* intact.
+A progressive passenger might call her **Leuor** (LOY-or), thinking of the person yet to arrive. Most would say **Leu**. The older **Leueth** (LOY-eth) survives as an insult after [the Leuven’s campaign](../culture/lost-ones.md#what-people-call-each-other). In [the next crossing](last-note.md) the woman speaks for herself.
 
 ## A second reading
 
