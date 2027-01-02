@@ -206,6 +206,8 @@ With the tune in earshot, ask **Ha xer tin ti?** “Will you teach me?” Leave 
 
 Try **Xer tin ni.** “We teach.” Keep the *r* so a friend can distinguish **Xe tin ni!** “Let’s learn!” Both include the person addressed.
 
+In [Who taught you?](learning/bog-song.md) try naming both participants after *xer tin*, teacher first. Compare **Xer tin ko ti?** “Who taught you?” with **Xer tin ti ko?** “Who did you teach?” With explicit past time try **Xer tinas ko ti?** Put the ending on *tin* alone. **Kal ti le ko?** asks who sang with you. Leave the teacher open until someone names them.
+
 ## Reporting a break · trial
 
 In [It broke](learning/broken-needle.md), **Pilim ku.** reports that the needle broke. **Pilim mi ku.** says I broke it. Try both frames with *pilim* only. For a tool, **Ha arul ku?** asks whether it works for the job at hand. After returning both pieces ask **Ha koyis mi aen ku?** separately to check whether a replacement is due.

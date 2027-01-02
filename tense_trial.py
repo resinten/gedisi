@@ -2,6 +2,7 @@
 from collections import defaultdict
 from operator import add
 from pathlib import Path
+from re import fullmatch
 from unicodedata import normalize
 
 from ferry_trial import SEA, final_i
@@ -18,7 +19,7 @@ HEADS = set("""
 xin xemar xom pas kolal var xabar ijar xolor xus tir bi tal kemel mel tes moken
 tibi rekam paxul pihes arul pespa sel kugil kugilen pedul pelu kimul polen
 koyis lanem uyus revel mofim is kelus tasur kuran vel velen tejem mobel
-taxom efin kirom pilim pim xulen talen tin
+taxom efin kirom pilim pim xulen talen tin kal
 """.split())
 
 # Further trials from the hearth, sail loft, blanket and table.
@@ -84,6 +85,15 @@ def future_orders(stem):
     return full, early, late
 
 
+def singer_orders(stem, ending):
+    """Try losing r in a whole krVl word before or after a time call joins."""
+    def reduce(word):
+        return "k" + word[2:] if fullmatch("kr[aeiou]l", word) else word
+
+    bare = reduce(stem)
+    return bare, ferry_form(bare, ending), reduce(ferry_form(stem, ending))
+
+
 def collisions(stems, words, endings=ENDINGS, *, join=add):
     """Keep every analysis, including an existing word with no ending."""
     readings = defaultdict(list)
@@ -109,6 +119,9 @@ def stem_trial(word):
 
 
 def report():
+    print("Stem     Bare / lose r before past / lose r after past")
+    for stem in ("kral", "kril", "krul", "kran", "kal"):
+        print(f"{stem:8}", " / ".join(singer_orders(stem, "as")))
     print("*xa.ba.ri     Bare / past / future / would")
     for label, row in zip(("Short only", "Longer too"), stem_trial(("xa", "ba", "ri"))):
         print(label, " / ".join(row))

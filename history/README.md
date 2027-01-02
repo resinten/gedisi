@@ -246,6 +246,10 @@ A family carries a gap in a ring of trees out to sea. Try [Two scraps](../learni
 
 The loft children learn the tail of a song first. Ask for [just the ending](../learning/fish-song.md) at camp or the price at a stall. Test which boundary in *xer tin ni* separates teachers from learners.
 
+## [The second low note](bog-song.md)
+
+Two singers at the bog grove name the same teacher and leave different beats quiet. Try [Who taught you?](../learning/bog-song.md) and compare two timings for the loss of *r* in proposed *kral*.
+
 ## Next open thread
 
-The islanders bring the song inland. At the bog grove a visitor recognizes the tune but learned it from a different person. How do you ask “Who taught you?” Compare naming the teacher with saying who sang beside you. Try *ko*, *xer tin* and *le* across a speaker swap. Can two singers agree on the teacher and still give different endings?
+A keeper draws the old walk for a visitor. How do you say where the path used to go and where it ends today? Try *tale* for the road and *tali* for a route a traveler can still take. Mark the standing, bog and drowned groves on one sketch. See whether a friend can follow the new route without erasing the old one or needing fixed place names.
