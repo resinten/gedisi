@@ -51,6 +51,7 @@ Try these with friends or use the solo practice commands.
 
 | Lesson | Practice |
 |---|---|
+| [Two for me, or two left?](learning/shared-gate.md) | `python counts.py` |
 | [Under which table?](learning/bench-feet.md) | `python supper.py --under` |
 | [Which bag?](learning/water-line.md) | `python supper.py --beside` |
 | [Who gets the apple?](learning/second-knot.md) | `python supper.py --basket` |
@@ -83,7 +84,7 @@ Try these with friends or use the solo practice commands.
 | [Say that again!](learning/bell.md) | `python bell.py` |
 | [Give the number a beat](learning/pace.md) | `python pace.py` |
 
-These programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting and making a home.
+These programs use the [starter dictionary](lexicon/entries.csv). Each row has a stable meaning ID. Look up *xin* and you’ll find separate entries for sitting, making a home and remaining from a batch.
 
 Keep the ID if a spelling changes. Add a row when a new sense needs its own example or contrast. The source column gives a path from the repository root. *Protected* marks a fixed form, *field* an existing teaching use, *trial* an audition in context and *proposal* a suggested sense. Only protected forms are locked. These labels record design decisions, with no claim of independent speaker testing.
 

@@ -116,6 +116,10 @@ Preserve quantities as integers between parsing and speech. Decimal 12, dozenal 
 
 Retain the Take 2 order aen, kir, mir, mila and the place words dor, sul, bel. Fractions, ordinals, larger values and currency subdivisions are future work. Test roles, polarity and amounts independently of spelling.
 
+## Asking for a count · trial
+
+Replace the whole numeral before the noun with **kos** and leave off *ha*. **Var ti kos puror?** asks how many loaves you want. **Xin kos puror?** asks how many are left from a batch both speakers have in mind. In [the second batch lesson](learning/shared-gate.md), a new loaf changes the answer to **Ha bi puror?** while the count from the first batch stays the same. Use *do xemare* to ask about bread for sale.
+
 ## Introductions · trial
 
 Try **Is mi Brian. Mun ti?** “I’m Brian. Your name?” Use *is* for identity here and a rising voice for the short question. **Kelus mi kia mun?** “What should I call you?” extends *kia* before a noun to choices the listener can supply. In [the name lesson](learning/names.md) two people answer the same call. Follow each person’s pronunciation and use the name they offer.

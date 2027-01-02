@@ -278,6 +278,10 @@ The tide reaches both trees. Try [Which bag?](../learning/water-line.md) and ask
 
 The pickers carry a bench down to supper. Ask [which table the bag was under](../learning/bench-feet.md) and check where it is now. Test whether losing a weak vowel in proposed *in mivu* also hides *in* before *miji*.
 
+## [The gate from both sides](shared-gate.md)
+
+Two households want two seeds each. Try [two for me, or two left?](../learning/shared-gate.md) to follow the original batch after fresh bread arrives. Test whether losing *k* in proposed *krim* brings two *r* sounds together in time to shorten.
+
 ## Next open thread
 
-At the first inland stop the boatwoman has three pips and two households asking for seed. Ask “How many do you want?” and “How many are left?” Check the earlier quantity questions and the word for remaining. At a faire, count what stays on the stall after a handoff. Can a friend tell an order for two from a report that only two remain?
+The miller and his sister need to keep goats away from three planting spots. Try “one each” against “one between us” with stakes for the yards and the shared gate. Check Take 2 *mis* against *rufa* in the bakery's price lesson. At camp can a listener lay out the right number of spoons for two people sharing a bowl?

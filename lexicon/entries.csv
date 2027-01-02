@@ -185,3 +185,5 @@ plant.seed,rim,reem,seed,the pip saved from the apple or another seed for planti
 land.forest,mijas,MEE-zhahs,forest,an area of woodland considered together,trial,history/water-line.md
 position.landmark,tura,TOO-rah,beside a landmark,can pick out one thing only when the landmark distinguishes it,proposal,history/water-line.md
 position.under,mivu,MEE-voo,under,lower and directly beneath the named landmark at the time in question,proposal,history/bench-feet.md
+question.count,kos,kohss,how many,replace the entire number before a counted noun,trial,history/shared-gate.md
+stock.remain,xin,sheen,remain,count what stays from a known lot even if already promised,proposal,history/shared-gate.md

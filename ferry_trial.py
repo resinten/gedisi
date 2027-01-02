@@ -403,6 +403,21 @@ def initial_kr(stem: str) -> tuple[str, str, str]:
     return _initial_r(stem, "kr")
 
 
+def seed_orders(left: str, seed: str) -> tuple[str, str, str]:
+    """Compare no r shortening with shortening before or after initial k loss.
+
+    Return segments only. Include mi to check what a clipped order could sound like.
+    """
+    if left not in ("aen", "kir", "mir", "mi") or seed not in ("krim", "rim"):
+        raise ValueError("Use a seed count or mi before krim or rim.")
+
+    def shorten(first, second):
+        return first.removesuffix("r") if second.startswith("r") else first
+
+    noun = initial_kr(seed)[0] if seed.startswith("kr") else seed
+    return left + noun, shorten(left, seed) + noun, shorten(left, noun) + noun
+
+
 def wait_orders(stem: str) -> tuple[str, str, str]:
     """Notebook 41. In plain k(r)iCVC stems, try lowering i to e
     when the next vowel is e. Compare kr before r loss with k after it.
@@ -660,3 +675,7 @@ if __name__ == "__main__":
     print("input        drop r / lower after kr first / lower after k last")
     for stem in ("krimel", "kikel", "kizes", "krigum", "krimer"):
         print(f"{stem:13}{' / '.join(wait_orders(stem))}")
+    print("seed         keep both / shorten before k loss / shorten after k loss")
+    for left, seed in (("kir", "krim"), ("kir", "rim"), ("mir", "krim"),
+                       ("mi", "krim"), ("aen", "krim")):
+        print(f"{left + ' ' + seed:13}{' / '.join(seed_orders(left, seed))}")
