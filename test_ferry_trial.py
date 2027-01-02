@@ -1,7 +1,8 @@
 import unittest
 
 from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, final_i, final_si,
-                         final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
+                         final_ul, front_vowel_loss, glide_trial, grove_orders,
+                         initial_kl, initial_kr, initial_pr,
                          kl_repairs, landing_i, medial_i, n_before_ni, needle_orders, or_orders,
                          owner_boundary, p_orders, pl_orders, pl_repairs, r_before_t,
                          request_boundary, route_orders, song_calls, stress_index, voicing_options, voicing_trial,
@@ -22,6 +23,19 @@ class FerryTrial(unittest.TestCase):
         for call in (("xer", "tin", "we"), ("xer", "pilu", "ni"), ("x", "tin", "ni")):
             with self.assertRaises(ValueError):
                 song_calls(*call)
+
+    def test_copying_can_expose_the_first_l(self):
+        self.assertEqual(grove_orders("klil"), ("kilil", "kinil"))
+        self.assertEqual(grove_orders("kilil"), ("kinil", "kinil"))
+        self.assertEqual(grove_orders("klel"), ("kelel", "kenel"))
+        self.assertEqual(grove_orders("klal"), ("kalal", "kanal"))
+
+    def test_grove_trial_needs_a_second_l(self):
+        self.assertEqual(grove_orders("klir"), ("kilir", "kilir"))
+        self.assertEqual(grove_orders("kalen"), ("kalen", "kalen"))
+        for stem in ("kl", "klael", "klolon", "lir", "kal ti"):
+            with self.assertRaises(ValueError):
+                grove_orders(stem)
 
     def test_initial_fits(self):
         for word, expected in [(("li", "ri"), "lir"), (("me", "ri"), "mer"),

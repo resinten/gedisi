@@ -164,6 +164,8 @@ At [a fork](learning/fork.md) try **Kia tali do Mali Xir?** “Which way to Fire
 
 At [the two lanes](learning/two-lanes.md) try **Tali ko?** “Whose call is it?” and **Tali mi.** “My call.” A carrier can accept responsibility for the choice before naming either branch. Use **Tibor mi.** “I’ll go left” or **Rekamor mi.** “I’ll go right.” To change the plan, announce the new one. **Ke tibor mi.** withdraws the left turn and leaves the next move open.
 
+On [the grove map](learning/old-walk.md) try **Kinil tale kia?** “Where does the road end?” and **Kinilas tale kia?** “Where did the road end?” The road takes the subject slot. A listener can point to either endpoint without choosing a route. Ask **Kia tali do kalen?** separately for the way to the boat.
+
 ## Asking to pass · trial
 
 With a crossing in view, **Ha pihes ti mi?** asks “Will you let me through?” and **Ha arul mi?** asks “Can I make it?” Try replacing *mi* with *xotan* (cart) in either question. In [the gate lesson](learning/crossing.md) the keeper answers **Pihes mi xotan.** “I’ll let the cart through” even when **Ke arul xotan.** “The cart can’t get through.” Keep the shorter **Ha xin mi tu?** for asking to sit where the intent is clear.

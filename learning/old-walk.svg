@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 660" width="840" height="660" role="img" aria-labelledby="title desc">
+  <title id="title">The old walk · proposed exercise map</title>
+  <desc id="desc">Face up the page from the standing grove. The left road stops at the bog. Its lost stretch ran to the grove now under the channel. The right path reaches a boat at the landing.</desc>
+  <defs>
+    <pattern id="waves" width="86" height="43" patternUnits="userSpaceOnUse">
+      <path d="M7 18q8 6 16 0t16 0m17 19q6 4 12 0t12 0" fill="none" stroke="#80b5b2" stroke-width="1.6"/>
+    </pattern>
+    <path id="shore" d="M0 185Q50 204 98 200T204 216Q285 257 356 217T471 192Q508 208 563 187T651 177Q739 215 840 137"/>
+    <g id="tree" stroke="#244f42" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#7fa370" d="M0 -45Q-15 -45 -14 -31Q-28 -16 -13 -10Q0 -6 13 -10Q27 -17 14 -29Q16 -43 0 -45Z"/>
+      <path d="M0 0V-32M0 -14l8 -9M0 -20l-7 -7" fill="none"/>
+    </g>
+    <g id="wood">
+      <use xlink:href="#tree" x="-26" y="-11"/><use xlink:href="#tree" x="25" y="-9"/><use xlink:href="#tree"/>
+    </g>
+    <g id="reed" fill="none" stroke="#53734a" stroke-width="2.8" stroke-linecap="round">
+      <path d="M-12 2h26M-6 -3l-6 -13M1 -2l2 -22M6 -3l7 -9"/>
+    </g>
+    <g id="end" fill="#fff9eb" stroke="#893920" stroke-width="4"><circle r="8"/></g>
+  </defs>
+
+  <rect width="840" height="660" fill="#f6efda"/>
+  <path d="M0 0H840V137Q739 215 651 177T563 187Q508 208 471 192T356 217Q285 257 204 216T98 200Q50 204 0 185Z" fill="#badfd9"/>
+  <rect width="840" height="174" fill="url(#waves)"/>
+  <rect x="29" y="14" width="232" height="38" rx="10" fill="#badfd9"/>
+  <g fill="none" stroke="#397476">
+    <use xlink:href="#shore" y="-18" opacity=".35"/><use xlink:href="#shore" y="-9" opacity=".6"/>
+    <use xlink:href="#shore" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#d5c8a3" stroke-width="2">
+    <path d="M0 379Q86 421 139 457T266 494Q315 506 312 584M0 410Q61 431 123 477T230 515Q284 525 278 584M0 452Q61 466 106 508T187 545Q216 554 212 584"/>
+    <path d="M840 267Q740 260 696 340T570 456Q517 477 526 584M840 291Q761 288 714 358T602 466Q538 492 562 584M840 322Q780 321 737 378T644 478Q579 514 612 584"/>
+  </g>
+  <path d="M46 293Q89 244 155 253T248 261Q299 263 337 307T300 368Q239 406 151 380T46 336Z" fill="#c5d19c" stroke="#899965" stroke-width="2"/>
+  <use xlink:href="#reed" x="79" y="323"/><use xlink:href="#reed" x="162" y="295"/>
+  <use xlink:href="#reed" x="281" y="307"/><use xlink:href="#reed" x="203" y="359"/>
+  <use xlink:href="#wood" x="114" y="359" opacity=".8"/>
+  <use xlink:href="#wood" x="180" y="115" opacity=".52"/>
+  <path d="M133 97q24 7 48 0t48 0m-80 11q16 5 32 0t32 0" fill="none" stroke="#e2f7ee" stroke-width="3"/>
+  <use xlink:href="#wood" x="411" y="535"/>
+  <g transform="translate(589 179) rotate(10)" stroke="#624635" stroke-width="3">
+    <path d="M-11 20V-45H11V20Z" fill="#c69160"/>
+    <path d="M-10 -33H10M-10 -21H10M-10 -9H10M-10 3H10"/>
+  </g>
+  <g transform="translate(650 124) rotate(-12)" stroke="#264b49" stroke-width="3">
+    <path d="M-42 0Q-8 -28 43 0Q-8 28 -42 0Z" fill="#fff1cb"/>
+    <path d="M-23 0H24M-10 -11V11M11 -11V11"/>
+  </g>
+  <g fill="none" stroke="#983f24" stroke-width="6" stroke-linecap="round">
+    <path d="M410 475L410 426Q352 416 302 367"/>
+    <path d="M410 426Q528 404 544 314T585 198"/>
+    <path d="M302 367Q217 297 235 235T180 125" stroke-dasharray="3 13"/>
+  </g>
+  <use xlink:href="#end" x="302" y="367"/><use xlink:href="#end" x="180" y="125"/>
+  <use xlink:href="#end" x="585" y="198"/><use xlink:href="#end" x="410" y="426"/>
+  <g fill="#183e39" font-family="DejaVu Serif, serif" font-size="24" font-weight="bold">
+    <text x="40" y="43">Drowned grove</text><text x="40" y="242">Bog grove</text>
+    <text x="410" y="567" text-anchor="middle">Standing grove</text>
+    <text x="616" y="230">Landing</text>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#215450">
+    <text x="418" y="98" text-anchor="middle" font-size="19" letter-spacing="5">CHANNEL</text>
+    <text x="411" y="398" font-size="17" text-anchor="middle" letter-spacing="2">FORK</text>
+    <path d="M0 589H840" stroke="#af9f7a" stroke-width="2"/>
+    <path d="M43 624h54" stroke="#983f24" stroke-width="6" stroke-linecap="round"/>
+    <path d="M420 624h54" stroke="#983f24" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 13"/>
+    <text x="119" y="631" font-size="21">Walkable path</text>
+    <text x="497" y="631" font-size="21">Lost stretch of road</text>
+  </g>
+</svg>

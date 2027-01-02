@@ -26,6 +26,8 @@ Try [Just the ending](learning/fish-song.md) with two notes at camp. Take the sa
 
 Explore [the four traditions and the drowned forests](culture/four-traditions.md) for a guide to drawing the homeland. [Class paths](culture/class-paths.md) turns the same landscape into four proposed apprenticeships and a shared MUD quest.
 
+Trace [the old walk](learning/old-walk.md) with two coins and a piece of string. Find where the road ended before the sea came in.
+
 [The ferry settlements](history/README.md) opens the historical notebook. Reconstructions are proposals. The field cards remain usable as written.
 
 ## Start here

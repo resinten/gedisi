@@ -319,6 +319,26 @@ def kl_repairs(stem: str) -> tuple[str, str, str]:
     return reduced, copied, "ke" + stem[1:]
 
 
+def grove_orders(stem: str) -> tuple[str, str]:
+    """Try l > n between vowels before a final l, on either side of copying.
+
+    Compare short klVC inputs with already expanded kVlVC controls.
+    Both rules get one pass. Never rewrite a modern word in the lexicon.
+    """
+    if not fullmatch(r"k[aeiou]?l[aeiou][bcdfghjklmnprstvwxz]", stem):
+        raise ValueError("Use a plain klVC or kVlVC stem.")
+
+    def expand(word):
+        return initial_kl(word)[1] if word.startswith("kl") else word
+
+    def dissimilate(word):
+        if fullmatch(r"k[aeiou]l[aeiou]l", word):
+            return word[:2] + "n" + word[3:]
+        return word
+
+    return expand(dissimilate(stem)), dissimilate(expand(stem))
+
+
 def _initial_r(stem: str, cluster: str) -> tuple[str, str, str]:
     expanded = _copy_vowel(stem, cluster)
     return stem[1:], stem[0] + stem[2:], expanded
@@ -423,6 +443,9 @@ if __name__ == "__main__":
     print("stem      drop k / copy vowel / insert e")
     for stem in ("klanem", "klevas", "klasin", "klis", "klus", "klun", "klenos", "klir", "klos"):
         print(f"{stem:10}{' / '.join(kl_repairs(stem))}")
+    print("stem      change l first / copy vowel first")
+    for stem in ("klil", "kilil", "klir", "klel", "klal"):
+        print(f"{stem:10}{' / '.join(grove_orders(stem))}")
     print("phrase    keep both / shorten m+m")
     for stem in ("pim", "xom", "var", "mimos"):
         full, short = before_mi(stem)

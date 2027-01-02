@@ -250,6 +250,10 @@ The loft children learn the tail of a song first. Ask for [just the ending](../l
 
 Two singers at the bog grove name the same teacher and leave different beats quiet. Try [Who taught you?](../learning/bog-song.md) and compare two timings for the loss of *r* in proposed *kral*.
 
+## [The road under the thumb](old-walk.md)
+
+Keep the lost road on [a sketch of the three groves](../learning/old-walk.md). Try *kinilas* and *kinil* at the bog edge. Compare two orders of vowel copying and dissimilation in proposed *klil*.
+
 ## Next open thread
 
-A keeper draws the old walk for a visitor. How do you say where the path used to go and where it ends today? Try *tale* for the road and *tali* for a route a traveler can still take. Mark the standing, bog and drowned groves on one sketch. See whether a friend can follow the new route without erasing the old one or needing fixed place names.
+The keeper reaches the landing and asks the crew to wait for a passenger. A second boat goes past without stopping. How do you ask “Does this boat stop here?” and “Is this the end of the crossing?” Contrast a pause, an arrival and a final stop using *kemel*, *moken* and *kinil*. Try the same exchange for a cart at a faire.
