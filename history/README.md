@@ -294,6 +294,10 @@ The miller and his sister take a peg each and share one at the gate. Try [settin
 
 The miller serves three people with one ladle and then tries to eat with it. Try [Do we have enough?](../learning/last-spoon.md) to separate a full diner, enough spoons and a spoon that works. Test whether early loss of final *r* makes *merir* coincide with *mer* “water.”
 
+## [The loose knot](loose-knot.md)
+
+A sailor releases the last helping without adding a drop. Try [offering seconds](../learning/seconds.md) to distinguish what a diner wants, what’s spare and what’s left. Test when *xer tal* “send” might sound like *xetal* “be spare.”
+
 ## Next open thread
 
-The outer boat arrives as the cook offers seconds. Ask “Do you want more stew?” Distinguish declining another helping from reporting that none remains. Check Take 2 “more” and “again” against *var* for wanting and *xin* for remaining. Try a full **Ha** question with a friend who changes their mind after the pot goes by.
+The girl whistles through an apple pip and recognizes her aunt’s answer from the slip. Ask “Who answered?” and “How did you know it was me?” Try the first in Gedisi with **Ha** and *ko*. Check *kugilen*, *sel* and *pespa* against Take 2 recognition senses before coining a word. Let two friends try the same tune, then let a third join in. Keep each voice distinct in the choir.

@@ -132,6 +132,10 @@ With the group agreed, put **mis** after a counted noun to repeat the count for 
 
 Try **merir** with a diner for “have eaten one’s fill” and with a supply for “be enough for the agreed plan.” **Ha merir ti?** “Are you full?” **Ha merir kolul?** “Do we have enough spoons?” For a particular spoon ask **Ha arul tu kolul?** “Will this spoon do?” At [the three places](learning/last-spoon.md), change the task from serving to eating and ask again.
 
+## Offering seconds · trial
+
+In [the second helping lesson](learning/seconds.md), **Ha var ti xetal ponum?** asks “Do you want more stew?” Try *xetal* before the food for an additional helping. As the verb in **Ha xetal ponum?** it asks whether any stew is spare. **Ha xin ponum?** asks whether any of the batch remains, including portions already promised. **Uyus!** repeats the spoken offer.
+
 ## Introductions · trial
 
 Try **Is mi Brian. Mun ti?** “I’m Brian. Your name?” Use *is* for identity here and a rising voice for the short question. **Ha kelus mi kia mun?** “What should I call you?” extends *kia* before a noun to choices the listener can supply. In [the name lesson](learning/names.md) two people answer the same call. Follow each person’s pronunciation and use the name they offer.

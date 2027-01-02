@@ -5,7 +5,7 @@ from pathlib import Path
 from re import fullmatch
 from unicodedata import normalize
 
-from ferry_trial import SEA, final_i
+from ferry_trial import SEA, final_i, r_before_t
 from gedisi import DIGITS, PLACES
 from vocabulary import vocabulary
 
@@ -19,7 +19,7 @@ HEADS = set("""
 xin xemar xemal xom pas kolal var xabar ijar xolor xus tir bi tal kemel mel tes moken
 tibi rekam paxul pihes arul pespa sel kugil kugilen pedul pelu kimul polen
 koyis lanem uyus revel mofim is kelus tasur kuran vel velen tejem mobel
-taxom efin kirom pilim pim xulen talen tin kal kinil merir
+taxom efin kirom pilim pim xulen talen tin kal kinil merir xetal
 """.split())
 
 # Further trials from the hearth, sail loft, blanket and table.
@@ -131,7 +131,36 @@ def stem_trial(word):
     return rows
 
 
+def xer_overlaps(marker):
+    """Compare xer phrases with single heads in the same tense.
+
+    Ignore word breaks, stress and intonation. Return matches for keeping r,
+    dropping it before final-i loss and dropping it afterwards.
+    """
+    if marker not in (("xer",), ("xe", "ri")):
+        raise ValueError("Try xer or xe.ri as the earlier marker.")
+    stems, words = inventory()
+    heads = sorted(w.removeprefix("xer ") for w in words if w.startswith("xer "))
+    matches = ([], [], [])
+    for ending in ("", *ENDINGS):
+        def inflect(stem):
+            return ferry_form(stem, ending) if ending else stem
+
+        singles = {inflect(stem).replace(" ", "") for stem in stems}
+        for head in heads:
+            phrase = inflect(head)
+            first, space, tail = phrase.partition(" ")
+            for bucket, variant in zip(matches, r_before_t(marker, first)):
+                heard = (variant + space + tail).replace(" ", "")
+                if heard in singles:
+                    bucket.append(("xer " + phrase, heard))
+    return matches
+
+
 def report():
+    print("Marker    Overlaps with single heads (keep r / early loss / late loss)")
+    for marker in (("xer",), ("xe", "ri")):
+        print(f"{'.'.join(marker):8}", " / ".join(map(str, xer_overlaps(marker))))
     print("Stem     Bare / lose r before past / lose r after past")
     for stem in ("kral", "kril", "krul", "kran", "kal"):
         print(f"{stem:8}", " / ".join(singer_orders(stem, "as")))
