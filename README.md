@@ -51,6 +51,7 @@ Try these with friends or use the solo practice commands.
 
 | Lesson | Practice |
 |---|---|
+| [One each or one between us?](learning/third-peg.md) | `python shares.py` |
 | [Two for me, or two left?](learning/shared-gate.md) | `python counts.py` |
 | [Under which table?](learning/bench-feet.md) | `python supper.py --under` |
 | [Which bag?](learning/water-line.md) | `python supper.py --beside` |

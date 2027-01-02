@@ -124,6 +124,10 @@ Retain the Take 2 order aen, kir, mir, mila and the place words dor, sul, bel. F
 
 Replace the whole numeral before the noun with **kos** and keep *ha*. **Ha var ti kos puror?** asks how many loaves you want. **Ha xin kos puror?** asks how many are left from a batch both speakers have in mind. In [the second batch lesson](learning/shared-gate.md), a new loaf changes the answer to **Ha bi puror?** while the count from the first batch stays the same. Use *do xemare* to ask about bread for sale.
 
+## Counting for a group · trial
+
+With the group agreed, put **mis** after a counted noun to repeat the count for each person, or **rufa** to count a common supply once. **Ha var ni aen kolul mis?** “Do we want one spoon each?” **Var ni aen kolul rufa.** “We want one spoon between us.” In [the table lesson](learning/third-peg.md), *ni* includes the listener. A bare count leaves the distribution open. Keep [unit and lot prices](learning/bread-price.md) independent of how the buyers divide the goods.
+
 ## Introductions · trial
 
 Try **Is mi Brian. Mun ti?** “I’m Brian. Your name?” Use *is* for identity here and a rising voice for the short question. **Ha kelus mi kia mun?** “What should I call you?” extends *kia* before a noun to choices the listener can supply. In [the name lesson](learning/names.md) two people answer the same call. Follow each person’s pronunciation and use the name they offer.

@@ -403,6 +403,24 @@ def initial_kr(stem: str) -> tuple[str, str, str]:
     return _initial_r(stem, "kr")
 
 
+def share_orders(stem: str) -> tuple[str, str, str]:
+    """Try raising final -es to -is and losing s after i in either order.
+
+    Restrict the trial to the comparison stems so e and i are simple vowels.
+    """
+    if stem not in ("mes", "mis", "tes", "pihes", "is", "kos", "gedisi"):
+        raise ValueError("Use a stem from the peg trial.")
+
+    def raise_e(word):
+        return word[:-2] + "is" if word.endswith("es") else word
+
+    def lose_s(word):
+        return word[:-1] if word.endswith("is") else word
+
+    raised = raise_e(stem)
+    return raised, raise_e(lose_s(stem)), lose_s(raised)
+
+
 def ha_trial(verb: str) -> tuple[str, str, str, str]:
     """Compare h loss and contraction across ha + verb, ignoring pitch."""
     if verb not in ("arul", "ijar", "var"):
@@ -691,3 +709,6 @@ if __name__ == "__main__":
     print("question     keep / lose h / merge aa / both")
     for verb in ("arul", "ijar", "var"):
         print(f"{'ha ' + verb:13}{' / '.join(ha_trial(verb))}")
+    print("peg          raise alone / lose s first / raise first")
+    for stem in ("mes", "mis", "tes", "pihes", "is", "kos", "gedisi"):
+        print(f"{stem:13}{' / '.join(share_orders(stem))}")

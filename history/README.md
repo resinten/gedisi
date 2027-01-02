@@ -286,6 +286,10 @@ Two households want two seeds each. Try [two for me, or two left?](../learning/s
 
 The baker’s daughter gets a yes when she needs a name. Try [three questions at the stall](../learning/field-card.md#a-name-a-number-or-yes). Test when *ha arul* could sound like *arul* at Sea Gate.
 
+## [The third peg](third-peg.md)
+
+The miller and his sister take a peg each and share one at the gate. Try [setting the table](../learning/third-peg.md) with the same two spoons in different places. Test whether raising *e* before losing *s* makes *mis* sound like *mi*.
+
 ## Next open thread
 
-The miller and his sister need to keep goats away from three planting spots. Try “one each” against “one between us” with stakes for the yards and the shared gate. Check Take 2 *mis* against *rufa* in the bakery's price lesson. Start the full question with **Ha**. At camp can a listener lay out the right number of spoons for two people sharing a bowl?
+A third diner arrives. Two spoons are laid out and a ladle sits in the pot. Ask “Do we have enough?” for serving the stew and for eating it. Check Take 2 *merir* and the scope of *kolul* against the existing *arul* tool lesson. Try a full **Ha** question at camp and let a friend solve the shortage without changing the number of diners.

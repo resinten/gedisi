@@ -187,3 +187,6 @@ position.landmark,tura,TOO-rah,beside a landmark,can pick out one thing only whe
 position.under,mivu,MEE-voo,under,lower and directly beneath the named landmark at the time in question,proposal,history/bench-feet.md
 question.count,kos,kohss,how many,replace the entire number before a counted noun,trial,history/shared-gate.md
 stock.remain,xin,sheen,remain,count what stays from a known lot even if already promised,proposal,history/shared-gate.md
+distribution.each,mis,meess,each,after a counted item repeat that count for every agreed recipient,proposal,history/third-peg.md
+distribution.pool,rufa,ROO-fah,together,after a counted item in a group request take that count once for common use,proposal,history/third-peg.md
+gear.peg,kivan,KEE-vahn,peg,a short stake driven into the ground to secure a line or mark a spot,trial,history/third-peg.md
