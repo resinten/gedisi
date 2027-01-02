@@ -51,6 +51,7 @@ Try these with friends or use the solo practice commands.
 
 | Lesson | Practice |
 |---|---|
+| [Who answered?](learning/voices.md) | `python voices.py` |
 | [Do you want more stew?](learning/seconds.md) | `python shares.py --seconds` |
 | [Do we have enough?](learning/last-spoon.md) | `python shares.py --enough` |
 | [One each or one between us?](learning/third-peg.md) | `python shares.py` |

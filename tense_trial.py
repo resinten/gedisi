@@ -19,7 +19,7 @@ HEADS = set("""
 xin xemar xemal xom pas kolal var xabar ijar xolor xus tir bi tal kemel mel tes moken
 tibi rekam paxul pihes arul pespa sel kugil kugilen pedul pelu kimul polen
 koyis lanem uyus revel mofim is kelus tasur kuran vel velen tejem mobel
-taxom efin kirom pilim pim xulen talen tin kal kinil merir xetal
+taxom efin kirom pilim pim xulen talen tin kal kinil merir xetal pulum
 """.split())
 
 # Further trials from the hearth, sail loft, blanket and table.

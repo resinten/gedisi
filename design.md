@@ -208,6 +208,10 @@ Before anyone reaches, try **Ha tasur mi mahar?** “May I take the bag?” and 
 
 After **Ha paxul xotan xir?** “Did the cart get through the gate?” let *pespa* take its topic from the question. **Ke pespa mi.** “I don’t know.” **Ke.** alone answers no. To ask about someone’s source, try **Ha mel ti xotan?** “Did you see the cart?” or **Ha sel ti xidis?** “Did you hear the news?” In [the two accounts](learning/witness.md) the same person can answer yes to both and still be unsure about the crossing.
 
+## Recognizing a voice · trial
+
+In [the window game](learning/voices.md), **Ha kugilen ko?** asks who answered. **Ha pulum ti ko?** asks whom you recognized. A friend can tell you the first name afterward. **Pespa mi tu kewar. Ke pulumas mi ti.** “I know now. I didn’t recognize you.” Try **Ha pulum ti mi kia xegu?** “How did you know it was me?” with *kia xegu* “which way” at the end to ask for a clue. **Kehon ti.** “Your rhythm.”
+
 ## Passing on a message · trial
 
 Treat **xer pespa** “tell” like **xer mel** “show.” Put the speaker and then the person told after the pair. In [the relay](learning/relay.md), **Ha xer pespa ti Brian?** asks “Will you tell Brian?” before the trip and “Did you tell Brian?” afterward. Give the message in a separate sentence. **Ha kugilen Brian?** asks if Brian replied. **Kia xir?** can check which gate he heard.

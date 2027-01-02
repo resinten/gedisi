@@ -524,6 +524,23 @@ def before_mi(stem: str) -> tuple[str, str]:
     return stem + "mi", _shorten_mm(stem, "mi")
 
 
+def reply_orders(stem: str, pronoun: str) -> tuple[str, str, str]:
+    """Compare n > m before mi and shortening across the word boundary.
+
+    Keep both sounds, assimilate first, or shorten first. Never retry a rule.
+    """
+    if pronoun not in ("mi", "ti"):
+        raise ValueError("Compare mi and ti.")
+    if not stem.isalpha():
+        raise ValueError("Supply one word before the pronoun.")
+
+    def assimilate(left):
+        return left[:-1] + "m" if pronoun == "mi" and left.endswith("n") else left
+
+    shortened = _shorten_mm(stem, pronoun).removesuffix(pronoun)
+    return stem + pronoun, _shorten_mm(assimilate(stem), pronoun), assimilate(shortened) + pronoun
+
+
 def after_in(noun: str) -> tuple[str, str, str]:
     """Notebook 21. Keep n, assimilate before a lip closure, then optionally shorten mm."""
     if not noun or any(char.isspace() for char in noun):
@@ -729,3 +746,8 @@ if __name__ == "__main__":
     for word in (("me", "rir"), ("me", "ri"), ("me", "mir"), ("me", "wir"),
                  ("mir",), SEA):
         print(f"{'.'.join(word):13}{' / '.join(supper_orders(word))}")
+
+    print("reply        keep / assimilate first / shorten first")
+    for stem in ("pulum", "pulun", "kugilen", "mun", "mum", "sel"):
+        for pronoun in ("mi", "ti"):
+            print(f"{stem + ' ' + pronoun:13}{' / '.join(reply_orders(stem, pronoun))}")

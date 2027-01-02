@@ -298,6 +298,10 @@ The miller serves three people with one ladle and then tries to eat with it. Try
 
 A sailor releases the last helping without adding a drop. Try [offering seconds](../learning/seconds.md) to distinguish what a diner wants, what’s spare and what’s left. Test when *xer tal* “send” might sound like *xetal* “be spare.”
 
+## [The space before the whistle](pip-whistle.md)
+
+The girl recognizes her aunt in the singing but someone else has the pip. Try [Who answered?](../learning/voices.md) to separate hearing a reply, knowing the name and recognizing a voice. Test whether the end of *pulum* is easier to recover before *ti* than before *mi*.
+
 ## Next open thread
 
-The girl whistles through an apple pip and recognizes her aunt’s answer from the slip. Ask “Who answered?” and “How did you know it was me?” Try the first in Gedisi with **Ha** and *ko*. Check *kugilen*, *sel* and *pespa* against Take 2 recognition senses before coining a word. Let two friends try the same tune, then let a third join in. Keep each voice distinct in the choir.
+At the wash bench the cook hands the pip back. The girl wants to learn the trick. Ask “Will you show me?” and then “Let me try.” Check *xer mel*, *pihes* and Take 2’s senses for trying against *arul* for ability. Give a friend a turn even if the whistle makes no sound. Try the same exchange with a knot at camp.
