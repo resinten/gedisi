@@ -386,6 +386,21 @@ def pl_repairs(stem: str) -> tuple[str, str, str, str]:
     return "p" + stem[2:], echoed, "pi" + stem[1:], "pe" + stem[1:]
 
 
+def island_orders(stem: str) -> tuple[str, str, str]:
+    """Try final im > om before or after copying in short klVC and plVC roots."""
+    if not fullmatch(r"[kp]l[aeiou][bcdfghjklmnprstvwxz]", stem):
+        raise ValueError("Use a plain klVC or plVC stem.")
+
+    def copy(word):
+        return _copy_vowel(word, word[:2])
+
+    def round_vowel(word):
+        return word[:-2] + "om" if word.endswith("im") else word
+
+    copied = copy(stem)
+    return copied, copy(round_vowel(stem)), round_vowel(copied)
+
+
 def pl_orders(stem: str) -> tuple[str, str, str]:
     """Notebook 29. Compare three treatments of unstressed -al in p(l)VCal.
 
@@ -458,6 +473,9 @@ if __name__ == "__main__":
     print("stem      change l first / copy vowel first")
     for stem in ("klil", "kilil", "klir", "klel", "klal"):
         print(f"{stem:10}{' / '.join(grove_orders(stem))}")
+    print("stem      copy only / round first / round last")
+    for stem in ("klim", "klom", "plim", "klir", "plam"):
+        print(f"{stem:10}{' / '.join(island_orders(stem))}")
     print("stem      copied only / k-initial / any onset")
     for stem in ("klil", "kilil", "kolul", "pelel", "penel", "telul"):
         print(f"{stem:10}{' / '.join(bowl_trial(stem))}")

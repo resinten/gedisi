@@ -57,7 +57,7 @@ container.bag,mahar,MAH-hahr,bag or pouch,holds packed gear or game tiles,trial,
 furniture.table,pasal,PAH-sahl,table,serves as a meeting or search point,trial,games/two-oar/calls.md
 game.tile,kora,KOH-rah,playing tile,one piece or the pieces collectively,trial,games/two-oar/calls.md
 presence.exist,bi,bee,be present,availability for sale requires more context,field,learning/field-card.md
-motion.go,tal,tahl,go,travel onward with no destination specified,trial,history/last-hand.md
+motion.go,tal,tahl,go,travel onward with an optional goal introduced by do,trial,history/last-hand.md
 motion.wait,kemel,KEH-mehl,wait,hold off for a time with no object required,trial,games/two-oar/calls.md
 mood.together,xe,sheh,let's,propose a shared action without claiming agreement,proposal,history/last-hand.md
 time.moment,kewar,KEH-wahr,moment,a short interval of unspecified length,proposal,history/last-hand.md
@@ -169,3 +169,6 @@ path.end,kinil,KEE-neel,end at a point,the road itself reaches its limit even if
 motion.halt,kulor,KOO-lohr,come to a stop,the vehicle stops here with the rest of its trip still open,proposal,history/turned-bowl.md
 travel.trip,pelel,PEH-lehl,trip,one run that may call at several places even if the same vehicle goes on to make another run,trial,history/turned-bowl.md
 travel.end,kinil,KEE-neel,finish a trip,the trip is the subject and a new trip can start in the same boat,proposal,history/turned-bowl.md
+land.island,kilom,KEE-lohm,island,a particular island understood by the travelers,trial,history/two-runs.md
+water.river_mouth,tale xir,TAH-leh sheer,river mouth,where a river opens into the sea in this coastal exchange,proposal,history/two-runs.md
+question.destination,do kia,doh KYE-uh,to where,asks the goal after tal while a wait calls for a time,proposal,history/two-runs.md

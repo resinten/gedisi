@@ -258,6 +258,10 @@ Keep the lost road on [a sketch of the three groves](../learning/old-walk.md). T
 
 A boat waits for a passenger after its trip ends. Ask about [the last stop](../learning/last-stop.md) on a boat or a cart. Test which version of the grove sound change would merge *pelel* “trip” with *penel* “bowl.”
 
+## [The fork in the bow](two-runs.md)
+
+A fork of willow changes boats with the run. Ask [which boat goes there](../learning/two-runs.md) and where this cart goes. Try rounding before and after vowel copying in *kilom* “island” and check the cost to *pilim* “break.”
+
 ## Next open thread
 
-The keeper needs another boat. Two runs leave from the same steps, one for the islands and one for the river mouth. Ask “Which boat goes there?” and “Where does this boat go?” Try *kia* before the noun and after *do*. Can a friend at a faire send you to the right cart without confusing a destination with a place to wait?
+The keeper reaches the river mouth. Two fiddlers are playing the same tune on opposite banks. Ask “Which bank?” and “Who’s playing?” Can the keeper pick out the brother by the ending he plays? Try the same exchange finding a friend by ear at a noisy faire. Check the older words for a riverbank and a shore before choosing a new one.

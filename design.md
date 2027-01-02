@@ -170,6 +170,8 @@ On [the grove map](learning/old-walk.md) try **Kinil tale kia?** “Where does t
 
 Point to one boat. **Ha kulor kalen tu?** asks whether it stops here. **Ha kemel kalen tu?** asks whether it waits here. **Ha mokenas kalen?** checks whether it has arrived at the agreed landing. For the [last stop](learning/last-stop.md), change the subject to the trip itself. **Ha kinil pelel tu?** “Does the trip end here?” The same boat might go straight back.
 
+With [two runs](learning/two-runs.md) leaving together, **Tal kia kalen do kilom?** asks which boat goes to the island. **Tal tu kalen do kia?** asks where this boat goes. Keep **Kalen kia?** for the boat’s present location. Answer with **do** for the destination and **in** for a landmark where the boat waits.
+
 ## Asking to pass · trial
 
 With a crossing in view, **Ha pihes ti mi?** asks “Will you let me through?” and **Ha arul mi?** asks “Can I make it?” Try replacing *mi* with *xotan* (cart) in either question. In [the gate lesson](learning/crossing.md) the keeper answers **Pihes mi xotan.** “I’ll let the cart through” even when **Ke arul xotan.** “The cart can’t get through.” Keep the shorter **Ha xin mi tu?** for asking to sit where the intent is clear.
