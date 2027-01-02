@@ -201,3 +201,7 @@ In [It broke](learning/broken-needle.md), **Pilim ku.** reports that the needle 
 ## Before, at and after · trial
 
 Put the time last, like *tu kewar* “now.” In [Before the bell](learning/early-boat.md) try **tejo** before, **in** at and **pilam** after. **Tejo levas** means before the bell. **Tejo xulen kalen** means before the boat leaves. Keep verb–subject order inside the event. **In xir** gives a place and **in memir** gives a time. Use separate short replies for the two while learning. The exchange tells us whether we’re planning a trip or reporting it.
+
+## The end of a wait · trial
+
+After *kemel*, try **do** for the point a wait reaches. **Kemel tu do levas!** “Wait here until the bell!” keeps the listener here if they agree. **Tes tu in levas!** “Come here at the bell!” lets them go elsewhere first. With waiting already in view, ask **Do kia?** “Until when?” In [the Sea Gate lesson](learning/bell-rope.md), **Do moken ti** means “until you arrive.” Leave measured durations open.

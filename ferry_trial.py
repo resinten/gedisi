@@ -313,6 +313,20 @@ def initial_kr(stem: str) -> tuple[str, str, str]:
     return _initial_r(stem, "kr")
 
 
+def wait_orders(stem: str) -> tuple[str, str, str]:
+    """Notebook 41. In plain k(r)iCVC stems, try lowering i to e
+    when the next vowel is e. Compare kr before r loss with k after it.
+    """
+    consonant = "[bcdfghjklmnprstvwxz]"
+    match = fullmatch(rf"k(r?)i{consonant}([aeiou]){consonant}", stem)
+    if not match:
+        raise ValueError("Use a plain two-syllable stem like krimel or kikel.")
+    cluster, vowel = match.groups()
+    base = initial_kr(stem)[1] if cluster else stem
+    late = "ke" + base[2:] if vowel == "e" else base
+    return base, late if cluster else base, late
+
+
 def initial_pr(stem: str) -> tuple[str, str, str]:
     """Notebook 25. Test the same three repairs at the start of pr stems."""
     return _initial_r(stem, "pr")
@@ -497,3 +511,6 @@ if __name__ == "__main__":
                          (("pa", "si"), False), (("ge", "di", "si"), False)):
         label = ".".join(word) + (" +" if marked else "")
         print(f"{label:13}{' / '.join(landing_i(word, citation_i=marked))}")
+    print("input        drop r / lower after kr first / lower after k last")
+    for stem in ("krimel", "kikel", "kizes", "krigum", "krimer"):
+        print(f"{stem:13}{' / '.join(wait_orders(stem))}")

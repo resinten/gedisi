@@ -154,3 +154,5 @@ clothing.cloak,teras,TEH-rahs,cloak,outer garment borrowed at camp,trial,history
 motion.return_item,talen,TAH-lehn,bring back,return an item to a place without specifying its recipient,field,learning/return.md
 person.general,mena,MEH-nah,person,a person named as a noun rather than the indefinite seating question,trial,design.md
 person.friend,dil,deel,friend,a friend can play on either side,trial,games/two-oar/calls.md
+time.until,do,doh,until,after kemel marks the end of a wait by a signal or event,proposal,history/bell-rope.md
+question.wait_end,do kia,doh KYE-uh,until when,asks what ends a wait already under discussion,proposal,history/bell-rope.md

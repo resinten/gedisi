@@ -218,6 +218,10 @@ Notebook 39 takes a broken needle back to the loft. In [It broke](../learning/br
 
 Notebook 40 tries putting errands ahead of a wooden fish or behind its tail. In [Before the bell](../learning/early-boat.md) make one promise and retell the trip against three different signals. Compare loss of a weak final vowel with leaving off a citation ending.
 
+## [The bell rope](bell-rope.md)
+
+Notebook 41 follows *do* from the last post on a landing to the end of a wait. In [Until when?](../learning/bell-rope.md) switch the order of a bell and a friend’s return. Try lowering the first vowel of *krimel* before and after losing *r*.
+
 ## Next open thread
 
-The daughter has the needle until her mother comes back. Can friends distinguish “wait here until the bell” from “come here at the bell”? Try *kemel* and *tes* with one stopping point. Change the ringing time, let the mother arrive early, and check whether anyone actually promised to stay. Give a friend at Sea Gate a short way to ask how long to wait.
+The mother braces the ladder while her daughter still has a foot on the bottom rung. When does the handoff count? Try “I’ve got it” with *xom* and “You can go” with *pihes* or a fresh invitation to leave. Test the difference between two people briefly holding a tent pole and one agreeing to take over. Give the first holder a way to check before letting go.

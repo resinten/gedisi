@@ -4,7 +4,8 @@ from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, fina
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
                          kl_repairs, landing_i, medial_i, n_before_ni, needle_orders, or_orders,
                          owner_boundary, p_orders, pl_orders, pl_repairs, r_before_t,
-                         request_boundary, route_orders, stress_index, voicing_options, voicing_trial, xer_boundary)
+                         request_boundary, route_orders, stress_index, voicing_options, voicing_trial,
+                         wait_orders, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
@@ -442,3 +443,15 @@ class FerryTrial(unittest.TestCase):
             self.assertEqual(landing_i(word), ("".join(word),) * 3)
         with self.assertRaises(ValueError):
             landing_i(("ka", "len"), citation_i=True)
+
+    def test_wait_and_glacier_do_not_distinguish_the_orders(self):
+        self.assertEqual(wait_orders("krimel"), ("kimel", "kemel", "kemel"))
+        self.assertEqual(wait_orders("krimer"), ("kimer", "kemer", "kemer"))
+        self.assertEqual(wait_orders("krigum"), ("kigum",) * 3)
+
+    def test_only_late_lowering_reaches_original_plain_k(self):
+        self.assertEqual(wait_orders("kikel"), ("kikel", "kikel", "kekel"))
+        self.assertEqual(wait_orders("kizes"), ("kizes", "kizes", "kezes"))
+        for stem in ("kir", "krim", "krem", "krimél", "kriarel", "krimel mi"):
+            with self.subTest(stem=stem), self.assertRaises(ValueError):
+                wait_orders(stem)
