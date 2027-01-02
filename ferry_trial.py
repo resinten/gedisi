@@ -361,6 +361,26 @@ def kl_repairs(stem: str) -> tuple[str, str, str]:
     return reduced, copied, "ke" + stem[1:]
 
 
+def bench_orders(stem: str) -> tuple[str, str, str, str]:
+    """Try reducing repeated lV sequences around the initial kl vowel copy.
+
+    Compare copy alone, dropping the first lV before or after copying,
+    and dropping the second lV after copying. Use simple vowels only.
+    """
+    if not fullmatch(r"kl[aeiou](?:l[aeiou])?[bcdfghjklmnprstvwxz]", stem):
+        raise ValueError("Use a klVC or klVlVC trial stem.")
+
+    def reduce_pair(word, *, keep_first=False):
+        pair = fullmatch(r"(k[aeiou]?)(l[aeiou])(l[aeiou])(.)", word)
+        if not pair:
+            return word
+        return pair[1] + (pair[2] if keep_first else pair[3]) + pair[4]
+
+    copied = initial_kl(stem)[1]
+    early = initial_kl(reduce_pair(stem))[1]
+    return copied, early, reduce_pair(copied), reduce_pair(copied, keep_first=True)
+
+
 def _separate_liquids(word: str, *, any_onset: bool = False) -> str:
     onset = "[bcdfghjklmnprstvwxz]" if any_onset else "k"
     if fullmatch(onset + r"[aeiou]l[aeiou]l", word):
@@ -598,6 +618,9 @@ if __name__ == "__main__":
     print("stem      drop k / copy vowel / insert e")
     for stem in ("klanem", "klevas", "klasin", "klis", "klus", "klun", "klenos", "klir", "klos"):
         print(f"{stem:10}{' / '.join(kl_repairs(stem))}")
+    print("bench     copy alone / lose first early / lose first late / lose second late")
+    for stem in ("klelon", "klolon", "klalis", "kleles", "klen"):
+        print(f"{stem:10}{' / '.join(bench_orders(stem))}")
     print("stem      change l first / copy vowel first")
     for stem in ("klil", "kilil", "klir", "klel", "klal"):
         print(f"{stem:10}{' / '.join(grove_orders(stem))}")

@@ -248,6 +248,10 @@ In [Who taught you?](learning/bog-song.md) try naming both participants after *x
 
 At [the river mouth](learning/two-banks.md), try **Ha xer kal ko kafil?** “Who’s playing the fiddle?” Literally, who makes the fiddle sing? Keep *kal* for singing and *mobel* for playing a game. **Xer kalas Vela kafil.** “Vela played the fiddle.” Only *kal* takes the past ending. A listener who can answer **Kia talo?** “Which bank?” may still be unable to name the player.
 
+## Asking for a turn · trial
+
+After **Ha xer mel ti?** “Will you show me how?” try **Ha kelen mi?** “May I have a go?” In [the knot lesson](learning/let-me-try.md), naming the finished object changes the request. **Ha kelen mi xemali?** asks to test the knot. For explicit permission ask **Ha pihes ti mi?** For ability ask **Ha arul mi?** The report **Kelenas mi.** “I tried” leaves the outcome open.
+
 ## Reporting a break · trial
 
 In [It broke](learning/broken-needle.md), **Pilim ku.** reports that the needle broke. **Pilim mi ku.** says I broke it. Try both frames with *pilim* only. For a tool, **Ha arul ku?** asks whether it works for the job at hand. After returning both pieces ask **Ha koyis mi aen ku?** separately to check whether a replacement is due.

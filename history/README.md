@@ -302,6 +302,10 @@ A sailor releases the last helping without adding a drop. Try [offering seconds]
 
 The girl recognizes her aunt in the singing but someone else has the pip. Try [Who answered?](../learning/voices.md) to separate hearing a reply, knowing the name and recognizing a voice. Test whether the end of *pulum* is easier to recover before *ti* than before *mi*.
 
+## [The free end](free-end.md)
+
+A turn at the wash bench counts even when the pip makes no sound. Try [Let me try](../learning/let-me-try.md) with a knot. Test which vowel survives if speakers shorten two successive *l* + vowel sequences in proposed \*klelon.
+
 ## Next open thread
 
-At the wash bench the cook hands the pip back. The girl wants to learn the trick. Ask “Will you show me?” and then “Let me try.” Check *xer mel*, *pihes* and Take 2’s senses for trying against *arul* for ability. Give a friend a turn even if the whistle makes no sound. Try the same exchange with a knot at camp.
+The basket carrier has walked back up the steps for a whistle meant for nobody. How does the boy say “Sorry, I didn’t mean to call you”? Check Take 2 apology and intention senses against *kelus* for calling a name, *kugilen* for replying and *ke* for negation. Try a short repair at a noisy faire where someone actually wants the next stallholder.
