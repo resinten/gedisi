@@ -4,11 +4,25 @@ from ferry_trial import (FIRE, after_in, before_mi, compare, ending_orders, fina
                          final_ul, front_vowel_loss, glide_trial, initial_kl, initial_kr, initial_pr,
                          kl_repairs, landing_i, medial_i, n_before_ni, needle_orders, or_orders,
                          owner_boundary, p_orders, pl_orders, pl_repairs, r_before_t,
-                         request_boundary, route_orders, stress_index, voicing_options, voicing_trial,
+                         request_boundary, route_orders, song_calls, stress_index, voicing_options, voicing_trial,
                          wait_orders, xer_boundary)
 
 
 class FerryTrial(unittest.TestCase):
+    def test_teaching_and_learning_collide_only_with_r_loss(self):
+        teach = song_calls("xer", "tin", "ni")
+        invite = song_calls("xe", "tin", "ni")
+        self.assertEqual(teach, ("xer tin ni", "xe tin ni", "xer ti ni", "xe ti ni"))
+        self.assertEqual(invite, ("xe tin ni", "xe tin ni", "xe ti ni", "xe ti ni"))
+        self.assertEqual([a == b for a, b in zip(teach, invite)], [False, True, False, True])
+
+    def test_teaching_boundaries_are_independent(self):
+        self.assertEqual(song_calls("xer", "mel", "ni"), ("xer mel ni",) * 4)
+        self.assertEqual(song_calls("xer", "tin", "ti"), ("xer tin ti", "xe tin ti") * 2)
+        for call in (("xer", "tin", "we"), ("xer", "pilu", "ni"), ("x", "tin", "ni")):
+            with self.assertRaises(ValueError):
+                song_calls(*call)
+
     def test_initial_fits(self):
         for word, expected in [(("li", "ri"), "lir"), (("me", "ri"), "mer"),
                                (("di", "li"), "dil")]:

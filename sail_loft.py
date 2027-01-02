@@ -1,12 +1,13 @@
-"""Notebooks 08–09 and 38. Read one short line with a shared task already in view."""
+"""Read a two-person report or question with a shared task already in view."""
 from dataclasses import dataclass
 
 # Only the frames used in this lesson. Empty objects rely on shared context.
 FRAMES = {
     "xer mel": ("show", {""}),
+    "xer tin": ("teach", {""}),
     "mel": ("see", {"lohon", "kamarel"}),
-    "sel": ("hear", {"kamarel", "pafin", "xidis"}),
-    "tin": ("learn", {"lohon"}),
+    "sel": ("hear", {"kamarel", "pafin", "xidis", "kehon"}),
+    "tin": ("learn", {"lohon", "kehon"}),
     "pespa": ("know", {"lohon", "xidis"}),
     "arul": ("can", {""}),
     "xom": ("hold", {"mimon", "polim"}),
@@ -51,8 +52,8 @@ def hear(text: str, *, speaker: str, listener: str) -> Line:
     negative = words[:1] == ["ke"]
     if negative:
         words.pop(0)
-    # The two-word predicate xer mel occupies a single verb slot.
-    size = 2 if words[:2] == ["xer", "mel"] else 1
+    # Both xer predicates occupy a single verb slot. FRAMES checks the pair.
+    size = 2 if words[:1] == ["xer"] else 1
     verb = " ".join(words[:size])
     if verb not in FRAMES or len(words) <= size:
         raise ValueError("Expected a lesson verb followed by mi or ti.")

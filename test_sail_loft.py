@@ -13,6 +13,22 @@ class SailLoftTest(unittest.TestCase):
             self.assertIsNone(line.reported_worker(action))
             self.assertIsNone(line.reported_worker("fold"))
 
+    def test_teaching_hearing_and_learning_a_rhythm(self):
+        context = dict(speaker="guest", listener="singer")
+        ask = hear("Ha xer tin ti?", **context)
+        self.assertEqual((ask.action, ask.actor), ("teach", "singer"))
+        self.assertIsNone(ask.reported_worker("teach"))
+        taught = hear("Xer tin mi.", speaker="singer", listener="guest")
+        self.assertEqual(taught.reported_worker("teach"), "singer")
+        self.assertIsNone(taught.reported_worker("learn"))
+        heard = hear("Sel mi kehon.", **context)
+        self.assertTrue(heard.hearing_claim("guest", "kehon"))
+        self.assertIsNone(heard.reported_worker("learn"))
+        self.assertEqual(hear("Tin mi kehon.", **context).reported_worker("learn"), "guest")
+        for line in ("Ha xe tin ti?", "Ha xer ti tin?", "Ha xer sel ti?"):
+            with self.assertRaises(ValueError):
+                hear(line, **context)
+
     def test_same_work_from_either_side(self):
         for speaker, listener, holder, folder in [
             ("friend", "guest", "mi", "ti"),

@@ -249,6 +249,22 @@ def r_before_t(word: tuple[str, ...], following: str) -> tuple[str, str, str]:
     return tuple(form + " " + following for form in (kept, early, late))
 
 
+def song_calls(marker: str, verb: str, pronoun: str) -> tuple[str, str, str, str]:
+    """Try neither reduction, r loss, n shortening, then both.
+
+    One-syllable inputs only. Compare segments, ignoring sentence melody.
+    These are sound probes, not a check on which invitations make sense.
+    """
+    if marker not in ("xe", "xer") or verb not in ("tin", "mel"):
+        raise ValueError("Use xe or xer with the trial heads tin or mel.")
+    _, _, reduced = r_before_t((marker,), verb)
+    short_marker, _ = reduced.split()
+    intact, _, shortened = n_before_ni((verb,), pronoun)
+    return tuple(first + " " + rest
+                 for rest in (intact, shortened)
+                 for first in (marker, short_marker))
+
+
 def owner_boundary(noun: tuple[str, ...], owner: str) -> tuple[str, str]:
     """Notebook 18. Compare independent and joined stress groups under wider loss."""
     if owner not in ("mi", "ti"):
@@ -511,6 +527,10 @@ if __name__ == "__main__":
                          (("pa", "si"), False), (("ge", "di", "si"), False)):
         label = ".".join(word) + (" +" if marked else "")
         print(f"{label:13}{' / '.join(landing_i(word, citation_i=marked))}")
+    print("song         keep / drop r / shorten n+n / both")
+    for call in (("xer", "tin", "ni"), ("xe", "tin", "ni"),
+                 ("xer", "mel", "ni"), ("xer", "tin", "ti")):
+        print(" / ".join(song_calls(*call)))
     print("input        drop r / lower after kr first / lower after k last")
     for stem in ("krimel", "kikel", "kizes", "krigum", "krimer"):
         print(f"{stem:13}{' / '.join(wait_orders(stem))}")

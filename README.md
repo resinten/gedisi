@@ -16,6 +16,8 @@ Try [Have you got it?](learning/take-over.md) with a friend and a pencil before 
 
 Try [Two scraps](learning/two-scraps.md) at a faire. You can admire one pattern and go home with another.
 
+Try [Just the ending](learning/fish-song.md) with two notes at camp. Take the same call to a stall to hear just the price again.
+
 ## Play in your browser
 
 [The Third Oar](learning/third-oar.md) is a short branching story for one reader or two friends. Follow the links to choose your replies. No installation needed. Read [the Lost Ones](culture/lost-ones.md) afterward.

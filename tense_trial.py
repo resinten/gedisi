@@ -12,16 +12,17 @@ from vocabulary import vocabulary
 ENDINGS = ("as", "or", "eth")
 
 # One spelling per head, including predicates like xus and xolor.
-# Count xer mel under mel, uyus luma under uyus, and ke velen under velen.
+# Count xer mel and xer tin under mel and tin, ke velen under velen,
+# and requests for slower or partial repeats under uyus.
 HEADS = set("""
 xin xemar xom pas kolal var xabar ijar xolor xus tir bi tal kemel mel tes moken
 tibi rekam paxul pihes arul pespa sel kugil kugilen pedul pelu kimul polen
 koyis lanem uyus revel mofim is kelus tasur kuran vel velen tejem mobel
-taxom efin kirom pilim pim xulen talen
+taxom efin kirom pilim pim xulen talen tin
 """.split())
 
 # Further trials from the hearth, sail loft, blanket and table.
-EXTRAS = set("karil tin kajol mar xaher mimos belach".split())
+EXTRAS = set("karil kajol mar xaher mimos belach".split())
 
 
 def inventory():

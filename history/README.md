@@ -242,6 +242,10 @@ Two porters carry a sail past a smokehouse. Ask [whose call it is](../learning/t
 
 A family carries a gap in a ring of trees out to sea. Try [Two scraps](../learning/two-scraps.md) to distinguish *xabar* from *var*. Compare two routes to *xabaras* that disagree on the bare verb.
 
+## [The fish that sang backward](fish-song.md)
+
+The loft children learn the tail of a song first. Ask for [just the ending](../learning/fish-song.md) at camp or the price at a stall. Test which boundary in *xer tin ni* separates teachers from learners.
+
 ## Next open thread
 
-The apprentice hears the islanders sing and wants to join in. How do you ask someone to teach you a song? Start with *tin* “learn,” *sel* “hear” and *xer mel* “show.” Try teaching a short rhythm by ear at camp. Can a learner ask to hear just the last part again without asking everyone to start over?
+The islanders bring the song inland. At the bog grove a visitor recognizes the tune but learned it from a different person. How do you ask “Who taught you?” Compare naming the teacher with saying who sang beside you. Try *ko*, *xer tin* and *le* across a speaker swap. Can two singers agree on the teacher and still give different endings?
